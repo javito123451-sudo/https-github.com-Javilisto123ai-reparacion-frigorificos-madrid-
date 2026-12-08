@@ -14,3 +14,5 @@ Pendiente: tema/productos Shopify (Fase 3), pantallas React de OmniCommerce Cont
 **Cambio de flujo (25-nov):** primero se capta → autoriza un admin → se puede contratar → se activa manualmente tras el pago. Implementado en `omnitech-core-v1` (28/28 pruebas) y en el tema (`/pages/solicitar`). **Actualizado:** pagado + autorizado ⇒ activación automática (ajuste configurable, activo por defecto; 35/35 pruebas).
 
 **Business desactivado (25-nov):** `credit_plans.business.active=false` al desplegar, solo si ninguna empresa/licencia activa lo usa (si no, se avisa y no se toca). Verificado en BD local, 37/37 pruebas. **Comprobar en producción antes de desplegar** si hay empresas en Business.
+
+**Tienda Shopify (dic-2026):** dominio `p8v1gg-31.myshopify.com`, país España, Shopify Payments en modo de prueba, cobros a cuenta bancaria ya configurada. Pendiente en el admin: primer producto, diseño del tema, dominio personalizado, tarifas de envío (no aplican a un SaaS: desactivar envío en los productos). El conector Shopify de claude.ai no autentica en la sesión; alternativa: token de API.
