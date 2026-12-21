@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540" role="img" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" ><rect width="960" height="540" fill="#F4F6FA"/>
+  <text x="48" y="62" font-size="34" fill="#102B4E" font-weight="800" text-anchor="start">Resumen de la lección</text><rect x="48" y="104" width="80" height="4" rx="2" fill="#D8B66A"/>
+  
+    <g transform="translate(60 140)"><circle cx="24" cy="24" r="24" fill="#102B4E"/><text x="24" y="33" font-size="24" fill="#D8B66A" font-weight="800" text-anchor="middle">1</text>
+    <text x="76" y="20" font-size="22" fill="#102B4E" font-weight="800" text-anchor="start">Átomo</text><text x="76" y="46" font-size="17" fill="#65758B" font-weight="400" text-anchor="start">Núcleo (protones +, neutrones) y corteza (electrones −).</text></g>
+    <g transform="translate(60 210)"><circle cx="24" cy="24" r="24" fill="#102B4E"/><text x="24" y="33" font-size="24" fill="#D8B66A" font-weight="800" text-anchor="middle">2</text>
+    <text x="76" y="20" font-size="22" fill="#102B4E" font-weight="800" text-anchor="start">Estática</text><text x="76" y="46" font-size="17" fill="#65758B" font-weight="400" text-anchor="start">Se acumula carga al transferirse electrones por frotamiento.</text></g>
+    <g transform="translate(60 280)"><circle cx="24" cy="24" r="24" fill="#102B4E"/><text x="24" y="33" font-size="24" fill="#D8B66A" font-weight="800" text-anchor="middle">3</text>
+    <text x="76" y="20" font-size="22" fill="#102B4E" font-weight="800" text-anchor="start">Corriente</text><text x="76" y="46" font-size="17" fill="#65758B" font-weight="400" text-anchor="start">Movimiento ordenado de cargas en un circuito cerrado. I = Q / t.</text></g>
+    <g transform="translate(60 350)"><circle cx="24" cy="24" r="24" fill="#102B4E"/><text x="24" y="33" font-size="24" fill="#D8B66A" font-weight="800" text-anchor="middle">4</text>
+    <text x="76" y="20" font-size="22" fill="#102B4E" font-weight="800" text-anchor="start">Materiales</text><text x="76" y="46" font-size="17" fill="#65758B" font-weight="400" text-anchor="start">Conductores: electrones libres. Aislantes: electrones ligados.</text></g>
+    <g transform="translate(60 420)"><circle cx="24" cy="24" r="24" fill="#102B4E"/><text x="24" y="33" font-size="24" fill="#D8B66A" font-weight="800" text-anchor="middle">5</text>
+    <text x="76" y="20" font-size="22" fill="#102B4E" font-weight="800" text-anchor="start">Seguridad</text><text x="76" y="46" font-size="17" fill="#65758B" font-weight="400" text-anchor="start">La electricidad real es peligrosa: aprende, respeta y no improvises.</text></g></svg>

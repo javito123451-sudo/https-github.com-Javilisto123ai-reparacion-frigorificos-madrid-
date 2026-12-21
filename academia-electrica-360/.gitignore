@@ -1,0 +1,9 @@
+node_modules
+.next
+storage/uploads
+.env
+.env.local
+*.tsbuildinfo
+next-env.d.ts
+tests/e2e/screens
+__pycache__

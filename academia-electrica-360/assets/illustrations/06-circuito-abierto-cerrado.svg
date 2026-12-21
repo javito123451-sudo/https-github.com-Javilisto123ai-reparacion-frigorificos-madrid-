@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540" role="img" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" ><rect width="960" height="540" fill="#F4F6FA"/><text x="48" y="62" font-size="34" fill="#102B4E" font-weight="800" text-anchor="start">Circuito abierto y circuito cerrado</text><text x="48" y="92" font-size="18" fill="#65758B" font-weight="400" text-anchor="start">La corriente solo circula si existe un camino cerrado</text><rect x="48" y="104" width="80" height="4" rx="2" fill="#D8B66A"/><g transform="translate(40 150)"><rect width="430" height="330" rx="18" fill="#fff" stroke="#DCE2EC"/>
+  <text x="215" y="40" font-size="22" fill="#8A2B2B" font-weight="800" text-anchor="middle">CIRCUITO ABIERTO</text>
+  <g fill="none" stroke="#102B4E" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M70 150 V80 H200 M270 80 H360 V120 M360 200 V250 H70 V190"/></g>
+  <g stroke="#102B4E" stroke-width="5"><line x1="48" y1="150" x2="92" y2="150"/><line x1="58" y1="190" x2="82" y2="190" stroke-width="9"/></g>
+  <circle cx="200" cy="80" r="0"/>
+  <circle cx="235" cy="80" r="6" fill="#102B4E"/><circle cx="200" cy="80" r="6" fill="#102B4E"/>
+  <line x1="200" y1="80" x2="228" y2="50" stroke="#102B4E" stroke-width="5" stroke-linecap="round"/>
+  <line x1="235" y1="80" x2="270" y2="80" stroke="#102B4E" stroke-width="5"/>
+  <circle cx="360" cy="160" r="38" fill="#E3E7EF" stroke="#102B4E" stroke-width="5"></circle>
+  
+  <text x="215" y="285" font-size="15" fill="#65758B" font-weight="400" text-anchor="middle">El interruptor abierto interrumpe el camino:</text><text x="215" y="305" font-size="15" fill="#65758B" font-weight="400" text-anchor="middle">no circula corriente y la bombilla no luce.</text>
+  </g><g transform="translate(490 150)"><rect width="430" height="330" rx="18" fill="#fff" stroke="#DCE2EC"/>
+  <text x="215" y="40" font-size="22" fill="#1D6B3A" font-weight="800" text-anchor="middle">CIRCUITO CERRADO</text>
+  <g fill="none" stroke="#102B4E" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M70 150 V80 H200 M270 80 H360 V120 M360 200 V250 H70 V190"/></g>
+  <g stroke="#102B4E" stroke-width="5"><line x1="48" y1="150" x2="92" y2="150"/><line x1="58" y1="190" x2="82" y2="190" stroke-width="9"/></g>
+  <circle cx="200" cy="80" r="0"/>
+  <circle cx="235" cy="80" r="6" fill="#102B4E"/><circle cx="200" cy="80" r="6" fill="#102B4E"/>
+  <line x1="200" y1="80" x2="235" y2="80" stroke="#102B4E" stroke-width="5" stroke-linecap="round"/>
+  <line x1="235" y1="80" x2="270" y2="80" stroke="#102B4E" stroke-width="5"/>
+  <circle cx="360" cy="160" r="38" fill="#FFE27A" stroke="#102B4E" stroke-width="5"><animate attributeName="r" values="38;42;38" dur="1.6s" repeatCount="indefinite"/></circle>
+  <circle r="7" fill="#2F7BE0"><animateMotion dur="5s" begin="0s" repeatCount="indefinite" path="M70,190 V250 H360 V200 M360,120 V80 H70 V150 Z"/></circle><circle r="7" fill="#2F7BE0"><animateMotion dur="5s" begin="-1.25s" repeatCount="indefinite" path="M70,190 V250 H360 V200 M360,120 V80 H70 V150 Z"/></circle><circle r="7" fill="#2F7BE0"><animateMotion dur="5s" begin="-2.5s" repeatCount="indefinite" path="M70,190 V250 H360 V200 M360,120 V80 H70 V150 Z"/></circle><circle r="7" fill="#2F7BE0"><animateMotion dur="5s" begin="-3.75s" repeatCount="indefinite" path="M70,190 V250 H360 V200 M360,120 V80 H70 V150 Z"/></circle>
+  <text x="215" y="285" font-size="15" fill="#65758B" font-weight="400" text-anchor="middle">El camino está completo:</text><text x="215" y="305" font-size="15" fill="#65758B" font-weight="400" text-anchor="middle">los electrones circulan y la bombilla luce.</text>
+  </g></svg>
