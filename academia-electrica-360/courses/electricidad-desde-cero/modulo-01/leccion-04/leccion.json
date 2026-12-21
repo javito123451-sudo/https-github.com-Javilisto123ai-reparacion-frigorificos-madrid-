@@ -1,0 +1,39 @@
+{
+  "slug": "unidades-y-prefijos",
+  "title": "Unidades y prefijos del Sistema Internacional",
+  "duration_min": 7,
+  "objectives": [
+    "Explicar qué es el Sistema Internacional de Unidades.",
+    "Nombrar las unidades eléctricas básicas y sus símbolos.",
+    "Usar los prefijos k, M, G, m, µ, n.",
+    "Convertir entre múltiplos y submúltiplos.",
+    "Evitar los errores más frecuentes (m frente a M)."
+  ],
+  "resources": [
+    {
+      "title": "Manual de la lección 4 (PDF)",
+      "kind": "pdf",
+      "file": "manuales/leccion-04-unidades-y-prefijos.pdf",
+      "mime": "application/pdf"
+    },
+    {
+      "title": "Presentación de la lección 4 (PowerPoint)",
+      "kind": "pptx",
+      "file": "presentaciones/leccion-04-unidades-y-prefijos.pptx",
+      "mime": "application/vnd.openxmlformats-officedocument.presentationml.presentation"
+    },
+    {
+      "title": "Guion del profesor y narración (PDF)",
+      "kind": "pdf",
+      "file": "manuales/leccion-04-guion-y-narracion.pdf",
+      "mime": "application/pdf"
+    },
+    {
+      "title": "Solucionario del examen (PDF — solo personal docente)",
+      "kind": "pdf",
+      "file": "evaluaciones/leccion-04-solucionario.pdf",
+      "mime": "application/pdf",
+      "staffOnly": true
+    }
+  ]
+}

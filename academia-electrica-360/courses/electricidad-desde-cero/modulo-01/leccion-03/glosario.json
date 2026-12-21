@@ -1,0 +1,15 @@
+[
+ {"term": "Circuito eléctrico", "definition": "Conjunto de elementos conectados que forman un camino cerrado por el que puede circular la corriente."},
+ {"term": "Fuente", "definition": "Elemento que proporciona la tensión del circuito: pila, batería, generador."},
+ {"term": "Conductor", "definition": "Elemento (normalmente un cable de cobre) que une los componentes del circuito y permite el paso de la corriente."},
+ {"term": "Receptor", "definition": "Elemento que transforma la energía eléctrica en otra forma de energía: luz, calor, movimiento."},
+ {"term": "Elemento de maniobra", "definition": "Componente que permite abrir o cerrar el circuito, como un interruptor o un pulsador."},
+ {"term": "Interruptor", "definition": "Elemento de maniobra que abre o cierra el camino de la corriente."},
+ {"term": "Fusible", "definition": "Elemento de protección con un hilo calibrado que se funde si pasa más corriente de la prevista, abriendo el circuito."},
+ {"term": "Circuito cerrado", "definition": "Circuito con camino continuo; circula corriente."},
+ {"term": "Circuito abierto", "definition": "Circuito con el camino interrumpido; no circula corriente aunque haya tensión en la fuente."},
+ {"term": "Conexión en serie", "definition": "Receptores conectados uno tras otro formando un único camino. Misma intensidad en todos; la tensión se reparte."},
+ {"term": "Conexión en paralelo", "definition": "Cada receptor tiene su propia rama conectada a los mismos puntos. Misma tensión en todos; las intensidades se suman."},
+ {"term": "Cortocircuito", "definition": "Unión de los polos de una fuente por un camino de resistencia muy pequeña. Provoca intensidades muy altas y calentamiento."},
+ {"term": "Esquema eléctrico", "definition": "Dibujo del circuito mediante símbolos normalizados."}
+]

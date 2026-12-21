@@ -44,8 +44,14 @@ Hay además tres alumnos ficticios marcados «(ficticia/o)» con intentos de eje
 
 ## Pruebas
 ```bash
-npm test                         # 46 pruebas unitarias + integración (requiere BD sembrada)
+npm test                         # 72 pruebas unitarias, de contenido e integración (requiere BD sembrada)
 npm run build && MIN_CLASS_WATCH_RATIO=0 PORT=3100 npm start &
 PLAYWRIGHT_PATH=... node tests/e2e/run.mjs          # E2E navegador
 PLAYWRIGHT_PATH=... node tests/e2e/certificado.mjs  # certificado
 ```
+
+## Producir una lección nueva
+1. Crear `scripts/lessons/lNN.py` con el mismo formato que `l02.py` (diapositivas con narración, apuntes, glosario, actividad y examen) y añadirlo a `scripts/write_lessons.py`.
+2. `python3 scripts/write_lessons.py && python3 scripts/build_documents.py && python3 scripts/build_notebooklm_m1.py`.
+3. Marcar la lección como `"published"` en `courses/electricidad-desde-cero/course.json` y añadirla a `LESSONS` en `scripts/build_documents.py`.
+4. `npm test` valida automáticamente esquemas, soluciones, ilustraciones y recursos antes de publicar.

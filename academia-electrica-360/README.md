@@ -2,7 +2,7 @@
 
 *Comprende. Aprende. Domina la electricidad.*
 
-Campus online funcional: registro e inicio de sesión, curso «Electricidad desde cero», lección 1 completa (clase con presentación y narración, apuntes, PDF, glosario, actividad y examen), laboratorio virtual con 4 simuladores, progreso persistente, XP/insignias/rachas, certificado verificable, panel de administración y adaptador de Hotmart.
+Campus online funcional: registro e inicio de sesión, curso «Electricidad desde cero» con el módulo 1 completo (4 lecciones: clase con presentación y narración, apuntes, PDF, glosario, actividad y examen), laboratorio virtual con 4 simuladores, progreso persistente, XP/insignias/rachas, certificado verificable, panel de administración y adaptador de Hotmart.
 
 - Instalación y cuentas de demo: [documentation/INSTALACION.md](documentation/INSTALACION.md)
 - Arquitectura y seguridad: [documentation/ARQUITECTURA.md](documentation/ARQUITECTURA.md)
@@ -14,7 +14,7 @@ npm install && cp .env.example .env && npm run db:reset && npm run build && npm 
 ```
 
 ## Alcance y avisos
-- Solo la **Lección 1** de las 26 del curso está producida; el resto figura como «pendiente de producción».
+- Solo el **módulo 1** (lecciones 1.1–1.4, 4 de 26) está producido; el resto figura como «pendiente de producción».
 - La «clase en vídeo» es un reproductor de diapositivas con narración por voz del navegador (no hay vídeo grabado).
 - Formación teórica y educativa. La academia **no** es un centro acreditado y sus certificados no tienen valor oficial ni habilitan para trabajar en instalaciones eléctricas.
 - Contenido normativo y de alta tensión: pendiente de revisión por especialista y de contraste con las fuentes oficiales.

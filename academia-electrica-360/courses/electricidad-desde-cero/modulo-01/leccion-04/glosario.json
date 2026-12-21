@@ -1,0 +1,15 @@
+[
+ {"term": "Sistema Internacional de Unidades (SI)", "definition": "Sistema de unidades de uso mundial en ciencia y técnica, basado en siete unidades básicas."},
+ {"term": "Unidad básica", "definition": "Cada una de las siete unidades fundamentales del SI. Las demás unidades se derivan de ellas."},
+ {"term": "Culombio (C)", "definition": "Unidad de carga eléctrica. 1 A equivale a 1 C/s."},
+ {"term": "Segundo (s)", "definition": "Unidad de tiempo del SI. Su símbolo se escribe con minúscula."},
+ {"term": "Vatio (W)", "definition": "Unidad de potencia. Se estudiará en el módulo 2."},
+ {"term": "Julio (J)", "definition": "Unidad de energía. 1 V equivale a 1 J por cada culombio."},
+ {"term": "Prefijo", "definition": "Parte que se antepone al símbolo de una unidad para indicar un múltiplo o submúltiplo (por ejemplo kilo, mili)."},
+ {"term": "Kilo (k)", "definition": "Prefijo que multiplica por 1 000 (10³). Se escribe con k minúscula."},
+ {"term": "Mega (M)", "definition": "Prefijo que multiplica por 1 000 000 (10⁶). Se escribe con M mayúscula."},
+ {"term": "Mili (m)", "definition": "Prefijo que divide entre 1 000 (10⁻³). Se escribe con m minúscula."},
+ {"term": "Micro (µ)", "definition": "Prefijo que divide entre 1 000 000 (10⁻⁶). Se representa con la letra griega mu."},
+ {"term": "Notación científica", "definition": "Forma de escribir un número como a × 10ⁿ."},
+ {"term": "Conversión de unidades", "definition": "Expresar un mismo valor con otro prefijo, multiplicando o dividiendo por potencias de 1 000."}
+]

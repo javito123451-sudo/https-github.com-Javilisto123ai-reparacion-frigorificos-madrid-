@@ -1,0 +1,15 @@
+[
+ {"term": "Tensión eléctrica", "definition": "Energía transferida por unidad de carga entre dos puntos de un circuito. También se llama diferencia de potencial. Se mide en voltios (V)."},
+ {"term": "Voltio (V)", "definition": "Unidad de tensión eléctrica. 1 V equivale a 1 julio por culombio."},
+ {"term": "Diferencia de potencial", "definition": "Otro nombre de la tensión eléctrica: siempre se define entre dos puntos."},
+ {"term": "Fuente de tensión", "definition": "Dispositivo que proporciona tensión a un circuito: pila, batería, generador o red eléctrica."},
+ {"term": "Intensidad de corriente", "definition": "Carga eléctrica que atraviesa una sección de un conductor cada segundo. I = Q / t. Se mide en amperios (A)."},
+ {"term": "Amperio (A)", "definition": "Unidad de intensidad de corriente. 1 A equivale a 1 culombio por segundo."},
+ {"term": "Sentido convencional", "definition": "Sentido de la corriente que se adopta por convención: del polo positivo al negativo. Los electrones se mueven en sentido contrario."},
+ {"term": "Resistencia eléctrica", "definition": "Oposición de un material al paso de la corriente. Se mide en ohmios (Ω)."},
+ {"term": "Ohmio (Ω)", "definition": "Unidad de resistencia eléctrica. Se representa con la letra griega omega mayúscula."},
+ {"term": "Resistividad (ρ)", "definition": "Propiedad de cada material que indica cuánto se opone al paso de la corriente. La del cobre es aproximadamente 0,0172 Ω·mm²/m a unos 20 °C."},
+ {"term": "Sección", "definition": "Área de la superficie transversal de un conductor, normalmente en mm². A mayor sección, menor resistencia."},
+ {"term": "Resistencia (componente)", "definition": "Componente fabricado para limitar la corriente en un circuito."},
+ {"term": "Analogía hidráulica", "definition": "Comparación didáctica entre el circuito eléctrico y un circuito de agua. Ayuda a imaginar, pero no sustituye a las leyes eléctricas."}
+]

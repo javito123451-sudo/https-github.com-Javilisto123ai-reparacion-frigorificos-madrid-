@@ -8,4 +8,4 @@
 4. Pide resúmenes, tarjetas, preguntas o un «audio overview» **solo sobre fuentes marcadas como verificadas**. Revisa lo generado: NotebookLM puede equivocarse y no sustituye la revisión técnica.
 5. Cuando se produzcan nuevas lecciones, añade sus archivos al cuaderno y actualiza `FUENTES.md` con fecha.
 
-Estado a 21/12/2026: solo `01_Fundamentos` tiene material real (Lección 1). Las demás carpetas están marcadas «pendiente de producción».
+Estado a 21/12/2026: solo `01_Fundamentos` tiene material real (Lecciones 1.1 a 1.4, módulo 1). Las demás carpetas están marcadas «pendiente de producción».

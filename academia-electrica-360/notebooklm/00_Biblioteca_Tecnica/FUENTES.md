@@ -12,7 +12,7 @@ Fecha de elaboración de este registro: 2026-12-21.
 | F-04 | Reglamento de Eficiencia Energética en Instalaciones de Alumbrado Exterior — Real Decreto 1890/2008 | Norma oficial (España) | BOE | Opcional, instalaciones | PENDIENTE (confirmar relevancia) |
 | F-05 | Real Decreto 223/2008 (líneas eléctricas de alta tensión, ITC-LAT) | Norma oficial (España) | BOE, texto consolidado | Departamento 04 Alta tensión | PENDIENTE |
 | F-06 | Sistema Internacional de Unidades (voltio, amperio, ohmio, vatio, culombio) | Referencia metrológica | BIPM — «The International System of Units (SI Brochure)» | Lección 1 y fundamentos | PENDIENTE (las definiciones de la lección son de nivel divulgativo) |
-| F-07 | Materiales propios de la academia: guion, apuntes, glosario, actividad y examen de la Lección 1 | Material original de la academia | Carpeta `courses/` del proyecto | Departamento 01 | Revisado internamente el 2026-12-21; sin revisión externa |
+| F-07 | Materiales propios de la academia: guion, apuntes, glosario, actividad y examen de las Lecciones 1.1–1.4 | Material original de la academia | Carpeta `courses/` del proyecto | Departamento 01 | Revisado internamente el 2026-12-21; sin revisión externa |
 
 ## Reglas para añadir fuentes
 1. Cada fuente lleva identificador (F-xx), título completo, organismo emisor y enlace a la versión oficial.

@@ -1,0 +1,39 @@
+{
+  "slug": "el-circuito-electrico",
+  "title": "El circuito eléctrico y sus componentes",
+  "duration_min": 7,
+  "objectives": [
+    "Definir circuito eléctrico e identificar sus partes.",
+    "Reconocer los símbolos básicos.",
+    "Distinguir circuito abierto y cerrado.",
+    "Explicar la diferencia entre serie y paralelo (introducción).",
+    "Entender qué es un cortocircuito y por qué existen las protecciones."
+  ],
+  "resources": [
+    {
+      "title": "Manual de la lección 3 (PDF)",
+      "kind": "pdf",
+      "file": "manuales/leccion-03-el-circuito-electrico.pdf",
+      "mime": "application/pdf"
+    },
+    {
+      "title": "Presentación de la lección 3 (PowerPoint)",
+      "kind": "pptx",
+      "file": "presentaciones/leccion-03-el-circuito-electrico.pptx",
+      "mime": "application/vnd.openxmlformats-officedocument.presentationml.presentation"
+    },
+    {
+      "title": "Guion del profesor y narración (PDF)",
+      "kind": "pdf",
+      "file": "manuales/leccion-03-guion-y-narracion.pdf",
+      "mime": "application/pdf"
+    },
+    {
+      "title": "Solucionario del examen (PDF — solo personal docente)",
+      "kind": "pdf",
+      "file": "evaluaciones/leccion-03-solucionario.pdf",
+      "mime": "application/pdf",
+      "staffOnly": true
+    }
+  ]
+}

@@ -22,7 +22,19 @@ from reportlab.pdfbase import pdfmetrics
 from reportlab.pdfbase.ttfonts import TTFont
 
 ROOT = Path(__file__).resolve().parent.parent
-L = ROOT / "courses/electricidad-desde-cero/modulo-01/leccion-01"
+# num -> (carpeta, prefijo de archivos, título corto del portada en dos líneas)
+LESSONS = {
+  "1": ("leccion-01", "leccion-01-que-es-la-electricidad", ["¿Qué es la", "electricidad?"], "¿Qué es la electricidad?"),
+  "2": ("leccion-02", "leccion-02-magnitudes-electricas", ["Tensión, intensidad", "y resistencia"], "Magnitudes eléctricas: tensión, intensidad y resistencia"),
+  "3": ("leccion-03", "leccion-03-el-circuito-electrico", ["El circuito eléctrico", "y sus componentes"], "El circuito eléctrico y sus componentes"),
+  "4": ("leccion-04", "leccion-04-unidades-y-prefijos", ["Unidades y prefijos", "del SI"], "Unidades y prefijos del Sistema Internacional"),
+}
+if len(sys.argv) == 1:
+    import subprocess
+    for n in LESSONS: subprocess.run([sys.executable, __file__, n], check=True)
+    sys.exit(0)
+NUM = sys.argv[1]; DIR, PFX, COVER, FULL = LESSONS[NUM]
+L = ROOT / f"courses/electricidad-desde-cero/modulo-01/{DIR}"
 PNG = ROOT / "assets/png"
 NAVY, GOLD, GRAY, LIGHT = "#102B4E", "#D8B66A", "#65758B", "#F4F6FA"
 
@@ -48,8 +60,9 @@ for i, s in enumerate(slides, 1):
               f"**Visual:** {s['visual'] or 'solo texto'}", "", "**Puntos en pantalla:**", *[f"- {b}" for b in s["bullets"]], "",
               "**Narración:**", "", s["narration"], ""]
     narr.append(s["narration"]); t += s["seconds"]
-(L / "guion.md").write_text("\n".join(guion))
-(L / "narracion.txt").write_text("\n\n".join(narr))
+if NUM == "1":  # las lecciones 2–4 generan guion.md y narracion.txt con scripts/write_lessons.py
+    (L / "guion.md").write_text("\n".join(guion))
+    (L / "narracion.txt").write_text("\n\n".join(narr))
 
 # ------------------------------------------------------------------ PPTX
 prs = Presentation(); prs.slide_width = Inches(13.333); prs.slide_height = Inches(7.5)
@@ -61,14 +74,14 @@ def tb(slide, x, y, w, h, text, size=18, bold=False, color=NAVY, align=PP_ALIGN.
 for i, s in enumerate(slides, 1):
     sl = prs.slides.add_slide(blank)
     if i == 1 or s["id"] == "cierre" and False:
-        sl.shapes.add_picture(str(PNG / "00-portada.png"), 0, 0, prs.slide_width, prs.slide_height)
+        sl.shapes.add_picture(str(PNG / ((s["visual"] or "00-portada") + ".png")), 0, 0, prs.slide_width, prs.slide_height)
     else:
         bg = sl.shapes.add_shape(1, 0, 0, prs.slide_width, prs.slide_height); bg.fill.solid(); bg.fill.fore_color.rgb = rgb("#FFFFFF"); bg.line.fill.background()
         hd = sl.shapes.add_shape(1, 0, 0, prs.slide_width, Inches(1.25)); hd.fill.solid(); hd.fill.fore_color.rgb = rgb(NAVY); hd.line.fill.background()
         ln = sl.shapes.add_shape(1, 0, Inches(1.25), prs.slide_width, Inches(0.07)); ln.fill.solid(); ln.fill.fore_color.rgb = rgb(GOLD); ln.line.fill.background()
         tb(sl, 0.6, 0.28, 10.5, 0.8, s["title"], 32, True, "#FFFFFF")
         sl.shapes.add_picture(str(PNG / "brand-isotipo.png"), Inches(12.0), Inches(0.2), height=Inches(0.85))
-        has_img = bool(s["visual"]) and s["visual"] not in ("00-portada",)
+        has_img = bool(s["visual"]) and not s["visual"].startswith("00-portada")
         bw = 5.6 if has_img else 11.8
         box = sl.shapes.add_textbox(Inches(0.7), Inches(1.8), Inches(bw), Inches(4.9)); tf = box.text_frame; tf.word_wrap = True
         for k, b in enumerate(s["bullets"]):
@@ -79,12 +92,12 @@ for i, s in enumerate(slides, 1):
             sl.shapes.add_picture(str(PNG / (s["visual"] + ".png")), Inches(6.55), Inches(1.75), width=Inches(6.4))
         if s["id"] == "cierre" and not has_img:
             pass
-        tb(sl, 0.6, 7.05, 9, 0.35, "Academia Eléctrica 360 · Electricidad desde cero · Lección 1 — Formación teórica, no habilita para trabajar en instalaciones", 10, False, GRAY)
+        tb(sl, 0.6, 7.05, 9, 0.35, f"Academia Eléctrica 360 · Electricidad desde cero · Lección {NUM} — Formación teórica, no habilita para trabajar en instalaciones", 10, False, GRAY)
         tb(sl, 12.2, 7.05, 0.8, 0.35, str(i), 12, True, GRAY, PP_ALIGN.RIGHT)
     sl.notes_slide.notes_text_frame.text = s["narration"]
-prs.core_properties.title = "Lección 1 · ¿Qué es la electricidad?"; prs.core_properties.author = "Academia Eléctrica 360"
+prs.core_properties.title = f"Lección {NUM} · {FULL}"; prs.core_properties.author = "Academia Eléctrica 360"
 (ROOT / "presentaciones").mkdir(exist_ok=True)
-prs.save(ROOT / "presentaciones/leccion-01-que-es-la-electricidad.pptx")
+prs.save(ROOT / f"presentaciones/{PFX}.pptx")
 
 # ------------------------------------------------------------------ PDF helpers
 for name, f in [("DJ", "DejaVuSans.ttf"), ("DJ-B", "DejaVuSans-Bold.ttf"), ("DJ-I", "DejaVuSans.ttf"), ("DJ-BI", "DejaVuSans-Bold.ttf")]:
@@ -172,7 +185,7 @@ for g in glos: flow.append(Paragraph(f"<b>{inline(g['term'])}.</b> {inline(g['de
 flow += [Spacer(1, 12), Paragraph("Fuentes y referencias", ST["h2"]),
          Paragraph("Contenido elaborado con fines educativos a partir de conocimientos estándar de física general y electrotecnia básica. Consulta la bibliografía y las fuentes documentadas en <i>/notebooklm/00_Biblioteca_Tecnica</i>. Las referencias normativas deben verificarse en la edición vigente del BOE antes de su uso profesional.", ST["small"]),
          Paragraph("Aviso de seguridad: esta formación es teórica. No manipules instalaciones eléctricas reales. Los trabajos eléctricos deben realizarlos profesionales cualificados y habilitados.", ST["small"])]
-build(ROOT / "manuales/leccion-01-que-es-la-electricidad.pdf", "Manual · Lección 1", flow, cover_page(["¿Qué es la", "electricidad?"], "Manual del alumno · Lección 1 · Módulo 1", "ELECTRICIDAD DESDE CERO"))
+build(ROOT / f"manuales/{PFX}.pdf", f"Manual · Lección {NUM}", flow, cover_page(COVER, f"Manual del alumno · Lección {NUM} · Módulo 1", "ELECTRICIDAD DESDE CERO"))
 
 # ------------------------------------------------------------------ guion PDF
 flow = [Paragraph("Guion del profesor y narración", ST["h1"]), Paragraph(f"Duración estimada: <b>{fmt_time(sum(s['seconds'] for s in slides))}</b> · {sum(s['words'] for s in slides)} palabras · español neutro · 140 palabras/minuto.", ST["body"])]
@@ -181,7 +194,7 @@ for i, s in enumerate(slides, 1):
     flow.append(KeepTogether([Paragraph(f"{i}. {inline(s['title'])} <font color='{GRAY}' size='9'>[{fmt_time(t)}]</font>", ST["h2"]),
         Paragraph("<b>Visual:</b> " + (s['visual'] or 'solo texto') + " · <b>En pantalla:</b> " + " · ".join(inline(b) for b in s['bullets']), ST["small"]), Spacer(1, 4),
         Paragraph(inline(s["narration"]), ST["body"])])); t += s["seconds"]
-build(ROOT / "manuales/leccion-01-guion-y-narracion.pdf", "Guion · Lección 1", flow, cover_page(["Guion del profesor", "y narración"], "Lección 1 · ¿Qué es la electricidad?", "MATERIAL DOCENTE"))
+build(ROOT / f"manuales/leccion-0{NUM}-guion-y-narracion.pdf", f"Guion · Lección {NUM}", flow, cover_page(["Guion del profesor", "y narración"], f"Lección {NUM} · {FULL}", "MATERIAL DOCENTE"))
 
 # ------------------------------------------------------------------ solucionario
 def qline(q, n):
@@ -202,5 +215,5 @@ flow = [Paragraph("Solucionario del examen", ST["h1"]), Paragraph("Documento exc
 for n, q in enumerate(exam["questions"], 1): flow += qline(q, n)
 flow += [Paragraph("Solucionario de la actividad", ST["h1"])]
 for n, q in enumerate(act["questions"], 1): flow += qline(q, n)
-build(ROOT / "evaluaciones/leccion-01-solucionario.pdf", "Solucionario · Lección 1", flow, cover_page(["Solucionario", "y evaluación"], "Lección 1 · Examen de 10 preguntas y actividad", "MATERIAL DOCENTE"))
-print("Documentos generados.")
+build(ROOT / f"evaluaciones/leccion-0{NUM}-solucionario.pdf", f"Solucionario · Lección {NUM}", flow, cover_page(["Solucionario", "y evaluación"], f"Lección {NUM} · Examen de 10 preguntas y actividad", "MATERIAL DOCENTE"))
+print(f"Documentos de la lección {NUM} generados.")

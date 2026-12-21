@@ -3,13 +3,13 @@
 Fecha: 21/12/2026
 
 ## 1. Qué se ha construido
-Un campus web funcional (no una maqueta): registro/login, panel del alumno, curso «Electricidad desde cero» con su estructura completa de 8 módulos y 26 lecciones (solo la lección 1.1 producida), laboratorio virtual con 4 simuladores, motor de evaluación con 8 tipos de pregunta, progreso/XP/insignias/rachas, certificados PDF verificables, panel de administración con roles, adaptador Hotmart, material para NotebookLM y documentos descargables (PPTX, manuales PDF, solucionario).
+Un campus web funcional (no una maqueta): registro/login, panel del alumno, curso «Electricidad desde cero» con su estructura completa de 8 módulos y 26 lecciones (producido el módulo 1 completo: lecciones 1.1 a 1.4), laboratorio virtual con 4 simuladores, motor de evaluación con 8 tipos de pregunta, progreso/XP/insignias/rachas, certificados PDF verificables, panel de administración con roles, adaptador Hotmart, material para NotebookLM y documentos descargables (PPTX, manuales PDF, solucionario).
 
 ## 2. Tecnología
 Next.js 16 · React 19 · TypeScript · Tailwind v4 · PostgreSQL · Server Actions · pdfkit · vitest · Playwright. Detalle en `ARQUITECTURA.md`.
 
 ## 3. Funciones terminadas y probadas
-Registro/login con sesiones seguras y límite de intentos · matrícula (demo/admin/compra de prueba) · lección 1 (15 diapositivas ≈ 13 min, apuntes, glosario de 22 términos, 3 descargas) · actividad (8 ítems) y examen (10 preguntas, 3 intentos, corrección en servidor) · simuladores: circuito básico (MNA), Ley de Ohm con desarrollo, serie/paralelo, polímetro, y 6 retos validados en servidor · progreso persistente · certificado de lección con verificación pública · panel admin: cursos, módulos, lecciones, subida de vídeo/PDF, preguntas, matrículas, alumnos, resultados, certificados (revocar), usuarios/roles, Hotmart, auditoría. Evidencia: `INFORME_PRUEBAS.md` (46 pruebas automáticas + 38 + 6 + 6 comprobaciones E2E).
+Registro/login con sesiones seguras y límite de intentos · matrícula (demo/admin/compra de prueba) · módulo 1 completo, 4 lecciones (clase de 7 a 13 min, apuntes, glosario, 3 descargas por lección, actividad de 8 ítems y examen de 10 preguntas con 3 intentos y corrección en servidor) · simuladores: circuito básico (MNA), Ley de Ohm con desarrollo, serie/paralelo, polímetro, y 6 retos validados en servidor · progreso persistente · certificado de lección con verificación pública · panel admin: cursos, módulos, lecciones, subida de vídeo/PDF, preguntas, matrículas, alumnos, resultados, certificados (revocar), usuarios/roles, Hotmart, auditoría. Evidencia: `INFORME_PRUEBAS.md` (72 pruebas automáticas + 38 + 14 + 6 + 6 comprobaciones E2E).
 
 ## 4. Pruebas ejecutadas
 Ver `INFORME_PRUEBAS.md`. Todo en verde en la última ejecución.
@@ -18,7 +18,7 @@ Ver `INFORME_PRUEBAS.md`. Todo en verde en la última ejecución.
 Cinco durante QA (build con Tailwind v4 y Server Actions, etiquetas de corrección, ruido numérico del simulador, etc.); listados en el informe.
 
 ## 6. Pendiente / limitaciones (importante)
-- **25 de 26 lecciones sin producir**; los departamentos 02–06 están solo estructurados.
+- **22 de 26 lecciones sin producir** (módulos 2–8); los departamentos 02–06 están solo estructurados. Las lecciones 1.2–1.4 han tenido revisión interna, no de un especialista externo.
 - **No hay vídeo grabado**: la clase es diapositivas + narración de voz del navegador. Para vídeo real hay que grabarlo y subirlo desde el panel.
 - **Contenido normativo sin contrastar** con el BOE (REBT, RD 614/2001, RD 337/2014, RD 223/2008): el entorno no tuvo acceso. Pendiente de revisión técnica; alta tensión exige especialista.
 - **Hotmart no probado contra el servicio real.**

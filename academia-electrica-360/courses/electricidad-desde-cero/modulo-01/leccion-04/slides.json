@@ -1,0 +1,181 @@
+[
+ {
+  "id": "portada",
+  "title": "Lección 4 · Unidades y prefijos del Sistema Internacional",
+  "bullets": [
+   "Electricidad desde cero · Módulo 1",
+   "Leer y escribir cualquier valor eléctrico"
+  ],
+  "visual": "00-portada-04",
+  "narration": "Bienvenido a la última lección del módulo uno. Hasta ahora has conocido la tensión, la intensidad, la resistencia y el circuito. Hoy aprenderás el lenguaje con el que se expresan todas esas magnitudes: las unidades del Sistema Internacional y sus prefijos. Parece un tema menor, pero la mayoría de los errores de cálculo en electricidad no vienen de la teoría, sino de confundir miliamperios con amperios o kiloohmios con ohmios.",
+  "words": 70,
+  "seconds": 30
+ },
+ {
+  "id": "objetivos",
+  "title": "Qué vas a aprender",
+  "bullets": [
+   "Qué es el Sistema Internacional de Unidades",
+   "Unidades eléctricas básicas y sus símbolos",
+   "Prefijos: kilo, mega, mili, micro",
+   "Convertir entre múltiplos y submúltiplos",
+   "Evitar los errores más frecuentes"
+  ],
+  "visual": null,
+  "narration": "Al terminar esta lección sabrás qué es el Sistema Internacional de Unidades y cuáles son las unidades de las magnitudes eléctricas que ya conoces. Dominarás los prefijos más habituales y sabrás convertir valores de un prefijo a otro. Y conocerás los errores más frecuentes, para no cometerlos. Tendrás además un laboratorio virtual donde el simulador de ley de Ohm te deja elegir miliamperios y kiloohmios.",
+  "words": 65,
+  "seconds": 28
+ },
+ {
+  "id": "si",
+  "title": "El Sistema Internacional de Unidades",
+  "bullets": [
+   "Sistema de unidades de uso mundial en ciencia y técnica",
+   "Siete unidades básicas; el resto se derivan de ellas",
+   "Escribir bien una unidad evita errores"
+  ],
+  "visual": null,
+  "narration": "El Sistema Internacional de Unidades, abreviado SI, es el sistema de medida que se utiliza en ciencia y técnica en casi todo el mundo. Parte de siete unidades básicas, entre ellas el segundo para el tiempo y el amperio para la intensidad de corriente, y el resto de unidades se derivan de ellas. Usar un sistema común permite que un técnico en un país entienda las medidas de otro. Por eso es tan importante escribir correctamente cada unidad y su símbolo.",
+  "words": 81,
+  "seconds": 35
+ },
+ {
+  "id": "unidades",
+  "title": "Unidades eléctricas básicas",
+  "bullets": [
+   "Tensión: voltio (V)",
+   "Intensidad: amperio (A)",
+   "Resistencia: ohmio (Ω)",
+   "Carga: culombio (C) · Tiempo: segundo (s)",
+   "Potencia: vatio (W) · Energía: julio (J)"
+  ],
+  "visual": null,
+  "narration": "Estas son las unidades que más vas a usar. La tensión se mide en voltios, con símbolo V mayúscula. La intensidad, en amperios, A mayúscula. La resistencia, en ohmios, con la letra griega omega mayúscula. La carga, en culombios, C. El tiempo, en segundos, con s minúscula. Y avanzando en el curso conocerás la potencia, en vatios, y la energía, en julios. Observa que los símbolos de unidades que provienen de nombres de personas se escriben con mayúscula, como V de Volta o A de Ampère, mientras que el segundo se escribe con minúscula.",
+  "words": 94,
+  "seconds": 40
+ },
+ {
+  "id": "prefijos",
+  "title": "Prefijos más habituales",
+  "bullets": [
+   "giga G = 10⁹ · mega M = 10⁶ · kilo k = 10³",
+   "mili m = 10⁻³ · micro µ = 10⁻⁶ · nano n = 10⁻⁹",
+   "Cada paso de la escalera multiplica o divide por 1 000"
+  ],
+  "visual": "11-prefijos",
+  "narration": "Los valores eléctricos pueden ser enormes o diminutos, así que se usan prefijos. Kilo, con k minúscula, significa mil. Mega, con M mayúscula, significa un millón. Giga significa mil millones. En el otro sentido, mili, con m minúscula, significa una milésima; micro, con la letra griega mu, una millonésima; y nano, una milmillonésima. Cada escalón de la escalera multiplica o divide por mil. Fíjate en que la diferencia entre m minúscula y M mayúscula es de mil millones de veces: es el error más grave que puedes cometer.",
+  "words": 88,
+  "seconds": 38
+ },
+ {
+  "id": "conversion",
+  "title": "Cómo convertir",
+  "bullets": [
+   "Para pasar a la unidad base: multiplica o divide por 1 000 por cada escalón",
+   "mA → A: dividir entre 1 000",
+   "kΩ → Ω: multiplicar por 1 000",
+   "Comprueba que el resultado tiene sentido"
+  ],
+  "visual": "11-prefijos",
+  "narration": "Convertir es muy sencillo si piensas en la escalera. Para pasar de miliamperios a amperios, divides entre mil, porque un amperio contiene mil miliamperios. Para pasar de kiloohmios a ohmios, multiplicas por mil, porque un kiloohmio contiene mil ohmios. Siempre que termines una conversión, comprueba que el resultado tiene sentido: si conviertes a una unidad mayor, el número debe hacerse más pequeño; si conviertes a una unidad menor, el número debe hacerse más grande.",
+  "words": 74,
+  "seconds": 32
+ },
+ {
+  "id": "ejemplos",
+  "title": "Ejemplos resueltos",
+  "bullets": [
+   "250 mA = 0,25 A",
+   "4,7 kΩ = 4 700 Ω",
+   "1 500 mV = 1,5 V",
+   "470 µA = 0,00047 A = 0,47 mA"
+  ],
+  "visual": null,
+  "narration": "Veamos ejemplos. Doscientos cincuenta miliamperios son cero coma veinticinco amperios, porque dividimos entre mil. Cuatro coma siete kiloohmios son cuatro mil setecientos ohmios, porque multiplicamos por mil. Mil quinientos milivoltios son uno coma cinco voltios. Y cuatrocientos setenta microamperios son cero coma cero cero cero cuatrocientos setenta y siete amperios, o lo que es lo mismo, cero coma cuarenta y siete miliamperios. Practica cada uno en voz alta hasta que te resulte natural.",
+  "words": 73,
+  "seconds": 31
+ },
+ {
+  "id": "cientifica",
+  "title": "Notación científica",
+  "bullets": [
+   "Se escribe un número como a × 10ⁿ",
+   "4 700 Ω = 4,7 × 10³ Ω",
+   "0,00047 A = 4,7 × 10⁻⁴ A",
+   "Los prefijos son un atajo de la notación científica"
+  ],
+  "visual": null,
+  "narration": "Otra forma de escribir números muy grandes o muy pequeños es la notación científica, que usa potencias de diez. Cuatro mil setecientos ohmios son cuatro coma siete por diez a la tres. Cuarenta y siete diezmilésimas de amperio son cuatro coma siete por diez a la menos cuatro. Verás que los prefijos no son más que un atajo para no escribir las potencias de diez: kilo es diez a la tres, mili es diez a la menos tres, y así sucesivamente. Tu calculadora y el laboratorio virtual manejan ambos formatos.",
+  "words": 90,
+  "seconds": 39
+ },
+ {
+  "id": "errores",
+  "title": "Errores frecuentes",
+  "bullets": [
+   "m (mili) ≠ M (mega)",
+   "k es minúscula; K no es el prefijo de kilo",
+   "Escribir A, V u Ω sin el prefijo cuando lo había",
+   "Olvidar convertir antes de calcular"
+  ],
+  "visual": null,
+  "narration": "Los errores más frecuentes son estos. Confundir mili con mega: una m minúscula o una M mayúscula cambian el valor mil millones de veces. Escribir kilo con mayúscula, cuando el símbolo correcto es k minúscula. Dejar un valor sin su prefijo, por ejemplo escribir veinte amperios cuando eran veinte miliamperios. Y olvidar convertir las unidades antes de calcular: si una resistencia está en kiloohmios y la tensión en voltios, la intensidad saldrá en miliamperios, y debes tenerlo en cuenta.",
+  "words": 79,
+  "seconds": 34
+ },
+ {
+  "id": "laboratorio",
+  "title": "Practica en el laboratorio virtual",
+  "bullets": [
+   "Entra en Laboratorio virtual → Ley de Ohm",
+   "Prueba el selector A / mA y Ω / kΩ",
+   "Observa cómo cambia el desarrollo del cálculo"
+  ],
+  "visual": "04-corriente",
+  "narration": "En el laboratorio virtual, el simulador de la ley de Ohm te deja introducir las intensidades en amperios o miliamperios y las resistencias en ohmios o kiloohmios. Prueba con doce voltios y dos kiloohmios, observa el resultado y fíjate en cómo se desarrolla la cuenta paso a paso. Cambia después a miliamperios y comprueba que el resultado es coherente. Es una forma excelente de interiorizar las conversiones.",
+  "words": 67,
+  "seconds": 29
+ },
+ {
+  "id": "seguridad",
+  "title": "Seguridad: leer valores no es manipular",
+  "bullets": [
+   "Lección teórica y educativa",
+   "Una unidad bien leída no hace seguro un equipo",
+   "No manipules instalaciones ni aparatos conectados",
+   "Trabajos reales: profesionales cualificados"
+  ],
+  "visual": "07-seguridad",
+  "narration": "Una última advertencia. Saber leer valores y convertir unidades es una competencia teórica; no te capacita para intervenir en instalaciones o aparatos conectados. Las placas de características y los datos técnicos de un equipo los interpretan, y los equipos los manipulan, profesionales cualificados y habilitados, conforme a la normativa vigente. Esta academia ofrece formación teórica y educativa.",
+  "words": 57,
+  "seconds": 24
+ },
+ {
+  "id": "resumen",
+  "title": "Resumen",
+  "bullets": [
+   "V, A, Ω, C, s, W, J",
+   "k = 10³ · M = 10⁶ · G = 10⁹ · m = 10⁻³ · µ = 10⁻⁶ · n = 10⁻⁹",
+   "Convierte multiplicando o dividiendo por 1 000 por escalón",
+   "m ≠ M: cuidado con la mayúscula"
+  ],
+  "visual": "08-resumen",
+  "narration": "Repasemos. Las unidades básicas son el voltio, el amperio, el ohmio, el culombio y el segundo, y más adelante el vatio y el julio. Los prefijos kilo, mega y giga multiplican por mil, un millón y mil millones; mili, micro y nano dividen entre mil, un millón y mil millones. Convierte siempre por escalones de mil y comprueba que el resultado tiene sentido. Y cuidado con confundir la m minúscula con la M mayúscula.",
+  "words": 74,
+  "seconds": 32
+ },
+ {
+  "id": "cierre",
+  "title": "Has completado el módulo 1",
+  "bullets": [
+   "1. Repasa los apuntes y descarga el manual",
+   "2. Haz la actividad con conversiones",
+   "3. Practica en el laboratorio virtual",
+   "4. Realiza el examen de 10 preguntas"
+  ],
+  "visual": "00-portada-04",
+  "narration": "Has completado la última clase del módulo uno. Repasa los apuntes, haz la actividad con conversiones y realiza el examen. En el siguiente módulo estudiaremos la ley de Ohm, la potencia y la energía eléctrica, y todo lo que has aprendido aquí te servirá de base. Gracias por estudiar con nosotros.",
+  "words": 51,
+  "seconds": 22
+ }
+]

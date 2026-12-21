@@ -49,7 +49,8 @@ export async function processHotmartEvent(payload: unknown, opts: { isTest: bool
       if (ev.action === "grant") {
         await c.query(
           `INSERT INTO enrollments(user_id,course_id,status,source) VALUES ($1,$2,'active',$3)
-           ON CONFLICT (user_id,course_id) DO UPDATE SET status='active', source=EXCLUDED.source, updated_at=now()`,
+           ON CONFLICT (user_id,course_id) DO UPDATE SET status='active', updated_at=now(),
+             source = CASE WHEN enrollments.status='active' AND enrollments.source IN ('admin','demo') THEN enrollments.source ELSE EXCLUDED.source END`,
           [u.id, courseId, opts.isTest ? "test" : "hotmart"]);
       } else {
         // Solo se retira el acceso si no queda ninguna otra compra aprobada del mismo curso para ese correo

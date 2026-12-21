@@ -1,3 +1,3 @@
 # Explicaciones · Fundamentos
 
-Las explicaciones de la Lección 1 están en `apuntes_leccion_01_que_es_la_electricidad.md`. El resto, pendiente de producción.
+Las explicaciones del módulo 1 están en los archivos `apuntes_leccion_0X.md`. El resto del departamento, pendiente de producción.

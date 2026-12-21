@@ -1,0 +1,197 @@
+[
+ {
+  "id": "portada",
+  "title": "Lección 3 · El circuito eléctrico y sus componentes",
+  "bullets": [
+   "Electricidad desde cero · Módulo 1",
+   "Fuente, conductores, receptor y maniobra"
+  ],
+  "visual": "00-portada-03",
+  "narration": "Bienvenido a la tercera lección del módulo uno. Ya sabes qué son la tensión, la intensidad y la resistencia. Ahora vamos a ver dónde ocurren: en el circuito eléctrico. Aprenderás de qué partes se compone, cómo se representan con símbolos, qué diferencia hay entre un circuito abierto y uno cerrado, y cómo se conectan los receptores en serie o en paralelo. Al final podrás practicar montando circuitos en el laboratorio virtual.",
+  "words": 71,
+  "seconds": 30
+ },
+ {
+  "id": "objetivos",
+  "title": "Qué vas a aprender",
+  "bullets": [
+   "Qué es un circuito eléctrico",
+   "Sus partes: fuente, conductores, receptor, maniobra y protección",
+   "Símbolos básicos",
+   "Circuito abierto, cerrado y cortocircuito",
+   "Conexión en serie y en paralelo (introducción)"
+  ],
+  "visual": null,
+  "narration": "En esta lección aprenderás qué es un circuito eléctrico y cuáles son sus partes fundamentales. Conocerás los símbolos básicos con los que se dibujan los esquemas. Distinguirás el circuito abierto del cerrado y entenderás, a nivel conceptual, qué es un cortocircuito y por qué es peligroso. Y verás de forma introductoria las dos formas básicas de conectar receptores: en serie y en paralelo, que estudiaremos en detalle en el módulo tres.",
+  "words": 71,
+  "seconds": 30
+ },
+ {
+  "id": "que-es",
+  "title": "¿Qué es un circuito eléctrico?",
+  "bullets": [
+   "Camino cerrado para la corriente",
+   "Une los dos polos de una fuente",
+   "Incluye al menos un receptor que aprovecha la energía"
+  ],
+  "visual": "06-circuito-abierto-cerrado",
+  "narration": "Un circuito eléctrico es un conjunto de elementos conectados que forman un camino cerrado por el que puede circular la corriente. Ese camino parte de un polo de la fuente, atraviesa los receptores y regresa al otro polo. Sin camino cerrado no hay corriente, por muy grande que sea la tensión. Piensa en una linterna: la pila, los contactos, el interruptor y la bombilla forman un circuito completo.",
+  "words": 68,
+  "seconds": 29
+ },
+ {
+  "id": "partes",
+  "title": "Partes de un circuito",
+  "bullets": [
+   "Fuente: proporciona la tensión",
+   "Conductores: unen los elementos",
+   "Receptor: transforma la energía (luz, calor, movimiento)",
+   "Elementos de maniobra: interruptor, pulsador",
+   "Elementos de protección: fusible y similares"
+  ],
+  "visual": "10-componentes-circuito",
+  "narration": "Un circuito básico tiene cuatro o cinco partes. La fuente, que proporciona la tensión: una pila o una batería. Los conductores, normalmente cables de cobre, que unen todos los elementos. El receptor, que transforma la energía eléctrica en otra forma: luz en una bombilla, calor en una estufa, movimiento en un motor. Los elementos de maniobra, como el interruptor, que permiten abrir o cerrar el circuito. Y los elementos de protección, como el fusible, que limitan los riesgos si algo falla.",
+  "words": 81,
+  "seconds": 35
+ },
+ {
+  "id": "simbolos",
+  "title": "Símbolos básicos",
+  "bullets": [
+   "Batería: dos rayas, una larga y una corta",
+   "Interruptor: contacto móvil",
+   "Bombilla: círculo con aspa o filamento",
+   "Resistencia: zigzag o rectángulo",
+   "Fusible: rectángulo atravesado por una línea"
+  ],
+  "visual": "10-componentes-circuito",
+  "narration": "Para dibujar los circuitos se usan símbolos normalizados, de forma que cualquier persona pueda leer un esquema. La batería se dibuja con dos rayas paralelas, una larga que es el polo positivo y una corta que es el negativo. El interruptor, como una línea con un contacto móvil. La bombilla, como un círculo con un filamento o un aspa. La resistencia, como un zigzag o un pequeño rectángulo. Y el fusible, como un rectángulo atravesado por una línea. En el laboratorio virtual verás estos símbolos en acción.",
+  "words": 87,
+  "seconds": 37
+ },
+ {
+  "id": "abierto-cerrado",
+  "title": "Circuito abierto y cerrado",
+  "bullets": [
+   "Cerrado: camino continuo → circula corriente",
+   "Abierto: camino interrumpido → no circula corriente",
+   "El interruptor abre o cierra el camino"
+  ],
+  "visual": "06-circuito-abierto-cerrado",
+  "narration": "Un circuito cerrado tiene un camino continuo entre los dos polos de la fuente, y por él circula la corriente: la bombilla luce. Un circuito abierto tiene el camino interrumpido, por ejemplo con un interruptor abierto o un cable desconectado, y no circula corriente: la bombilla no luce. Fíjate en algo importante: en un circuito abierto sigue habiendo tensión en la fuente, pero no hay corriente. La tensión está disponible, pero no hay camino por el que moverse.",
+  "words": 78,
+  "seconds": 33
+ },
+ {
+  "id": "serie",
+  "title": "Conexión en serie",
+  "bullets": [
+   "Los receptores forman un único camino",
+   "Misma intensidad en todos",
+   "Las tensiones se reparten",
+   "Si uno se interrumpe, se interrumpe todo"
+  ],
+  "visual": null,
+  "narration": "Cuando conectamos varios receptores uno detrás de otro, formando un único camino, decimos que están en serie. Por todos pasa la misma intensidad de corriente, y la tensión de la fuente se reparte entre ellos. Si uno de ellos se interrumpe, por ejemplo una bombilla que se funde, se interrumpe el camino y los demás dejan de funcionar. Era el caso de algunas guirnaldas antiguas de luces: si una bombilla fallaba, se apagaba toda la guirnalda.",
+  "words": 76,
+  "seconds": 33
+ },
+ {
+  "id": "paralelo",
+  "title": "Conexión en paralelo",
+  "bullets": [
+   "Cada receptor tiene su propio camino (rama)",
+   "Misma tensión en todos",
+   "Las intensidades se suman",
+   "Si uno falla, los demás siguen funcionando"
+  ],
+  "visual": null,
+  "narration": "En la conexión en paralelo, cada receptor tiene su propia rama conectada directamente a los dos polos de la fuente. Todos reciben la misma tensión, y la intensidad total que entrega la fuente es la suma de las intensidades de cada rama. Si un receptor falla, los demás siguen funcionando. Por eso las instalaciones de una vivienda están pensadas con receptores en paralelo: apagar una lámpara no apaga el resto. En el módulo tres calcularás con detalle ambos casos.",
+  "words": 79,
+  "seconds": 34
+ },
+ {
+  "id": "cortocircuito",
+  "title": "Cortocircuito: concepto",
+  "bullets": [
+   "Camino de muy poca resistencia entre los polos",
+   "La intensidad se dispara",
+   "Se genera mucho calor",
+   "Por eso existen las protecciones"
+  ],
+  "visual": null,
+  "narration": "Un cortocircuito se produce cuando los dos polos de una fuente quedan unidos por un camino de resistencia muy pequeña, sin pasar por un receptor. Como la resistencia es mínima, la intensidad puede alcanzar valores muy elevados, y eso genera un calentamiento intenso que puede dañar los conductores, provocar incendios o causar otros accidentes. Por eso los circuitos reales incluyen protecciones, como los fusibles, que cortan el circuito cuando la corriente supera un valor seguro. Es un concepto que debes conocer, nunca algo que debas provocar.",
+  "words": 86,
+  "seconds": 37
+ },
+ {
+  "id": "proteccion",
+  "title": "Fusible: protección básica",
+  "bullets": [
+   "Un hilo calibrado que se funde si pasa demasiada corriente",
+   "Abre el circuito y evita daños mayores",
+   "Se sustituye, no se «puentea»",
+   "Existen otras protecciones, que verás más adelante"
+  ],
+  "visual": null,
+  "narration": "El fusible es la protección más sencilla de entender: contiene un hilo calibrado que se funde si la corriente supera su valor nominal, abriendo el circuito. Así se evita que los conductores se calienten peligrosamente. Un fusible fundido nunca debe puentearse ni sustituirse por algo que no esté diseñado para ello. Existen otros dispositivos de protección más modernos, que conocerás en módulos posteriores. Por ahora basta con entender la idea: proteger es parte esencial del diseño de cualquier circuito.",
+  "words": 79,
+  "seconds": 34
+ },
+ {
+  "id": "laboratorio",
+  "title": "Practica en el laboratorio virtual",
+  "bullets": [
+   "Entra en Laboratorio virtual → Circuito básico",
+   "Añade batería, interruptor y bombilla y conecta los terminales",
+   "Abre y cierra el interruptor y observa",
+   "Resuelve los retos «Circuito cerrado» y «Circuito abierto»"
+  ],
+  "visual": "06-circuito-abierto-cerrado",
+  "narration": "Ahora te propongo una práctica en el laboratorio virtual. Entra en el simulador de circuito básico. Añade una batería, un interruptor y una bombilla. Conecta los terminales haciendo clic en un círculo y luego en otro. Cierra el interruptor y comprueba que la bombilla luce. Ábrelo y observa que se apaga. Después, prueba a resolver los retos de circuito cerrado y circuito abierto. Es un entorno completamente virtual: puedes equivocarte tantas veces como quieras sin ningún riesgo.",
+  "words": 77,
+  "seconds": 33
+ },
+ {
+  "id": "seguridad",
+  "title": "Seguridad: simulador no es instalación real",
+  "bullets": [
+   "Lección teórica y educativa",
+   "No montes circuitos con la red doméstica",
+   "No manipules enchufes ni aparatos conectados",
+   "Los trabajos reales los hacen profesionales cualificados"
+  ],
+  "visual": "07-seguridad",
+  "narration": "Recuerda siempre la diferencia entre el simulador y la realidad. Aquí puedes crear un cortocircuito virtual y no pasa nada. En la realidad, un cortocircuito puede provocar quemaduras, incendios o algo peor. Por eso no debes montar circuitos con la red doméstica, ni manipular enchufes o aparatos conectados. Los trabajos en instalaciones reales deben hacerlos profesionales cualificados y habilitados, conforme a la normativa vigente.",
+  "words": 64,
+  "seconds": 27
+ },
+ {
+  "id": "resumen",
+  "title": "Resumen",
+  "bullets": [
+   "Circuito = camino cerrado: fuente, conductores, receptor, maniobra y protección",
+   "Cerrado: circula corriente; abierto: no",
+   "Serie: misma intensidad; paralelo: misma tensión",
+   "Cortocircuito: mucha intensidad y calor; las protecciones lo limitan"
+  ],
+  "visual": "08-resumen",
+  "narration": "Resumamos. Un circuito es un camino cerrado formado por fuente, conductores, receptores, elementos de maniobra y de protección. Si está cerrado circula corriente, si está abierto no. En serie, la intensidad es la misma y la tensión se reparte. En paralelo, la tensión es la misma y las intensidades se suman. Un cortocircuito produce intensidades muy altas y calor, y por eso existen las protecciones.",
+  "words": 65,
+  "seconds": 28
+ },
+ {
+  "id": "cierre",
+  "title": "Ahora te toca a ti",
+  "bullets": [
+   "1. Repasa los apuntes y descarga el manual",
+   "2. Haz la actividad interactiva",
+   "3. Monta los circuitos en el laboratorio virtual",
+   "4. Realiza el examen de 10 preguntas"
+  ],
+  "visual": "00-portada-03",
+  "narration": "Has terminado la clase. Repasa los apuntes, descarga el manual, haz la actividad y, sobre todo, practica en el laboratorio. Cuando te sientas seguro, realiza el examen. En la próxima lección veremos las unidades del Sistema Internacional y los prefijos, para que puedas leer y escribir cualquier valor eléctrico. Gracias por estudiar con nosotros.",
+  "words": 54,
+  "seconds": 23
+ }
+]

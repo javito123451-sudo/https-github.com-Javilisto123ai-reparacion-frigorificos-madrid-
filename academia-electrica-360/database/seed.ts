@@ -46,22 +46,23 @@ async function main() {
     for (const [mi, m] of course.modules.entries()) {
       const mr = await db.query("INSERT INTO modules(course_id,title,summary,position,published) VALUES ($1,$2,$3,$4,true) RETURNING id", [courseId, m.title, m.summary, mi + 1]);
       for (const [li, l] of m.lessons.entries()) {
-        if (mi === 0 && li === 0) {
-          const dir = "courses/electricidad-desde-cero/modulo-01/leccion-01";
+        if (l.status === "published") {
+          const dir = `courses/electricidad-desde-cero/modulo-${String(mi + 1).padStart(2, "0")}/leccion-${String(li + 1).padStart(2, "0")}`;
           const meta = json(`${dir}/leccion.json`);
           const slides = json(`${dir}/slides.json`);
           const r = await db.query(
             "INSERT INTO lessons(module_id,slug,title,position,status,duration_min,objectives,content_md,slides,glossary) VALUES ($1,$2,$3,$4,'published',$5,$6,$7,$8,$9) RETURNING id",
             [mr.rows[0].id, meta.slug, meta.title, li + 1, meta.duration_min, JSON.stringify(meta.objectives), read(`${dir}/apuntes.md`), JSON.stringify(slides), read(`${dir}/glosario.json`)]);
-          lessonOneId = r.rows[0].id;
+          const lessonId = r.rows[0].id;
+          if (!lessonOneId) lessonOneId = lessonId;
           for (const rs of meta.resources) {
             if (!fs.existsSync(path.join(ROOT, rs.file))) throw new Error("Falta el recurso " + rs.file + " (ejecuta npm run assets:build)");
             await db.query("INSERT INTO resources(lesson_id,course_id,title,kind,file_path,mime,library,staff_only) VALUES ($1,$2,$3,$4,$5,$6,$7,$8)",
-              [lessonOneId, courseId, rs.title, rs.kind, rs.file, rs.mime, !rs.staffOnly, !!rs.staffOnly]);
+              [lessonId, courseId, rs.title, rs.kind, rs.file, rs.mime, !rs.staffOnly, !!rs.staffOnly]);
           }
           for (const f of ["actividad", "examen"]) {
             const z = json(`${dir}/${f}.json`);
-            const zr = await db.query("INSERT INTO quizzes(lesson_id,kind,title,intro,pass_percent,max_attempts,published) VALUES ($1,$2,$3,$4,$5,$6,true) RETURNING id", [lessonOneId, z.kind, z.title, z.intro, z.pass_percent, z.max_attempts]);
+            const zr = await db.query("INSERT INTO quizzes(lesson_id,kind,title,intro,pass_percent,max_attempts,published) VALUES ($1,$2,$3,$4,$5,$6,true) RETURNING id", [lessonId, z.kind, z.title, z.intro, z.pass_percent, z.max_attempts]);
             for (const [qi, qq] of z.questions.entries())
               await db.query("INSERT INTO questions(quiz_id,position,type,prompt,data,solution,explanation,points,review_topic) VALUES ($1,$2,$3,$4,$5,$6,$7,$8,$9)",
                 [zr.rows[0].id, qi + 1, qq.type, qq.prompt, JSON.stringify(qq.data), JSON.stringify(qq.solution), qq.explanation, qq.points, qq.review_topic]);

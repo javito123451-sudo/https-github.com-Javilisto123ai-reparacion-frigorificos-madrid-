@@ -12,7 +12,7 @@ Next.js 16 (App Router, Server Actions, Turbopack) · React 19 · TypeScript · 
 | `simuladores/` | Lógica física pura y probada: MNA para circuitos (`circuit.ts`), Ley de Ohm, serie/paralelo, polímetro. |
 | `evaluaciones/` | Esquemas, corrección (`engine.ts`) y gamificación. |
 | `database/` | Migraciones SQL, seed. |
-| `courses/` | Contenido fuente del curso y de la lección 1 (JSON/Markdown). |
+| `courses/` | Contenido fuente del curso y de las lecciones 1.1–1.4 (JSON/Markdown). Se regenera con `scripts/write_lessons.py` (lecciones 2–4) y `scripts/build_documents.py` (PPTX/PDF). |
 | `notebooklm/` | Material para importación manual en NotebookLM. |
 | `presentaciones/`, `manuales/`, `evaluaciones/*.pdf` | PPTX, PDF de la lección y solucionario. |
 | `certificados/` | Muestra de certificado (cuenta ficticia, generado por el sistema). |

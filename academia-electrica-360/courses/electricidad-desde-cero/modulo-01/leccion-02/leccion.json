@@ -1,0 +1,39 @@
+{
+  "slug": "magnitudes-electricas",
+  "title": "Magnitudes eléctricas: tensión, intensidad y resistencia",
+  "duration_min": 8,
+  "objectives": [
+    "Definir la tensión y su unidad, el voltio.",
+    "Definir la intensidad de corriente y calcularla con I = Q / t.",
+    "Definir la resistencia y explicar de qué depende.",
+    "Usar la analogía hidráulica con sus límites.",
+    "Relacionar cualitativamente tensión, intensidad y resistencia."
+  ],
+  "resources": [
+    {
+      "title": "Manual de la lección 2 (PDF)",
+      "kind": "pdf",
+      "file": "manuales/leccion-02-magnitudes-electricas.pdf",
+      "mime": "application/pdf"
+    },
+    {
+      "title": "Presentación de la lección 2 (PowerPoint)",
+      "kind": "pptx",
+      "file": "presentaciones/leccion-02-magnitudes-electricas.pptx",
+      "mime": "application/vnd.openxmlformats-officedocument.presentationml.presentation"
+    },
+    {
+      "title": "Guion del profesor y narración (PDF)",
+      "kind": "pdf",
+      "file": "manuales/leccion-02-guion-y-narracion.pdf",
+      "mime": "application/pdf"
+    },
+    {
+      "title": "Solucionario del examen (PDF — solo personal docente)",
+      "kind": "pdf",
+      "file": "evaluaciones/leccion-02-solucionario.pdf",
+      "mime": "application/pdf",
+      "staffOnly": true
+    }
+  ]
+}

@@ -24,7 +24,7 @@ async function correctAnswers(quizId: number) {
 beforeAll(async () => {
   const row = await one<any>("INSERT INTO users(name,email,password_hash,role,level) VALUES ('Alumno de pruebas',$1,$2,'alumno','principiante') RETURNING id,name,email,role", [EMAIL, await hashPassword("Prueba12345")]);
   user = { id: row.id, name: row.name, email: row.email, role: "alumno" } as SessionUser;
-  const l = await one<any>("SELECT l.id, m.course_id FROM lessons l JOIN modules m ON m.id=l.module_id WHERE l.status='published' LIMIT 1");
+  const l = await one<any>("SELECT l.id, m.course_id FROM lessons l JOIN modules m ON m.id=l.module_id WHERE l.status='published' ORDER BY l.id LIMIT 1");
   lessonId = l.id; courseId = l.course_id;
   actId = (await one<any>("SELECT id FROM quizzes WHERE lesson_id=$1 AND kind='activity'", [lessonId]))!.id;
   examId = (await one<any>("SELECT id FROM quizzes WHERE lesson_id=$1 AND kind='exam'", [lessonId]))!.id;
@@ -48,6 +48,15 @@ describe("acceso y evaluación", () => {
     expect((await one<any>("SELECT status FROM enrollments WHERE user_id=$1 AND course_id=$2", [user.id, courseId]))?.status).toBe("revoked");
     await processHotmartEvent(ev("PURCHASE_APPROVED", "itest-3-" + EMAIL), { isTest: true });
     expect((await one<any>("SELECT status FROM enrollments WHERE user_id=$1 AND course_id=$2", [user.id, courseId]))?.status).toBe("active");
+  });
+  it("una compra no pisa una matrícula concedida por el administrador (ni un reembolso la revoca)", async () => {
+    const other = await one<any>("INSERT INTO users(name,email,password_hash,role) VALUES ('Admin-enr',$1,'x','alumno') RETURNING id", ["adm-" + EMAIL]);
+    await q("INSERT INTO enrollments(user_id,course_id,status,source) VALUES ($1,$2,'active','admin')", [other.id, courseId]);
+    const ev = (t: string, id: string) => ({ id, event: t, data: { product: { id: "TEST-PRODUCT" }, buyer: { email: "adm-" + EMAIL, name: "X" }, purchase: { transaction: "HPADM-" + EMAIL, price: { value: 39, currency_value: "EUR" } } } });
+    await processHotmartEvent(ev("PURCHASE_APPROVED", "itest-a1-" + EMAIL), { isTest: true });
+    await processHotmartEvent(ev("PURCHASE_REFUNDED", "itest-a2-" + EMAIL), { isTest: true });
+    expect((await one<any>("SELECT status, source FROM enrollments WHERE user_id=$1", [other.id]))).toMatchObject({ status: "active", source: "admin" });
+    await q("DELETE FROM purchases WHERE email=$1", ["adm-" + EMAIL]); await q("DELETE FROM users WHERE id=$1", [other.id]);
   });
   it("un intento incorrecto se registra pero no completa la lección ni da certificado", async () => {
     const r = await submitAttempt(user, examId, {});

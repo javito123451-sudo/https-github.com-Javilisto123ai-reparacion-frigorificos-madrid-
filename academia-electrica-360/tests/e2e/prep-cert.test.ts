@@ -7,7 +7,7 @@ import { markClassViewed } from "@/lib/progress";
 it("prepara alumno certificable", async () => {
   const email = process.env.PREP_EMAIL!;
   const u = await one<any>("INSERT INTO users(name,email,password_hash,role,level) VALUES ('Alumna Certificada (prueba)',$1,$2,'alumno','principiante') RETURNING id,name,email,role", [email, await hashPassword("ClaveCert-2026")]);
-  const l = await one<any>("SELECT l.id, m.course_id FROM lessons l JOIN modules m ON m.id=l.module_id WHERE l.status='published' LIMIT 1");
+  const l = await one<any>("SELECT l.id, m.course_id FROM lessons l JOIN modules m ON m.id=l.module_id WHERE l.status='published' ORDER BY l.id LIMIT 1");
   await q("INSERT INTO enrollments(user_id,course_id,status,source) VALUES ($1,$2,'active','test')", [u.id, l.course_id]);
   const ans = async (qid: number) => { const o: any = {}; for (const x of await questionsFor(qid)) { const s: any = x.solution; o[x.id] = ["mcq", "case", "tf"].includes(x.type) ? s.correct : x.type === "match" ? s.pairs : x.type === "identify" ? s.answers : x.type === "order" ? s.order : x.type === "fill" ? s.answers : String(s.value); } return o; };
   await markClassViewed(u.id, l.id);
