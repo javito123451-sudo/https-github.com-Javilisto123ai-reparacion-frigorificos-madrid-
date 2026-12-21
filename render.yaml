@@ -1,0 +1,41 @@
+# Despliegue de DEMOSTRACIÓN en Render (plan gratuito). No es una configuración de producción.
+databases:
+  - name: academia360-db
+    plan: free
+    region: frankfurt
+    databaseName: academia360_db
+    user: academia360_db_user
+    postgresMajorVersion: "16"
+
+services:
+  - type: web
+    name: academia360
+    runtime: node
+    plan: free
+    region: frankfurt
+    branch: claude/academia-electrica-360-mvp-txglsp
+    rootDir: academia-electrica-360
+    buildCommand: npm ci && npm run build
+    startCommand: npm run db:migrate && npm run db:seed && npm start
+    healthCheckPath: /login
+    envVars:
+      - key: NODE_VERSION
+        value: "22"
+      - key: DATABASE_URL
+        fromDatabase:
+          name: academia360-db
+          property: connectionString
+      - key: SESSION_SECRET
+        generateValue: true
+      - key: APP_URL
+        value: https://academia360.onrender.com
+      - key: SEED_DEMO_ACCOUNTS
+        value: "false"
+      - key: ADMIN_EMAIL
+        sync: false
+      - key: ADMIN_PASSWORD
+        sync: false
+      - key: AUTO_ENROLL_DEMO
+        value: "true"
+      - key: HOTMART_MODE
+        value: test
