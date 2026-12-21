@@ -181,7 +181,10 @@ export function simulate(circuit: Circuit, opts: { burnt?: Set<string> } = {}): 
       if (r === null) { conducting = false; current = 0; }
       else current = voltage / r;
     }
-    const power = c.kind === "battery" ? voltage * current : Math.abs(voltage * current);
+    // Ruido numérico del solver (conductancia mínima a masa): por debajo de 1 nV / 1 nA se considera cero.
+    const snap = (x: number) => (Math.abs(x) < 1e-9 ? 0 : x);
+    voltage = snap(voltage); current = snap(current);
+    const power = snap(c.kind === "battery" ? voltage * current : Math.abs(voltage * current));
     const cr: ComponentResult = { id: c.id, kind: c.kind, voltage, current, power, conducting };
     if (c.kind === "bulb") {
       const pn = c.watts ?? 3;

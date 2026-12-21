@@ -1,0 +1,28 @@
+// Comprueba emisión, descarga y verificación del certificado (alumno que cumple criterios) y su protección.
+import { createRequire } from "node:module"; import { execSync } from "node:child_process";
+const require = createRequire(import.meta.url); const { chromium } = require(process.env.PLAYWRIGHT_PATH || "playwright");
+const BASE = process.env.BASE_URL || "http://localhost:3100"; const email = `cert-${Date.now()}@academia360.test`;
+const SHOTS = new URL("./screens/", import.meta.url).pathname; let bad = 0;
+const check = (n, ok, x = "") => { console.log(`${ok ? "PASS" : "FAIL"}  ${n}${x ? " — " + x : ""}`); if (!ok) bad++; };
+console.log(execSync(`npx vitest run --config tests/e2e/vitest.prep.config.mts`, { encoding: "utf8", env: { ...process.env, PREP_EMAIL: email } }).split("\n").filter((l) => l.includes("PREP")).join("\n"));
+const b = await chromium.launch(); const c = await b.newContext({ viewport: { width: 1280, height: 900 } }); const p = await c.newPage();
+await p.goto(BASE + "/login"); await p.fill("#email", email); await p.fill("#password", "ClaveCert-2026");
+await Promise.all([p.waitForURL((u) => !u.pathname.startsWith("/login")), p.click("button:has-text('Entrar')")]);
+await p.goto(BASE + "/campus/certificados");
+await p.getByRole("button", { name: /Obtener certificado/ }).first().click();
+await p.waitForSelector("text=/AE360-/", { timeout: 10000 });
+const code = (await p.innerText("body")).match(/AE360-[A-Z0-9]{5}-[A-Z0-9]{5}/)?.[0];
+check("Certificado emitido al cumplir criterios", !!code, code);
+await p.screenshot({ path: SHOTS + "17-certificados.png", fullPage: true });
+const pdf = await p.request.get(BASE + `/api/certificates/${code}`); const body = await pdf.body();
+check("Descarga del certificado en PDF", pdf.ok() && body.slice(0, 4).toString() === "%PDF", `${body.length} bytes`);
+require("node:fs").writeFileSync(new URL("../../certificados/muestra-certificado-DEMO.pdf", import.meta.url), body);
+const v = await p.goto(BASE + `/verificar/${code}`); check("Verificación pública del código", v.ok() && /válido|Válido|verificad/i.test(await p.innerText("body")));
+await p.screenshot({ path: SHOTS + "18-verificar.png" });
+const o = await b.newContext(); const op = await o.newPage();
+const anon = await op.request.get(BASE + `/api/certificates/${code}`); check("Sin sesión no se descarga el certificado", anon.status() === 401, `HTTP ${anon.status()}`);
+await op.goto(BASE + "/login"); await op.fill("#email", "alumno@academia360.test"); await op.fill("#password", "Alumno360-Demo!2026");
+await Promise.all([op.waitForURL((u) => !u.pathname.startsWith("/login")), op.click("button:has-text('Entrar')")]);
+const other = await op.request.get(BASE + `/api/certificates/${code}`); check("Otro alumno no puede descargar el certificado ajeno", other.status() === 403, `HTTP ${other.status()}`);
+const inv = await op.goto(BASE + "/verificar/AE360-XXXXX-XXXXX"); check("Código inventado no verifica", !/válido\b/i.test((await op.innerText("body")).replace(/no válido|no es válido/gi, "")));
+await b.close(); process.exit(bad ? 1 : 0);

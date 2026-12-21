@@ -80,7 +80,7 @@ export function gradeQuestion(q: StoredQuestion, answer: Answer): QuestionResult
     }
     case "match":
     case "identify": {
-      const left: string[] = q.type === "match" ? d.left : d.items.map((i: any) => i.label ?? i.icon);
+      const left: string[] = q.type === "match" ? d.left : d.items.map((i: any, n: number) => i.label ?? `Símbolo ${n + 1}`);
       const right: string[] = q.type === "match" ? d.right : d.options;
       const key: number[] = q.type === "match" ? sol.pairs : sol.answers;
       const expected = left.map((l, i) => `${l} → ${right[key[i]]}`).join("; ");
