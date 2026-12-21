@@ -151,6 +151,7 @@ CREATE TABLE lesson_progress (
   class_viewed   BOOLEAN NOT NULL DEFAULT FALSE,   -- clase/presentación recorrida hasta el final
   notes_read     BOOLEAN NOT NULL DEFAULT FALSE,
   seconds_spent  INT NOT NULL DEFAULT 0,
+  class_started_at TIMESTAMPTZ,
   completed_at   TIMESTAMPTZ,                      -- solo se rellena en servidor al cumplir criterios
   last_seen_at   TIMESTAMPTZ NOT NULL DEFAULT now(),
   PRIMARY KEY (user_id, lesson_id)
