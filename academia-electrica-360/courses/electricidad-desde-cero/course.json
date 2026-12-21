@@ -1,0 +1,189 @@
+{
+ "slug": "electricidad-desde-cero",
+ "title": "Electricidad desde cero",
+ "summary": "Curso para principiantes absolutos: del átomo al circuito, con laboratorio virtual, actividades y evaluación. Formación teórica; no habilita para trabajar en instalaciones.",
+ "level": "principiante",
+ "price_cents": 3900,
+ "currency": "EUR",
+ "department": "fundamentos",
+ "modules": [
+  {
+   "title": "Introducción a los fundamentos de electricidad",
+   "summary": "Qué es la electricidad, el átomo, la corriente y la seguridad básica.",
+   "lessons": [
+    {
+     "slug": "que-es-la-electricidad",
+     "title": "¿Qué es la electricidad?",
+     "status": "published"
+    },
+    {
+     "slug": "magnitudes-electricas",
+     "title": "Magnitudes eléctricas: tensión, intensidad y resistencia",
+     "status": "pending"
+    },
+    {
+     "slug": "el-circuito-electrico",
+     "title": "El circuito eléctrico y sus componentes",
+     "status": "pending"
+    },
+    {
+     "slug": "unidades-y-prefijos",
+     "title": "Unidades y prefijos del Sistema Internacional",
+     "status": "pending"
+    }
+   ]
+  },
+  {
+   "title": "Ley de Ohm, potencia y energía",
+   "summary": "Relación entre tensión, intensidad y resistencia; potencia y energía.",
+   "lessons": [
+    {
+     "slug": "ley-de-ohm",
+     "title": "La ley de Ohm",
+     "status": "pending"
+    },
+    {
+     "slug": "potencia-y-energia",
+     "title": "Potencia y energía eléctrica",
+     "status": "pending"
+    },
+    {
+     "slug": "problemas-guiados",
+     "title": "Problemas guiados",
+     "status": "pending"
+    }
+   ]
+  },
+  {
+   "title": "Circuitos en serie y en paralelo",
+   "summary": "Asociación de resistencias y reparto de tensiones y corrientes.",
+   "lessons": [
+    {
+     "slug": "circuito-serie",
+     "title": "Circuitos en serie",
+     "status": "pending"
+    },
+    {
+     "slug": "circuito-paralelo",
+     "title": "Circuitos en paralelo",
+     "status": "pending"
+    },
+    {
+     "slug": "circuitos-mixtos",
+     "title": "Circuitos mixtos",
+     "status": "pending"
+    }
+   ]
+  },
+  {
+   "title": "Corriente continua y corriente alterna",
+   "summary": "Diferencias, generación y usos.",
+   "lessons": [
+    {
+     "slug": "corriente-continua",
+     "title": "Corriente continua",
+     "status": "pending"
+    },
+    {
+     "slug": "corriente-alterna",
+     "title": "Corriente alterna",
+     "status": "pending"
+    },
+    {
+     "slug": "monofasica-y-trifasica",
+     "title": "Introducción a monofásica y trifásica",
+     "status": "pending"
+    }
+   ]
+  },
+  {
+   "title": "Componentes y simbología",
+   "summary": "Símbolos normalizados e interpretación de esquemas sencillos.",
+   "lessons": [
+    {
+     "slug": "simbologia",
+     "title": "Simbología eléctrica básica",
+     "status": "pending"
+    },
+    {
+     "slug": "interruptores-y-protecciones",
+     "title": "Interruptores y protecciones básicas",
+     "status": "pending"
+    },
+    {
+     "slug": "esquemas-sencillos",
+     "title": "Lectura de esquemas sencillos",
+     "status": "pending"
+    }
+   ]
+  },
+  {
+   "title": "Medición eléctrica",
+   "summary": "El polímetro y la interpretación de medidas.",
+   "lessons": [
+    {
+     "slug": "el-polimetro",
+     "title": "El polímetro",
+     "status": "pending"
+    },
+    {
+     "slug": "interpretar-mediciones",
+     "title": "Interpretar mediciones",
+     "status": "pending"
+    },
+    {
+     "slug": "errores-de-medida",
+     "title": "Errores de medida",
+     "status": "pending"
+    }
+   ]
+  },
+  {
+   "title": "Seguridad eléctrica básica",
+   "summary": "Riesgos, efectos, protección y normativa orientativa.",
+   "lessons": [
+    {
+     "slug": "riesgos-electricos",
+     "title": "Riesgos eléctricos",
+     "status": "pending"
+    },
+    {
+     "slug": "efectos-de-la-corriente",
+     "title": "Efectos de la corriente en el cuerpo",
+     "status": "pending"
+    },
+    {
+     "slug": "proteccion-y-reglas-de-oro",
+     "title": "Protección personal y reglas de oro (introducción)",
+     "status": "pending"
+    },
+    {
+     "slug": "normativa-orientativa",
+     "title": "Marco normativo en España (orientativo)",
+     "status": "pending"
+    }
+   ]
+  },
+  {
+   "title": "Proyecto integrador y evaluación final",
+   "summary": "Repaso, caso práctico y examen final del curso.",
+   "lessons": [
+    {
+     "slug": "repaso-general",
+     "title": "Repaso general",
+     "status": "pending"
+    },
+    {
+     "slug": "caso-practico-integrador",
+     "title": "Caso práctico integrador",
+     "status": "pending"
+    },
+    {
+     "slug": "examen-final",
+     "title": "Examen final del curso",
+     "status": "pending"
+    }
+   ]
+  }
+ ]
+}

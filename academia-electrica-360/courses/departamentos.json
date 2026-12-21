@@ -1,0 +1,111 @@
+[
+ {
+  "slug": "fundamentos",
+  "title": "Fundamentos de electricidad",
+  "summary": "Qué es la electricidad y las magnitudes básicas.",
+  "status": "available",
+  "topics": [
+   "Qué es la electricidad",
+   "Átomos y electrones",
+   "Cargas eléctricas",
+   "Electricidad estática",
+   "Corriente eléctrica",
+   "Tensión",
+   "Intensidad",
+   "Resistencia",
+   "Ley de Ohm",
+   "Potencia eléctrica",
+   "Energía eléctrica",
+   "Corriente continua y alterna"
+  ]
+ },
+ {
+  "slug": "baja-tension",
+  "title": "Instalaciones de baja tensión",
+  "summary": "Conductores, circuitos, protecciones y cuadros.",
+  "status": "pending",
+  "topics": [
+   "Conceptos de baja tensión",
+   "Conductores",
+   "Fase, neutro y protección",
+   "Circuitos eléctricos",
+   "Conexiones en serie y paralelo",
+   "Interruptores",
+   "Protecciones eléctricas",
+   "Cuadros eléctricos",
+   "Instalaciones domésticas",
+   "Instalaciones comerciales",
+   "Interpretación de esquemas",
+   "Cálculos eléctricos"
+  ]
+ },
+ {
+  "slug": "industrial",
+  "title": "Electricidad industrial",
+  "summary": "Sistemas trifásicos, motores y automatismos.",
+  "status": "pending",
+  "topics": [
+   "Sistemas monofásicos y trifásicos",
+   "Motores eléctricos",
+   "Contactores",
+   "Relés",
+   "Automatismos",
+   "Esquemas de mando y potencia",
+   "Protecciones industriales",
+   "Introducción a PLC"
+  ]
+ },
+ {
+  "slug": "alta-tension",
+  "title": "Alta tensión",
+  "summary": "Transporte, transformación y protección en alta tensión.",
+  "status": "pending",
+  "topics": [
+   "Clasificación de tensiones",
+   "Transporte de energía",
+   "Redes eléctricas",
+   "Transformadores",
+   "Centros de transformación",
+   "Subestaciones",
+   "Celdas eléctricas",
+   "Seccionadores",
+   "Interruptores",
+   "Protecciones",
+   "Sistemas de puesta a tierra"
+  ]
+ },
+ {
+  "slug": "seguridad",
+  "title": "Seguridad eléctrica",
+  "summary": "Riesgos, prevención y normativa española.",
+  "status": "pending",
+  "topics": [
+   "Riesgos eléctricos",
+   "Contactos directos e indirectos",
+   "Arco eléctrico",
+   "Equipos de protección",
+   "Prevención de accidentes",
+   "Cinco reglas de oro",
+   "Trabajos sin tensión",
+   "Normativa española",
+   "Primeros auxilios y actuación ante accidentes"
+  ]
+ },
+ {
+  "slug": "calculos",
+  "title": "Cálculos y proyectos",
+  "summary": "Dimensionamiento, caídas de tensión y proyecto final.",
+  "status": "pending",
+  "topics": [
+   "Cálculo de intensidad",
+   "Cálculo de potencia",
+   "Ley de Ohm",
+   "Caída de tensión",
+   "Dimensionamiento teórico",
+   "Protecciones",
+   "Interpretación de planos",
+   "Casos prácticos",
+   "Proyecto final"
+  ]
+ }
+]

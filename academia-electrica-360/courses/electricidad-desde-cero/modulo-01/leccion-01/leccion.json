@@ -1,0 +1,20 @@
+{
+  "slug": "que-es-la-electricidad",
+  "title": "¿Qué es la electricidad?",
+  "duration_min": 13,
+  "objectives": [
+    "Comprender qué es la electricidad.",
+    "Entender qué es un átomo.",
+    "Diferenciar protones, neutrones y electrones.",
+    "Comprender la electricidad estática.",
+    "Comprender qué es la corriente eléctrica.",
+    "Diferenciar materiales conductores y aislantes.",
+    "Reconocer la importancia de la seguridad eléctrica."
+  ],
+  "resources": [
+    { "title": "Manual de la lección 1 (PDF)", "kind": "pdf", "file": "manuales/leccion-01-que-es-la-electricidad.pdf", "mime": "application/pdf" },
+    { "title": "Presentación de la lección 1 (PowerPoint)", "kind": "pptx", "file": "presentaciones/leccion-01-que-es-la-electricidad.pptx", "mime": "application/vnd.openxmlformats-officedocument.presentationml.presentation" },
+    { "title": "Guion del profesor y narración (PDF)", "kind": "pdf", "file": "manuales/leccion-01-guion-y-narracion.pdf", "mime": "application/pdf" },
+    { "title": "Solucionario del examen (PDF — solo personal docente)", "kind": "pdf", "file": "evaluaciones/leccion-01-solucionario.pdf", "mime": "application/pdf", "staffOnly": true }
+  ]
+}

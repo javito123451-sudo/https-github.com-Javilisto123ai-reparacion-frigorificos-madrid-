@@ -90,6 +90,7 @@ CREATE TABLE resources (
   file_path  TEXT NOT NULL,          -- ruta relativa a la raíz del proyecto (courses/…, manuales/…, storage/uploads/…)
   mime       TEXT NOT NULL DEFAULT 'application/octet-stream',
   library    BOOLEAN NOT NULL DEFAULT FALSE,
+  staff_only BOOLEAN NOT NULL DEFAULT FALSE,
   created_at TIMESTAMPTZ NOT NULL DEFAULT now()
 );
 

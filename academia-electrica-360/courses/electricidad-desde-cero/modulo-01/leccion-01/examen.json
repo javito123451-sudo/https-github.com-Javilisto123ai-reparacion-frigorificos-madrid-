@@ -1,0 +1,205 @@
+{
+ "kind": "exam",
+ "title": "Examen de la lección 1: ¿Qué es la electricidad?",
+ "intro": "Diez preguntas. Nota mínima para aprobar: 70 %. Dispones de 3 intentos; cuenta la mejor nota. Tras cada intento verás la corrección completa y un repaso recomendado.",
+ "pass_percent": 70,
+ "max_attempts": 3,
+ "questions": [
+  {
+   "type": "mcq",
+   "prompt": "¿Qué partícula del átomo tiene carga eléctrica negativa?",
+   "points": 1,
+   "review_topic": "Partículas del átomo",
+   "data": {
+    "options": [
+     "El protón",
+     "El neutrón",
+     "El electrón",
+     "El núcleo"
+    ]
+   },
+   "solution": {
+    "correct": 2
+   },
+   "explanation": "El electrón tiene carga negativa. El protón es positivo y el neutrón no tiene carga; el núcleo es el conjunto de protones y neutrones."
+  },
+  {
+   "type": "tf",
+   "prompt": "En un átomo neutro, el número de protones es igual al número de electrones.",
+   "points": 1,
+   "review_topic": "Partículas del átomo",
+   "data": {},
+   "solution": {
+    "correct": true
+   },
+   "explanation": "Verdadero. Las cargas positivas y negativas se compensan, por eso el átomo es neutro."
+  },
+  {
+   "type": "mcq",
+   "prompt": "Si acercas dos objetos con carga negativa, ¿qué ocurre?",
+   "points": 1,
+   "review_topic": "Cargas eléctricas",
+   "data": {
+    "options": [
+     "Se atraen",
+     "Se repelen",
+     "No interaccionan",
+     "Se neutralizan siempre al instante"
+    ]
+   },
+   "solution": {
+    "correct": 1
+   },
+   "explanation": "Las cargas del mismo signo se repelen."
+  },
+  {
+   "type": "match",
+   "prompt": "Relaciona cada partícula con su descripción.",
+   "points": 1,
+   "review_topic": "Partículas del átomo",
+   "data": {
+    "left": [
+     "Protón",
+     "Neutrón",
+     "Electrón"
+    ],
+    "right": [
+     "Carga negativa, en la corteza",
+     "Sin carga, en el núcleo",
+     "Carga positiva, en el núcleo"
+    ]
+   },
+   "solution": {
+    "pairs": [
+     2,
+     1,
+     0
+    ]
+   },
+   "explanation": "Protón: positivo y en el núcleo. Neutrón: sin carga, en el núcleo. Electrón: negativo, en la corteza."
+  },
+  {
+   "type": "mcq",
+   "prompt": "Al frotar un globo con un paño de lana, el globo queda cargado negativamente porque…",
+   "points": 1,
+   "review_topic": "Electricidad estática",
+   "data": {
+    "options": [
+     "ha ganado electrones procedentes de la lana",
+     "ha perdido protones",
+     "ha ganado protones procedentes de la lana",
+     "se han creado electrones nuevos"
+    ]
+   },
+   "solution": {
+    "correct": 0
+   },
+   "explanation": "Se transfieren electrones (no protones) de la lana al globo. Las cargas no se crean: se redistribuyen."
+  },
+  {
+   "type": "calc",
+   "prompt": "Por un conductor circulan 12 C de carga en 4 s. ¿Cuál es la intensidad de corriente?",
+   "points": 1,
+   "review_topic": "Intensidad de corriente",
+   "data": {
+    "unit": "A",
+    "hint": "I = Q / t. Escribe solo el número."
+   },
+   "solution": {
+    "value": 3,
+    "tolerancePct": 1
+   },
+   "explanation": "I = Q / t = 12 C / 4 s = 3 A."
+  },
+  {
+   "type": "order",
+   "prompt": "Ordena la secuencia que hace que se encienda la bombilla de un circuito sencillo.",
+   "points": 1,
+   "review_topic": "Corriente eléctrica",
+   "data": {
+    "items": [
+     "Los electrones libres del conductor se desplazan de forma ordenada",
+     "La batería establece una diferencia de potencial",
+     "Se cierra el interruptor y el camino queda completo",
+     "La corriente atraviesa el filamento y la bombilla luce"
+    ]
+   },
+   "solution": {
+    "order": [
+     1,
+     2,
+     0,
+     3
+    ]
+   },
+   "explanation": "Primero la fuente aporta el empuje, luego se cierra el camino, los electrones circulan y la bombilla luce."
+  },
+  {
+   "type": "tf",
+   "prompt": "Los electrones recorren un cable a una velocidad próxima a la de la luz.",
+   "points": 1,
+   "review_topic": "Corriente eléctrica",
+   "data": {},
+   "solution": {
+    "correct": false
+   },
+   "explanation": "Falso. El movimiento neto de los electrones es muy lento. Lo que se propaga rápido es el efecto eléctrico (el campo que empuja a todos a la vez)."
+  },
+  {
+   "type": "identify",
+   "prompt": "Identifica cada símbolo/componente de un circuito básico.",
+   "points": 1,
+   "review_topic": "Circuito abierto y cerrado",
+   "data": {
+    "items": [
+     {
+      "icon": "bulb"
+     },
+     {
+      "icon": "battery"
+     },
+     {
+      "icon": "switch"
+     },
+     {
+      "icon": "resistor"
+     }
+    ],
+    "options": [
+     "Interruptor",
+     "Resistencia",
+     "Bombilla",
+     "Batería"
+    ]
+   },
+   "solution": {
+    "answers": [
+     2,
+     3,
+     0,
+     1
+    ]
+   },
+   "explanation": "Bombilla (círculo con filamento), batería (rayas larga y corta), interruptor (contacto móvil) y resistencia (zigzag)."
+  },
+  {
+   "type": "case",
+   "prompt": "Caso práctico: seguridad",
+   "points": 1,
+   "review_topic": "Seguridad eléctrica",
+   "data": {
+    "scenario": "Ves un aparato doméstico enchufado con el cable de alimentación pelado, con el cobre a la vista, y el suelo está mojado. ¿Qué es lo más adecuado?",
+    "options": [
+     "Cogerlo con la mano seca para desenchufarlo rápido.",
+     "Taparlo con cinta adhesiva y seguir usándolo.",
+     "No tocarlo, avisar a las personas del entorno y cortar la alimentación solo si puedes hacerlo sin riesgo; que lo revise un profesional.",
+     "Echarle agua para enfriar el cable."
+    ]
+   },
+   "solution": {
+    "correct": 2
+   },
+   "explanation": "Un cable pelado con humedad es un riesgo grave. No se improvisa: se evita el contacto, se avisa, se corta la alimentación solo si es seguro y se deja la reparación a un profesional."
+  }
+ ]
+}
