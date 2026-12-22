@@ -45,7 +45,7 @@ export default function LessonClient({ lesson, progress, assets, nextId, sheet, 
     const r = await fetch("/api/progress", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ lessonId: lesson.id, event }) });
     if (r.ok) { const j = await r.json(); setP(j.progress); router.refresh(); }
   };
-  const pdf = assets.find((a) => a.kind === "pdf"), ppt = assets.find((a) => a.kind === "pptx");
+  const pdf = assets.find((a) => a.kind === "pdf"), ppt = assets.find((a) => a.kind === "pptx"), video = assets.find((a) => a.kind === "video");
   const completed = p.completed || (p.reading_done && (!lesson.animation || p.animation_seen) && (!lesson.activity || p.activity_done) && passed);
 
   return (
@@ -79,11 +79,18 @@ export default function LessonClient({ lesson, progress, assets, nextId, sheet, 
           {showGlossary && (<dl className="mt-3 grid gap-2 md:grid-cols-2">{lesson.glossary.map((g) => (<div key={g.term} className="rounded-lg bg-slate-50 p-2"><dt className="font-bold">{g.term}</dt><dd className="text-sm text-slate-700">{g.def}</dd></div>))}</dl>)}
         </div></section>
 
+      {video && (
+        <section aria-labelledby="vid" className="card"><h2 id="vid" className="text-xl font-extrabold">Vídeo de la lección</h2>
+          <p className="mt-1 text-sm text-slate-600">Versión en vídeo de la animación, con narración y subtítulos. Narración con voz de IA; en algunas escenas solo hay subtítulos.</p>
+          <video className="mt-3 w-full rounded-lg bg-black" controls preload="metadata" src={`/api/assets/${video.id}?inline=1`} data-testid="lesson-video" />
+        </section>
+      )}
+
       <section aria-labelledby="mat" className="card"><h2 id="mat" className="text-xl font-extrabold">Presentación y manual descargables</h2>
         <div className="mt-3 flex flex-wrap gap-3">
           {ppt ? (<a className="btn btn-dark" href={`/api/assets/${ppt.id}`} data-testid="dl-pptx"><Presentation size={18} />Descargar presentación (.pptx)</a>) : <span className="text-sm text-slate-500">Presentación no disponible.</span>}
           {pdf ? (<a className="btn btn-dark" href={`/api/assets/${pdf.id}`} data-testid="dl-pdf"><FileText size={18} />Descargar manual (.pdf)</a>) : <span className="text-sm text-slate-500">Manual no disponible.</span>}
-          {assets.filter((a) => !["pdf", "pptx"].includes(a.kind) || a !== pdf && a !== ppt).map((a) => (<a key={a.id} className="btn btn-ghost" href={`/api/assets/${a.id}`}><Download size={18} />{a.title}</a>))}
+          {assets.filter((a) => !["pdf", "pptx", "video"].includes(a.kind)).map((a) => (<a key={a.id} className="btn btn-ghost" href={`/api/assets/${a.id}`}><Download size={18} />{a.title}</a>))}
         </div></section>
 
       {lesson.activity && (

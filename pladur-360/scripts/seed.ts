@@ -63,6 +63,7 @@ export async function seed(opts: { users?: boolean } = { users: true }) {
     const assets = [
       { kind: "pdf", title: "Manual PDF — Lección 1: ¿Qué es el sistema PYL?", file: "manuales/M1L1_Manual_Que_es_el_sistema_PYL.pdf", mime: "application/pdf" },
       { kind: "pptx", title: "Presentación PowerPoint — Lección 1", file: "presentaciones/M1L1_Presentacion_Que_es_el_sistema_PYL.pptx", mime: "application/vnd.openxmlformats-officedocument.presentationml.presentation" },
+      { kind: "video", title: "Vídeo — Construcción de un tabique PYL (versión con narración de IA; escenas 6 y 12 sin voz)", file: "animaciones/M1L1_Animacion_Que_es_el_sistema_PYL.mp4", mime: "video/mp4" },
     ];
     fs.mkdirSync(path.resolve(root, process.env.STORAGE_DIR ?? "./storage", "uploads"), { recursive: true });
     for (const a of assets) {

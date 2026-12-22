@@ -1,6 +1,6 @@
-# Resultados e2e (2026-12-22T17:36:07.494Z)
+# Resultados e2e (2026-12-22T23:40:43.865Z)
 
-PASS: 105   FAIL: 0
+PASS: 108   FAIL: 0
 
 ```
 PASS  health ok
@@ -56,7 +56,10 @@ PASS  página /campus/certificados
 PASS  página /campus/perfil
 PASS  lección inexistente → 404
 PASS  alumno matriculado descarga material
+PASS  vídeo de la lección 1 servido en línea
+PASS  vídeo admite Range (206 con Content-Range)
 PASS  sin matrícula activa: descarga 403
+PASS  sin matrícula activa: vídeo 403
 PASS  sin matrícula activa: examen 403
 PASS  sin matrícula activa: progreso 403
 PASS  módulo 2 en estado 'próximamente' (no publicado)

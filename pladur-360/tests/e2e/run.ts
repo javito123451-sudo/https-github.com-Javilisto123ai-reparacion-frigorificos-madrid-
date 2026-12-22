@@ -140,9 +140,17 @@ async function main() {
     // ---------- Descarga de materiales ----------
     const asset = (await pool.query("SELECT id FROM lesson_assets WHERE lesson_id=1 ORDER BY id LIMIT 1")).rows[0];
     check("alumno matriculado descarga material", asset && (await al.get(`/api/assets/${asset.id}`)).status === 200);
+    const vid = (await pool.query("SELECT id FROM lesson_assets WHERE lesson_id=1 AND kind='video'")).rows[0];
+    if (vid) {
+      const full = await al.req("GET", `/api/assets/${vid.id}?inline=1`);
+      check("vídeo de la lección 1 servido en línea", full.status === 200 && full.headers.get("content-type") === "video/mp4" && full.headers.get("content-disposition") === "inline");
+      const part = await al.req("GET", `/api/assets/${vid.id}?inline=1`, undefined, { Range: "bytes=0-99" });
+      check("vídeo admite Range (206 con Content-Range)", part.status === 206 && /^bytes 0-99\/\d+$/.test(part.headers.get("content-range") ?? ""), `status ${part.status} range ${part.headers.get("content-range")}`);
+    } else check("vídeo registrado en la lección 1", false);
     const outsider = new Client(); await outsider.post("/api/auth/register", { name: "Fuera", email: `fuera${Date.now()}@pladur360.test`, password: "Segura12345" });
     await pool.query("UPDATE enrollments SET status='revocada' WHERE email LIKE 'fuera%'");
     check("sin matrícula activa: descarga 403", (await outsider.get(`/api/assets/${asset.id}`)).status === 403);
+    if (vid) check("sin matrícula activa: vídeo 403", (await outsider.get(`/api/assets/${vid.id}?inline=1`)).status === 403);
     check("sin matrícula activa: examen 403", (await outsider.get("/api/quiz?scope=lesson&id=1")).status === 403);
     check("sin matrícula activa: progreso 403", (await outsider.post("/api/progress", { lessonId: 1, event: "reading" })).status === 403);
 
