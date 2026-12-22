@@ -22,3 +22,7 @@ Next.js encaja en Vercel y PostgreSQL en Neon, pero el sistema de archivos de Ve
 - [ ] Webhook Hotmart probado con una compra real de bajo importe (ver `HOTMART.md`).
 - [ ] Copias de seguridad, monitorización y registro de errores.
 - [ ] Recuperación de contraseña por correo (pendiente de implementar).
+
+
+## Despliegue de demostración en Render
+`render.yaml` (raíz del repositorio) define una base de datos PostgreSQL y un servicio web **gratuitos** (región Frankfurt): migraciones y semilla se ejecutan al arrancar; `AUTO_ENROLL_DEMO=true` para que los alumnos de prueba vean el curso. Limitaciones: el plan gratuito hiberna tras ~15 min, la BD caduca a los 90 días del plan gratuito vigente y el disco es efímero (los archivos subidos se pierden). **Es una demo, no producción**; ver `LANZAMIENTO.md`. Variables de correo y textos legales: `.env.example`.

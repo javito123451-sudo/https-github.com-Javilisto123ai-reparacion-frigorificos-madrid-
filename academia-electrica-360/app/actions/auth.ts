@@ -3,6 +3,7 @@ import { z } from "zod";
 import { redirect } from "next/navigation";
 import { q, one } from "@/lib/db";
 import { createSession, destroySession, hashPassword, verifyPassword, loginBlocked, recordLogin, passwordProblem, requireUser } from "@/lib/auth";
+import { requestPasswordReset, consumeResetToken } from "@/lib/password-reset";
 import { applyPendingPurchases } from "@/lib/hotmart/process";
 import { audit } from "@/lib/audit";
 import { AVATARS } from "@/components/ui";
@@ -71,5 +72,22 @@ export async function changePasswordAction(_: FormState, fd: FormData): Promise<
   await q("UPDATE users SET password_hash=$2 WHERE id=$1", [u.id, await hashPassword(p.data.next)]);
   await q("DELETE FROM sessions WHERE user_id=$1", [u.id]); // cierra todas las sesiones
   await audit(u.id, "auth.password_change");
+  redirect("/login?cambio=1");
+}
+
+/** Respuesta idéntica exista o no la cuenta (no se revela qué correos están registrados). */
+export async function requestResetAction(_: FormState, fd: FormData): Promise<FormState> {
+  const p = z.object({ email }).safeParse(Object.fromEntries(fd));
+  if (!p.success) return { error: p.error.issues[0].message };
+  await requestPasswordReset(p.data.email);
+  return { ok: "Si existe una cuenta con ese correo, te hemos enviado un enlace para crear una nueva contraseña. Revisa también la carpeta de spam. El enlace caduca en 60 minutos." };
+}
+
+export async function resetPasswordAction(_: FormState, fd: FormData): Promise<FormState> {
+  const p = z.object({ token: z.string().max(100), password: z.string().max(200), confirm: z.string().max(200) }).safeParse(Object.fromEntries(fd));
+  if (!p.success) return { error: "Datos inválidos." };
+  if (p.data.password !== p.data.confirm) return { error: "Las contraseñas no coinciden." };
+  const r = await consumeResetToken(p.data.token, p.data.password);
+  if (!r.ok) return { error: r.error };
   redirect("/login?cambio=1");
 }

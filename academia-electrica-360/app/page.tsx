@@ -61,8 +61,8 @@ export default async function Home() {
               <div className="card lg:col-span-3">
                 <div className="flex flex-wrap items-center gap-2"><span className="chip">Principiantes absolutos</span><span className="chip">8 módulos · 26 lecciones planificadas</span></div>
                 <p className="mt-4 text-slate">Un recorrido del átomo al circuito: qué es la electricidad, magnitudes, ley de Ohm, circuitos en serie y paralelo, corriente continua y alterna, simbología, medición y seguridad básica.</p>
-                <div role="note" className="mt-4 rounded-xl border border-gold bg-gold-100 p-4 text-sm text-navy"><strong>Estado de producción (MVP):</strong> el Módulo 1, Lección 1 «¿Qué es la electricidad?» está completa y es jugable de principio a fin. El resto de lecciones figuran en el temario como <em>pendientes de producción</em> y se irán publicando.</div>
-                <div className="mt-5 flex items-end justify-between"><div><div className="text-3xl font-extrabold text-navy">39 €</div><div className="text-xs text-slate">Precio de referencia · acceso vía Hotmart</div></div><Link href="/registro" className="btn-primary">Probar la lección 1</Link></div>
+                <div role="note" className="mt-4 rounded-xl border border-gold bg-gold-100 p-4 text-sm text-navy"><strong>Estado de producción (MVP):</strong> el <strong>Módulo 1 «Fundamentos» (4 lecciones)</strong> está completo y es jugable de principio a fin. Las otras 22 lecciones figuran en el temario como <em>pendientes de producción</em> y se irán publicando; el certificado del curso completo se podrá obtener cuando estén todas.</div>
+                <div className="mt-5 flex items-end justify-between"><div><div className="text-3xl font-extrabold text-navy">39 €</div><div className="text-xs text-slate">Precio de referencia · acceso vía Hotmart</div></div><Link href="/registro" className="btn-primary">Probar el Módulo 1</Link></div>
               </div>
               <ul className="space-y-2 lg:col-span-2" aria-label="Qué incluye">
                 {["Vídeo/clase narrada de 12-15 minutos", "Apuntes y manual descargable en PDF", "Presentación en PowerPoint", "Actividad interactiva de 8 ejercicios", "Examen de 10 preguntas con solucionario docente", "4 simuladores virtuales y retos del laboratorio"].map((t) => (
@@ -96,7 +96,7 @@ export default async function Home() {
 
       <footer className="bg-navy-800 py-8 text-center text-xs text-white/60">
         <Logo white height={30} />
-        <p className="mx-auto mt-4 max-w-2xl px-4">Academia Eléctrica 360 ofrece formación teórica y educativa. No es un centro de formación acreditado, no emite títulos oficiales y no habilita para ejercer profesiones reguladas. · <Link href="/privacidad" className="underline">Privacidad y condiciones</Link></p>
+        <p className="mx-auto mt-4 max-w-2xl px-4">Academia Eléctrica 360 ofrece formación teórica y educativa. No es un centro de formación acreditado, no emite títulos oficiales y no habilita para ejercer profesiones reguladas. · <Link href="/aviso-legal" className="underline">Aviso legal</Link> · <Link href="/privacidad" className="underline">Privacidad</Link> · <Link href="/condiciones" className="underline">Condiciones</Link> · <Link href="/cookies" className="underline">Cookies</Link> · <Link href="/acceso" className="underline">Ya he comprado</Link></p>
       </footer>
     </div>
   );

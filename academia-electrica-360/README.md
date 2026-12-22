@@ -19,3 +19,7 @@ npm install && cp .env.example .env && npm run db:reset && npm run build && npm 
 - Formación teórica y educativa. La academia **no** es un centro acreditado y sus certificados no tienen valor oficial ni habilitan para trabajar en instalaciones eléctricas.
 - Contenido normativo y de alta tensión: pendiente de revisión por especialista y de contraste con las fuentes oficiales.
 - No está desplegada públicamente. Hotmart y NotebookLM: ver sus guías (Hotmart no verificado contra el servicio real; NotebookLM es importación manual).
+
+
+## Lanzamiento
+Ver `documentation/LANZAMIENTO.md` (qué falta para vender en Hotmart, configuración de correo, textos legales y flujo de acceso). Recuperación de contraseña: `/recuperar` (requiere `RESEND_API_KEY` y `EMAIL_FROM`).

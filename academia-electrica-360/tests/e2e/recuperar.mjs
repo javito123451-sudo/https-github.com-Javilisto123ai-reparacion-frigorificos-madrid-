@@ -1,0 +1,28 @@
+// E2E de recuperación de contraseña. El correo no se envía (sin RESEND_API_KEY): el token se inserta directamente en BD como haría el envío.
+import { createRequire } from "node:module"; import crypto from "node:crypto";
+const require = createRequire(import.meta.url); const { chromium } = require(process.env.PLAYWRIGHT_PATH || "playwright");
+const { Client } = require("pg"); const bcrypt = require("bcryptjs");
+const BASE = process.env.BASE_URL || "http://localhost:3100"; let bad = 0;
+const check = (n, ok, x = "") => { console.log(`${ok ? "PASS" : "FAIL"}  ${n}${x ? " — " + x : ""}`); if (!ok) bad++; };
+const db = new Client({ connectionString: process.env.DATABASE_URL || "postgres://academia:academia_dev@localhost:5432/academia360" }); await db.connect();
+const email = `rec-${Date.now()}@academia360.test`;
+const u = (await db.query("INSERT INTO users(name,email,password_hash,role) VALUES ('Alumno Recuperación',$1,$2,'alumno') RETURNING id", [email, await bcrypt.hash("Antigua12345", 8)])).rows[0];
+const b = await chromium.launch(); const p = await (await b.newContext()).newPage();
+await p.goto(BASE + "/login"); check("Login enlaza a «Has olvidado tu contraseña»", await p.getByRole("link", { name: /olvidado tu contraseña/ }).count() === 1);
+const msg = async (em) => { await p.goto(BASE + "/recuperar"); await p.fill("#email", em); await p.click("button:has-text('Enviarme el enlace')"); await p.waitForSelector("[role=status]"); return p.innerText("[role=status]"); };
+const m1 = await msg(email), m2 = await msg("no-existe@academia360.test");
+check("Misma respuesta con cuenta existente e inexistente (sin enumeración)", m1 === m2 && /Si existe una cuenta/.test(m1));
+await p.screenshot({ path: new URL("./screens/20-recuperar.png", import.meta.url).pathname });
+const token = crypto.randomBytes(32).toString("hex");
+await db.query("INSERT INTO password_resets(user_id,token_hash,expires_at) VALUES ($1,$2, now()+interval '60 minutes')", [u.id, crypto.createHash("sha256").update(token).digest("hex")]);
+await p.goto(`${BASE}/restablecer/${token}`); check("Enlace válido muestra el formulario", await p.locator("#confirm").count() === 1);
+await p.fill("#password", "Nueva-clave-2026"); await p.fill("#confirm", "Distinta-2026"); await p.click("button:has-text('Guardar nueva contraseña')");
+await p.waitForSelector("form [role=alert]"); check("Contraseñas distintas se rechazan", /no coinciden/.test(await p.innerText("form [role=alert]")));
+await p.fill("#password", "Nueva-clave-2026"); await p.fill("#confirm", "Nueva-clave-2026");
+await Promise.all([p.waitForURL(/\/login\?cambio=1/), p.click("button:has-text('Guardar nueva contraseña')")]);
+check("Tras guardar se vuelve al login con aviso", /Contraseña cambiada/.test(await p.innerText("body")));
+await p.fill("#email", email); await p.fill("#password", "Nueva-clave-2026");
+await Promise.all([p.waitForURL((x) => !x.pathname.startsWith("/login")), p.click("button:has-text('Entrar')")]); check("Se puede entrar con la contraseña nueva", p.url().includes("/campus"));
+await p.context().clearCookies(); await p.goto(`${BASE}/restablecer/${token}`); check("El mismo enlace ya no sirve (un solo uso)", /no válido o caducado/.test(await p.innerText("body")));
+await p.goto(BASE + "/restablecer/inventado"); check("Enlace inventado no sirve", /no válido o caducado/.test(await p.innerText("body")));
+await db.query("DELETE FROM users WHERE id=$1", [u.id]); await db.end(); await b.close(); process.exit(bad ? 1 : 0);

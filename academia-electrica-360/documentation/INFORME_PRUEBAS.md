@@ -38,3 +38,8 @@ Registro de alumno · acceso al curso · lección 1 · presentación (15 diaposi
 - **Subida de vídeo/PDF por el administrador** y creación de preguntas desde la UI: implementadas y comprobadas por tipos y revisión, sin test E2E propio.
 - Carga/rendimiento, auditoría de accesibilidad WCAG, pruebas de penetración.
 - El contenido normativo no se ha contrastado con el BOE (acceso bloqueado en el entorno).
+
+
+## Actualización: recuperación de contraseña y textos legales
+- Integración `reset.test.ts` (5): token de un solo uso, caducidad, hash en BD, política de contraseña, límite 3/hora, cierre de sesiones, sin envío si falta configuración.
+- E2E `recuperar.mjs` (8) y `legal.mjs` (9). Totales de la última ejecución: 77 pruebas unitarias/integración y 38 + 6 + 14 + 8 + 9 E2E (más 6 del webhook, que requiere arrancar con token de prueba). **No probado:** el envío real de correo (requiere dominio verificado y clave de Resend del titular).

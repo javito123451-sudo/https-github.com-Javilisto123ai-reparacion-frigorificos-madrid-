@@ -1,7 +1,7 @@
 "use client";
 import { useActionState } from "react";
 import Link from "next/link";
-import { loginAction, registerAction, type FormState } from "@/app/actions/auth";
+import { loginAction, registerAction, requestResetAction, resetPasswordAction, type FormState } from "@/app/actions/auth";
 
 const init: FormState = {};
 
@@ -14,6 +14,7 @@ export function LoginForm({ notice }: { notice?: string }) {
       <div><label className="label" htmlFor="password">Contraseña</label><input id="password" name="password" type="password" autoComplete="current-password" required className="input" /></div>
       {s.error && <p role="alert" className="rounded-lg bg-red-50 p-3 text-sm text-bad">{s.error}</p>}
       <button className="btn-primary w-full" disabled={pending}>{pending ? "Entrando…" : "Entrar al campus"}</button>
+      <p className="text-center text-sm"><Link className="font-semibold text-navy underline" href="/recuperar">¿Has olvidado tu contraseña?</Link></p>
       <p className="text-center text-sm text-slate">¿Aún no tienes cuenta? <Link className="font-semibold text-navy underline" href="/registro">Regístrate</Link></p>
     </form>
   );
@@ -36,10 +37,36 @@ export function RegisterForm() {
           ))}
         </div>
       </fieldset>
-      <label className="flex items-start gap-2 text-sm"><input type="checkbox" name="terms" required className="mt-1" /><span>Acepto la <Link href="/privacidad" className="underline" target="_blank">política de privacidad</Link> y entiendo que la formación es teórica y no habilita para trabajar en instalaciones eléctricas.</span></label>
+      <label className="flex items-start gap-2 text-sm"><input type="checkbox" name="terms" required className="mt-1" /><span>Acepto la <Link href="/privacidad" className="underline" target="_blank">política de privacidad</Link> y las <Link href="/condiciones" className="underline" target="_blank">condiciones</Link>, y entiendo que la formación es teórica y no habilita para trabajar en instalaciones eléctricas.</span></label>
       {s.error && <p role="alert" className="rounded-lg bg-red-50 p-3 text-sm text-bad">{s.error}</p>}
       <button className="btn-primary w-full" disabled={pending}>{pending ? "Creando cuenta…" : "Crear mi cuenta"}</button>
       <p className="text-center text-sm text-slate">¿Ya tienes cuenta? <Link className="font-semibold text-navy underline" href="/login">Inicia sesión</Link></p>
+    </form>
+  );
+}
+
+export function RequestResetForm() {
+  const [s, action, pending] = useActionState(requestResetAction, init);
+  return (
+    <form action={action} className="space-y-4" noValidate>
+      <div><label className="label" htmlFor="email">Correo electrónico de tu cuenta</label><input id="email" name="email" type="email" autoComplete="email" required className="input" /></div>
+      {s.error && <p role="alert" className="rounded-lg bg-red-50 p-3 text-sm text-bad">{s.error}</p>}
+      {s.ok && <p role="status" className="rounded-lg bg-green-50 p-3 text-sm text-ok">{s.ok}</p>}
+      <button className="btn-primary w-full" disabled={pending}>{pending ? "Enviando…" : "Enviarme el enlace"}</button>
+      <p className="text-center text-sm"><Link className="font-semibold text-navy underline" href="/login">Volver a iniciar sesión</Link></p>
+    </form>
+  );
+}
+
+export function ResetPasswordForm({ token }: { token: string }) {
+  const [s, action, pending] = useActionState(resetPasswordAction, init);
+  return (
+    <form action={action} className="space-y-4" noValidate>
+      <input type="hidden" name="token" value={token} />
+      <div><label className="label" htmlFor="password">Nueva contraseña</label><input id="password" name="password" type="password" autoComplete="new-password" required minLength={10} className="input" /><p className="mt-1 text-xs text-slate">Mínimo 10 caracteres, con letras y números.</p></div>
+      <div><label className="label" htmlFor="confirm">Repite la contraseña</label><input id="confirm" name="confirm" type="password" autoComplete="new-password" required className="input" /></div>
+      {s.error && <p role="alert" className="rounded-lg bg-red-50 p-3 text-sm text-bad">{s.error}</p>}
+      <button className="btn-primary w-full" disabled={pending}>{pending ? "Guardando…" : "Guardar nueva contraseña"}</button>
     </form>
   );
 }
