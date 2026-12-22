@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1123" height="794" viewBox="0 0 1123 794"><rect width="1123" height="794" fill="#fff"/><rect x="20" y="20" width="1083" height="754" fill="none" stroke="#182B3A" stroke-width="14"/>
+<text x="561" y="150" text-anchor="middle" font-family="Inter,Arial" font-size="22" font-weight="700" letter-spacing="6" fill="#F29B38">CERTIFICADO PRIVADO DE FINALIZACIÓN</text>
+<text x="561" y="230" text-anchor="middle" font-family="Inter,Arial" font-size="20" fill="#51606c">PLADUR 360 certifica que</text>
+<text x="561" y="310" text-anchor="middle" font-family="Inter,Arial" font-size="52" font-weight="800" fill="#182B3A">{{NOMBRE_ALUMNO}}</text>
+<text x="561" y="370" text-anchor="middle" font-family="Inter,Arial" font-size="20" fill="#51606c">ha completado la formación</text>
+<text x="561" y="430" text-anchor="middle" font-family="Inter,Arial" font-size="34" font-weight="800" fill="#182B3A">{{MODULO}}</text>
+<text x="561" y="480" text-anchor="middle" font-family="Inter,Arial" font-size="18" fill="#51606c">Calificación del examen final: {{NOTA}}</text>
+<text x="120" y="650" font-family="Inter,Arial" font-size="16" fill="#182B3A">Fecha: {{FECHA}}</text><text x="1000" y="650" text-anchor="end" font-family="Inter,Arial" font-size="16" fill="#182B3A">Código: {{CODIGO}}</text>
+<text x="561" y="730" text-anchor="middle" font-family="Inter,Arial" font-size="13" fill="#6b7782">Certificado privado de finalización. No constituye título oficial ni acredita competencia profesional reglada.</text></svg>

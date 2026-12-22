@@ -1,0 +1,303 @@
+[
+  {
+    "type": "single",
+    "prompt": "¿Qué significa PYL?",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Perfil y listón"
+        },
+        {
+          "id": "b",
+          "text": "Placa de yeso laminado"
+        },
+        {
+          "id": "c",
+          "text": "Panel y lana"
+        },
+        {
+          "id": "d",
+          "text": "Pared y losa"
+        }
+      ]
+    },
+    "answer": {
+      "id": "b"
+    },
+    "explanation": "PYL es la abreviatura de placa de yeso laminado.",
+    "topic": "que-es-pyl"
+  },
+  {
+    "type": "tf",
+    "prompt": "El PYL es solo la placa: los perfiles y tornillos no forman parte del sistema.",
+    "payload": {
+      "options": [
+        {
+          "id": "v",
+          "text": "Verdadero"
+        },
+        {
+          "id": "f",
+          "text": "Falso"
+        }
+      ]
+    },
+    "answer": {
+      "id": "f"
+    },
+    "explanation": "El PYL es un sistema formado por placas, perfilería, aislamiento (cuando procede), fijaciones y tratamiento de juntas.",
+    "topic": "que-es-pyl"
+  },
+  {
+    "type": "single",
+    "prompt": "¿Cuál es la función principal de la placa en un tabique?",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Soportar el peso del edificio"
+        },
+        {
+          "id": "b",
+          "text": "Cerrar el sistema y formar la superficie vista"
+        },
+        {
+          "id": "c",
+          "text": "Sustituir al aislamiento"
+        },
+        {
+          "id": "d",
+          "text": "Fijar los canales al forjado"
+        }
+      ]
+    },
+    "answer": {
+      "id": "b"
+    },
+    "explanation": "La placa cierra el sistema y aporta la superficie que recibe el acabado; no es un elemento estructural del edificio.",
+    "topic": "placa"
+  },
+  {
+    "type": "single",
+    "prompt": "¿Qué perfil se fija a suelo y techo y aloja a los montantes?",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Montante"
+        },
+        {
+          "id": "b",
+          "text": "Canal"
+        },
+        {
+          "id": "c",
+          "text": "Esquinero"
+        },
+        {
+          "id": "d",
+          "text": "Cinta"
+        }
+      ]
+    },
+    "answer": {
+      "id": "b"
+    },
+    "explanation": "El canal es el perfil en U que se fija a suelo y techo; los montantes (en C) se insertan en él.",
+    "topic": "perfileria"
+  },
+  {
+    "type": "match",
+    "prompt": "Relaciona cada pieza con su función.",
+    "payload": {
+      "left": [
+        {
+          "id": "l1",
+          "text": "Canal"
+        },
+        {
+          "id": "l2",
+          "text": "Montante"
+        },
+        {
+          "id": "l3",
+          "text": "Aislamiento"
+        },
+        {
+          "id": "l4",
+          "text": "Tornillo"
+        }
+      ],
+      "right": [
+        {
+          "id": "r1",
+          "text": "Une la placa al perfil"
+        },
+        {
+          "id": "r2",
+          "text": "Perfil vertical que recibe la placa"
+        },
+        {
+          "id": "r3",
+          "text": "Reduce la transmisión de ruido o calor"
+        },
+        {
+          "id": "r4",
+          "text": "Perfil horizontal fijado a suelo y techo"
+        }
+      ]
+    },
+    "answer": {
+      "pairs": {
+        "l1": "r4",
+        "l2": "r2",
+        "l3": "r3",
+        "l4": "r1"
+      }
+    },
+    "explanation": "Canal: horizontal en suelo/techo. Montante: vertical. Aislamiento: cámara. Tornillo: une placa y perfil.",
+    "topic": "componentes"
+  },
+  {
+    "type": "single",
+    "prompt": "¿Qué sistema se coloca delante de un muro existente y lleva placa solo por una cara?",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Tabique"
+        },
+        {
+          "id": "b",
+          "text": "Techo continuo"
+        },
+        {
+          "id": "c",
+          "text": "Trasdosado"
+        },
+        {
+          "id": "d",
+          "text": "Foseado"
+        }
+      ]
+    },
+    "answer": {
+      "id": "c"
+    },
+    "explanation": "El trasdosado reviste un muro existente; el propio muro hace de segunda cara.",
+    "topic": "familias"
+  },
+  {
+    "type": "identify",
+    "prompt": "En el esquema, el elemento resaltado en naranja es:",
+    "payload": {
+      "diagram": "seccion-tabique-highlight-montante",
+      "options": [
+        {
+          "id": "a",
+          "text": "Una placa"
+        },
+        {
+          "id": "b",
+          "text": "Un montante"
+        },
+        {
+          "id": "c",
+          "text": "El aislamiento"
+        },
+        {
+          "id": "d",
+          "text": "Un tornillo"
+        }
+      ]
+    },
+    "answer": {
+      "id": "b"
+    },
+    "explanation": "El perfil con forma de C vertical entre las dos placas es el montante.",
+    "topic": "perfileria"
+  },
+  {
+    "type": "order",
+    "prompt": "Ordena las piezas de un tabique desde el exterior de una cara hasta el exterior de la otra.",
+    "payload": {
+      "items": [
+        {
+          "id": "s3",
+          "text": "Cámara con aislamiento y montantes"
+        },
+        {
+          "id": "s1",
+          "text": "Tratamiento de juntas y acabado"
+        },
+        {
+          "id": "s2",
+          "text": "Placa de la primera cara"
+        },
+        {
+          "id": "s4",
+          "text": "Placa de la segunda cara"
+        },
+        {
+          "id": "s5",
+          "text": "Tratamiento de juntas y acabado de la segunda cara"
+        }
+      ]
+    },
+    "answer": {
+      "order": [
+        "s1",
+        "s2",
+        "s3",
+        "s4",
+        "s5"
+      ]
+    },
+    "explanation": "De fuera a dentro: acabado, placa, cámara con estructura y aislamiento, placa y acabado de la otra cara.",
+    "topic": "capas"
+  },
+  {
+    "type": "numeric",
+    "prompt": "Una pared de 5 m de longitud y 2,5 m de altura se reviste por una cara con una sola capa de placa. ¿Cuántos m² netos de placa hay que colocar (sin huecos ni desperdicio)?",
+    "payload": {
+      "unit": "m²"
+    },
+    "answer": {
+      "value": 12.5,
+      "tolerance": 0.01
+    },
+    "explanation": "Superficie = 5 × 2,5 = 12,5 m². En obra habría que añadir el desperdicio por cortes.",
+    "topic": "calculo"
+  },
+  {
+    "type": "case",
+    "prompt": "Caso práctico: un compañero propone sustituir la placa del sistema por otra «parecida» que le sobra, y separar más los montantes «porque total aguanta». ¿Qué debes hacer?",
+    "payload": {
+      "scenario": true,
+      "options": [
+        {
+          "id": "a",
+          "text": "Aceptarlo: si aguanta a la vista, está bien."
+        },
+        {
+          "id": "b",
+          "text": "Montar el sistema tal y como indica su documentación técnica; si hay dudas, consultar al técnico responsable."
+        },
+        {
+          "id": "c",
+          "text": "Hacerlo, pero poner más tornillos."
+        },
+        {
+          "id": "d",
+          "text": "Mezclar componentes de distintos sistemas para ahorrar."
+        }
+      ]
+    },
+    "answer": {
+      "id": "b"
+    },
+    "explanation": "Las prestaciones solo se garantizan con los componentes y parámetros del sistema documentado. Cambiarlos invalida lo ensayado.",
+    "topic": "sistema-tecnico"
+  }
+]
