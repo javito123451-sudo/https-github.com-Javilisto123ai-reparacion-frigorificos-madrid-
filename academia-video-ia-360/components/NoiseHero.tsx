@@ -61,9 +61,10 @@ export function NoiseHero({ className = "" }: { className?: string }) {
         const a = Math.min(1, Math.max(0, p * 1.45 - th[i] * 0.45));
         const n = Math.random() * 255;
         const k = i * 4;
-        d[k] = target[k] * a + n * 0.8 * (1 - a);
-        d[k + 1] = target[k + 1] * a + n * (1 - a);
-        d[k + 2] = target[k + 2] * a + n * 1.0 * (1 - a);
+        const w = (1 - a) * (1 - a); // el ruido se apaga más rápido que la imagen aparece
+        d[k] = target[k] * a + n * 0.8 * w;
+        d[k + 1] = target[k + 1] * a + n * w;
+        d[k + 2] = target[k + 2] * a + n * w;
         d[k + 3] = 255;
       }
       ctx.putImageData(img, 0, 0);

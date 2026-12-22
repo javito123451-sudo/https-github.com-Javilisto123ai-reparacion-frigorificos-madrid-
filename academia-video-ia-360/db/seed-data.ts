@@ -84,6 +84,6 @@ export const CARDS = [
 ];
 
 export const TOOLS = [
-  { name: "Google Flow (ejemplo de ficha)", model: "", clip_seconds: "", credits: "", source_url: "", reviewed_on: null, notes: "PENDIENTE DE VERIFICAR. No se han copiado cifras de memoria. Antes de publicar datos, consultar la ayuda oficial de la herramienta y comprobar qué modelos de vídeo siguen activos; después anotar aquí modelo, duración de clip, créditos, fuente (URL oficial) y fecha de revisión." },
+  { name: "Google Flow", model: "Varios modelos de Google; la ayuda indica que algunos se retiran. Comprobar cuáles siguen activos antes de citar ninguno", clip_seconds: "Depende del modelo y del plan (ver ayuda oficial)", credits: "Varía por modelo, duración y plan; las páginas de ayuda de Google no coinciden entre sí. Consultar el panel de costes de la caja de prompt", source_url: "https://support.google.com/flow/answer/16526234", reviewed_on: "2026-12-22", notes: "Revisado el 22-12-2026 con búsqueda web de la ayuda oficial (resultado parcial, sin cifras cerradas a propósito). Verificar manualmente en la ayuda y en la interfaz antes de publicar cualquier número." },
   { name: "Otra herramienta (ficha vacía)", model: "", clip_seconds: "", credits: "", source_url: "", reviewed_on: null, notes: "Ficha de ejemplo para añadir otra herramienta. Rellenar solo con datos de su ayuda oficial." },
 ];
