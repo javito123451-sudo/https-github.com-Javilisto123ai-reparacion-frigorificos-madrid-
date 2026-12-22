@@ -1,0 +1,27 @@
+{
+  "title": "Relaciona cada fragmento con su elemento",
+  "intro": "Este prompt está cortado en siete trozos y mezclado: «Una panadera con delantal blanco amasa pan con las dos manos en una panadería de pueblo con el horno encendido. Plano medio con un zoom lento. Luz cálida de primera hora de la mañana. Estilo de ilustración acuarela. Con música suave de acordeón y el sonido del horno.» Elige a qué elemento pertenece cada fragmento.",
+  "passRule": "Para superar la actividad hay que acertar los siete. Puedes repetirla las veces que quieras.",
+  "data": {
+    "left": [
+      "luz cálida de primera hora de la mañana",
+      "con música suave de acordeón y el sonido del horno",
+      "una panadera con delantal blanco",
+      "en una panadería de pueblo con el horno encendido",
+      "estilo de ilustración acuarela",
+      "amasa pan con las dos manos",
+      "plano medio con un zoom lento"
+    ],
+    "right": ["Sujeto", "Acción", "Escenario", "Cámara", "Luz", "Estilo", "Sonido"],
+    "answer": [4, 6, 0, 2, 5, 1, 3]
+  },
+  "explanations": [
+    "«luz cálida de primera hora de la mañana» → Luz: dice cómo está iluminada la escena.",
+    "«con música suave de acordeón y el sonido del horno» → Sonido: dice qué se oye.",
+    "«una panadera con delantal blanco» → Sujeto: quién protagoniza, con un rasgo visible.",
+    "«en una panadería de pueblo con el horno encendido» → Escenario: dónde ocurre.",
+    "«estilo de ilustración acuarela» → Estilo: el aspecto visual.",
+    "«amasa pan con las dos manos» → Acción: una sola acción principal.",
+    "«plano medio con un zoom lento» → Cámara: el plano (cuánto se ve) y el movimiento."
+  ]
+}

@@ -1,0 +1,146 @@
+[
+  {
+    "type": "mcq",
+    "prompt": "Cuando le pides un vídeo, ¿desde qué punto de partida empieza a trabajar la IA?",
+    "data": {
+      "options": [
+        "Desde un vídeo parecido que busca en internet",
+        "Desde «ruido»: manchas al azar que va limpiando poco a poco",
+        "Desde un guion que escribe una persona de la empresa",
+        "Desde tu cámara y tus fotos"
+      ],
+      "answer": 1
+    },
+    "explanation": "La IA no busca un vídeo ya hecho: parte de ruido (manchas al azar) y lo limpia paso a paso, guiada por tu texto, hasta formar imágenes que encajan con lo que pediste."
+  },
+  {
+    "type": "tf",
+    "prompt": "La IA busca en internet un vídeo que ya existe y te lo entrega tal cual.",
+    "data": {
+      "answer": false
+    },
+    "explanation": "Falso. La IA inventa el vídeo en el momento. Por eso cada intento sale distinto aunque repitas el mismo prompt."
+  },
+  {
+    "type": "mcq",
+    "prompt": "¿Cuál de estas frases es un prompt completo, y no una idea suelta?",
+    "data": {
+      "options": [
+        "Un perro en la playa",
+        "Algo bonito de un atardecer",
+        "Un cachorro marrón corre hacia la cámara en una playa vacía. Plano general fijo, luz dorada de atardecer, estilo de película realista, sonido de olas",
+        "Haz un vídeo chulo"
+      ],
+      "answer": 2
+    },
+    "explanation": "Solo la tercera dice quién, qué hace, dónde, cómo se ve la cámara, la luz, el estilo y el sonido. Las demás dejan casi todo a la suerte."
+  },
+  {
+    "type": "match",
+    "prompt": "Relaciona cada fragmento de prompt con el elemento al que pertenece.",
+    "data": {
+      "left": [
+        "«una astronauta con casco de cristal»",
+        "«salta de alegría»",
+        "«en una estación espacial»",
+        "«a contraluz, con el sol detrás»",
+        "«con música suave de piano»"
+      ],
+      "right": [
+        "Sujeto",
+        "Acción",
+        "Escenario",
+        "Luz",
+        "Sonido"
+      ],
+      "answer": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    "explanation": "Sujeto = quién protagoniza; acción = qué hace; escenario = dónde; luz = cómo se ilumina; sonido = qué se oye."
+  },
+  {
+    "type": "order",
+    "prompt": "Ordena los pasos para conseguir un buen clip, del primero al último.",
+    "data": {
+      "items": [
+        "Tener una idea",
+        "Escribir el prompt con los siete elementos",
+        "Generar el clip",
+        "Revisar qué ha salido mal",
+        "Ajustar solo lo que falla y repetir"
+      ]
+    },
+    "explanation": "Partes de la idea, la conviertes en prompt completo, generas, revisas y corriges solo lo necesario. Cambiar todo a la vez gasta créditos sin saber qué ha mejorado."
+  },
+  {
+    "type": "mcq",
+    "prompt": "¿Cuál de estas opciones NO es uno de los siete elementos de un prompt?",
+    "data": {
+      "options": [
+        "Luz",
+        "Sonido",
+        "Presupuesto",
+        "Estilo"
+      ],
+      "answer": 2
+    },
+    "explanation": "Los siete son sujeto, acción, escenario, cámara, luz, estilo y sonido. El presupuesto importa, pero no se escribe en el prompt."
+  },
+  {
+    "type": "case",
+    "prompt": "Caso práctico: ¿cuántos vídeos puede hacer al mes?",
+    "data": {
+      "scenario": "Marta tiene 600 créditos al mes. Cada clip cuesta 25 créditos, necesita 2 intentos por cada clip bueno y su vídeo tiene 3 clips.",
+      "options": [
+        "4 vídeos y no sobra ningún crédito",
+        "3 vídeos y sobran 150 créditos",
+        "2 vídeos y sobran 300 créditos",
+        "8 vídeos y no sobra ningún crédito"
+      ],
+      "answer": 0
+    },
+    "explanation": "Coste por vídeo = 25 × 2 × 3 = 150 créditos. Vídeos al mes = 600 ÷ 150 = 4 vídeos exactos. Sobrantes = 600 − 4 × 150 = 0 créditos."
+  },
+  {
+    "type": "tf",
+    "prompt": "Si publico un vídeo hecho con IA que puede parecer real, lo honesto es indicar que está creado con IA.",
+    "data": {
+      "answer": true
+    },
+    "explanation": "Verdadero. Etiquetar el contenido de IA que pueda confundirse con real es una práctica honesta y, en muchos casos, una obligación de transparencia. Los detalles legales se estudian en el nivel 5."
+  },
+  {
+    "type": "case",
+    "prompt": "Caso práctico: ¿qué haces?",
+    "data": {
+      "scenario": "Quieres que el protagonista de tu primer vídeo sea un personaje famoso de unos dibujos animados, porque así tendrá más visitas.",
+      "options": [
+        "Lo uso: es solo un ejemplo y nadie se va a enterar",
+        "Lo uso, pero cambio un poco el color",
+        "Invento un personaje propio y lo describo con detalle",
+        "Uso la cara de un actor conocido en su lugar"
+      ],
+      "answer": 2
+    },
+    "explanation": "Los personajes con derechos y las caras de personas reales no se usan sin permiso. Inventar tu propio personaje es seguro, y además te permite describirlo con todo detalle para que se repita igual."
+  },
+  {
+    "type": "mcq",
+    "prompt": "¿Cuál de estos es un MOVIMIENTO de cámara (y no un plano)?",
+    "data": {
+      "options": [
+        "Primer plano",
+        "Plano general",
+        "Travelling",
+        "Plano medio"
+      ],
+      "answer": 2
+    },
+    "explanation": "Primer plano, plano general y plano medio dicen cuánto se ve. El travelling es un movimiento: la cámara se desplaza, como sobre unos raíles."
+  }
+]

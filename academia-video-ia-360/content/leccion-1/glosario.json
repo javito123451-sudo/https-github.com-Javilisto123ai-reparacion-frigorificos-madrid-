@@ -1,0 +1,22 @@
+[
+  {"term":"Prompt","def":"El texto que le escribes a la IA para pedirle un vídeo o una imagen. Es tu «orden de rodaje»."},
+  {"term":"Ruido","def":"Una imagen llena de manchas al azar, como la nieve de una tele sin señal. La IA parte de ahí y lo va limpiando hasta formar la imagen que describes."},
+  {"term":"Fotograma","def":"Cada una de las imágenes fijas que, mostradas una tras otra muy rápido, forman un vídeo."},
+  {"term":"Clip","def":"Un trozo corto de vídeo generado de una vez. Un vídeo se construye uniendo varios clips. La duración máxima de un clip depende de la herramienta."},
+  {"term":"Sujeto","def":"Quién o qué protagoniza el clip: un personaje, un animal, un objeto."},
+  {"term":"Acción","def":"Lo que hace el sujeto. Conviene una sola acción principal por clip."},
+  {"term":"Escenario","def":"El lugar donde ocurre la escena y los detalles de su entorno."},
+  {"term":"Plano","def":"Cuánto se ve del sujeto y del entorno. Plano general (se ve todo), plano medio (de cintura para arriba) y primer plano (muy de cerca)."},
+  {"term":"Movimiento de cámara","def":"Cómo se mueve la cámara: fija, travelling (se desplaza), panorámica (gira sobre su sitio), zoom (se acerca o se aleja) o en mano (con ligero temblor)."},
+  {"term":"Travelling","def":"Movimiento en el que la cámara se desplaza, como si fuera sobre unos raíles."},
+  {"term":"Panorámica","def":"Movimiento en el que la cámara gira sobre su sitio sin desplazarse, como cuando miras de lado a lado."},
+  {"term":"Zoom","def":"Efecto de acercarse o alejarse del sujeto sin que la cámara se mueva de su sitio."},
+  {"term":"Luz","def":"Cómo está iluminada la escena: hora del día, color y dirección de la luz. Cambia mucho el ambiente."},
+  {"term":"Contraluz","def":"Luz que viene desde detrás del sujeto, hacia la cámara. Crea siluetas y bordes brillantes."},
+  {"term":"Estilo","def":"El aspecto visual del vídeo: realista, animación 3D, acuarela, retro…"},
+  {"term":"Crédito","def":"Moneda interna de una herramienta de vídeo con IA. Cada clip generado gasta una cantidad de créditos, que varía según la herramienta y el modelo."},
+  {"term":"Intento","def":"Cada vez que generas un clip. Casi nunca sale bien a la primera, así que el coste real incluye los intentos."},
+  {"term":"Modelo","def":"El «motor» de IA concreto que genera el vídeo dentro de una herramienta. Una herramienta puede ofrecer varios modelos, y cambian cada pocos meses."},
+  {"term":"Herramienta","def":"La aplicación o web desde la que generas vídeo con IA. En este curso aprendes el método, que sirve para cualquiera."},
+  {"term":"Etiquetado de IA","def":"Indicar de forma clara que un contenido ha sido creado o modificado con inteligencia artificial."}
+]
