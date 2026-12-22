@@ -53,3 +53,11 @@ Costes estimados: hosting Node pequeño + PostgreSQL gestionado ≈ 15-30 €/me
 - Herramientas: solo Google Flow con fuente/fecha y sin cifras cerradas (la ayuda de Google es contradictoria); verificar manualmente qué modelos siguen activos. Artículo 50 del Reglamento (UE) 2024/1689: lección 1 lo menciona sin fechas ni obligaciones concretas; fuentes consultadas por búsqueda, pendiente de contraste legal.
 - Precio de 39 € provisional. Certificado: HTML imprimible/guardar como PDF (no PDF generado en servidor); privado, sin validez oficial; refleja solo las lecciones ya desarrolladas.
 - Editor de preguntas de examen en administración: no incluido (se siembran desde `content/`). Limitador de intentos de login en memoria (un solo proceso). Sin recuperación de contraseña por correo. Fuentes de las diapositivas PPTX: Chakra Petch / IBM Plex Sans (instalarlas para verlas idénticas).
+
+## Despliegue y narración (2026-12-22)
+
+- **Publicado en Render (plan gratuito, Fráncfort):** https://academia-video-ia-360.onrender.com — rama `claude/academia-video-ia-360-4llfdo`, directorio `academia-video-ia-360`, sin despliegue automático (se lanza a mano desde Render).
+- **Base de datos:** Postgres gratuito en Neon (proyecto `academia-video-ia-360`, Fráncfort), propia y separada de Academia Eléctrica 360. En Render ya había una base gratuita ocupada por esa otra academia.
+- **Producción:** `SEED_DEMO=0` (sin usuarios de demostración), secretos nuevos, modo de pruebas de Hotmart (sin `HOTMART_HOTTOK`: acceso sin compra, sin pagos). El servicio gratuito se «duerme» tras un rato sin visitas y la primera carga tarda.
+- **Probado en la URL pública:** portada, registro, acceso admin, campus, descarga del manual (alumno), solucionario bloqueado a alumnos (403) y accesible al admin, /admin redirige al alumno.
+- **Narración (ElevenLabs, voz «Jorge», castellano):** generados los segmentos 1, 2, 4 y 5 en `private-files/leccion-1/audio/`. Faltan 3, 6, 7 y 8 (~3.850 caracteres): el cupo gratuito se renueva el 28-12-2026. Ver `private-files/leccion-1/audio/LEEME.md`.
