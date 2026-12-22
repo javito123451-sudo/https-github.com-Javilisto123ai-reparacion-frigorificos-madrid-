@@ -15,7 +15,7 @@ const svg = (el: any) => '<?xml version="1.0" encoding="UTF-8"?>\n' + renderToSt
 
 // ---------- Identidad visual ----------
 w("brand/logo.svg", svg(h(Logo, { height: 100 })));
-w("brand/logo-inverso.svg", svg(h("svg", { xmlns: "http://www.w3.org/2000/svg", width: 460, height: 100, viewBox: "0 0 460 100" }, h("rect", { width: 460, height: 100, fill: BRAND.colors.grafito }), h(Logo, { height: 100, inverse: true }))));
+w("brand/logo-inverso.svg", svg(h("svg", { xmlns: "http://www.w3.org/2000/svg", width: 560, height: 100, viewBox: "0 0 560 100" }, h("rect", { width: 560, height: 100, fill: BRAND.colors.grafito }), h(Logo, { height: 100, inverse: true }))));
 w("brand/isotipo.svg", svg(h(Isotipo, { size: 240 })));
 w("brand/isotipo-sin-fondo.svg", svg(h(Isotipo, { size: 240, bg: false })));
 const icons: IconName[] = ["placa", "canal", "montante", "tornillo", "aislamiento", "nivel", "techo", "trasdosado", "seguridad", "calculo"];

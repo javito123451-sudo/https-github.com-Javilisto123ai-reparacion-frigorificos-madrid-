@@ -98,7 +98,7 @@ Duración total: **2:23** · 12 escenas · Narración en español neutro.
 
 **Indicaciones de realización:** Plano corto sobre la cara. Los tornillos aparecen de arriba abajo en cada montante. Subtítulo: «Separación: según sistema».
 
-**Cámara (campus):** posición [-0.2,1.4,2.2] → objetivo [-0.9,1.2,0.1]
+**Cámara (campus):** posición [0.3,1.5,3.1] → objetivo [-0.8,1.3,0.1]
 
 ---
 
@@ -134,7 +134,7 @@ Duración total: **2:23** · 12 escenas · Narración en español neutro.
 
 **Indicaciones de realización:** El plano de corte barre el tabique de derecha a izquierda. Rótulos de capas con líneas de llamada. Pausa de 3 s sobre la sección.
 
-**Cámara (campus):** posición [3.6,1.7,2.6] → objetivo [-0.1,1.3,0]
+**Cámara (campus):** posición [0.7,2.3,1.4] → objetivo [-0.59,2.1,0]
 
 ---
 

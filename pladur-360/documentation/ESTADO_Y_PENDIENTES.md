@@ -16,7 +16,7 @@
 ## NO hecho / pendiente (importante)
 1. **Revisión técnica por un profesional experimentado** de todo el contenido (todas las lecciones figuran «pendiente de revisión»).
 2. **Fichas de sistema reales**: las 3 fichas son DEMO no verificadas. Hay que cargar datos de documentación técnica de un fabricante/sistema concreto y verificarlos (admin, con documento fuente) antes de que la calculadora tenga valor técnico. La animación y el laboratorio no contienen cotas normativas.
-3. **Vídeo renderizado y narración con voz real**: solo hay animación interactiva en navegador (voz opcional del navegador) y guion de producción.
+3. **Vídeo**: existe una versión renderizada de la lección 1 (`animaciones/M1L1_…mp4`, 12 fps, voz de IA) pero **sin voz en las escenas 6 y 12** (cuota de síntesis agotada). Falta una versión definitiva con voz profesional y mejores planos de cámara en las escenas 8-10. El vídeo aún no está enlazado en el campus (solo la animación interactiva).
 4. Módulos 2-8: estructura publicada como «próximamente»; **sin lecciones** (no se publican vacías). Lecciones 2-5 del M1 no tienen guion del profesor ni presentación propia.
 5. Despliegue real, dominio, HTTPS, backups: **no realizados**.
 6. Hotmart real: producto, webhook y credenciales **no configurados**; formato del webhook no contrastado con Hotmart real. No se ha simulado ningún pago real.
