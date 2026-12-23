@@ -1,6 +1,6 @@
 # Módulo 2 — Herramientas y materiales
 
-**Estado:** solo estructura; contenido pendiente de desarrollo
+**Estado:** contenido desarrollado (pendiente de revisión técnica)
 
 Herramientas manuales y eléctricas, atornilladoras, corte, niveles y láser, tornillería y pastas.
 

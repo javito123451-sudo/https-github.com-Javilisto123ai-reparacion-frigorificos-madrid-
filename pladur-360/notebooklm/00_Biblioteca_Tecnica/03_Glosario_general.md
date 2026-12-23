@@ -67,3 +67,73 @@
 **Manipulación manual de cargas.** Levantar, sujetar o transportar cargas con el esfuerzo físico del trabajador.
 
 **Plan de seguridad y salud.** Documento de la obra que desarrolla las medidas preventivas.
+
+**Cordel entizado.** Cordón impregnado de polvo de marcar que, tensado y soltado, deja una línea recta sobre la superficie.
+
+**Escofina.** Herramienta de dientes gruesos para rebajar el borde de la placa.
+
+**Cizalla.** Herramienta de corte de chapa por cizallamiento.
+
+**Plomada.** Peso colgado de un hilo que marca la vertical.
+
+**Protección diferencial.** Dispositivo del cuadro eléctrico que corta la corriente ante una fuga a tierra, reduciendo el riesgo de electrocución.
+
+**Percutor.** Mecanismo que añade golpe al giro del taladro para perforar materiales duros.
+
+**Captación en origen.** Aspirar el polvo en el mismo punto donde se genera.
+
+**Alargadera.** Cable de extensión que permite alimentar una herramienta lejos de la toma.
+
+**Manual del fabricante.** Documento con las instrucciones y advertencias de seguridad de cada máquina.
+
+**Tope de profundidad.** Dispositivo que detiene el tornillo cuando la cabeza llega a la profundidad ajustada.
+
+**Par de apriete.** Fuerza de giro con la que se aprieta un tornillo.
+
+**Punta.** Pieza que se acopla a la herramienta y encaja en la cabeza del tornillo.
+
+**Tornillo flotante.** Tornillo que atraviesa la placa pero no agarra el perfil, por lo que no fija nada.
+
+**Ala del perfil.** Parte plana del perfil sobre la que se atornilla la placa.
+
+**Cizallamiento.** Corte por desplazamiento de dos cuchillas en sentido opuesto.
+
+**Rebaba.** Resalte metálico que queda en el borde de un corte.
+
+**Longitud comercial.** Longitud estándar en la que se suministra un perfil.
+
+**Recubrimiento.** Capa protectora de la chapa del perfil.
+
+**A escuadra.** Formando ángulo recto con el eje del perfil.
+
+**Cartón.** Capa de papel que recubre las caras de la placa y le da su resistencia a la tracción.
+
+**Núcleo.** Yeso comprendido entre los dos cartones.
+
+**Sierra de corona.** Herramienta circular que perfora agujeros en una placa o en otro material.
+
+**Borde cortado.** Borde de una placa que no es el de fábrica y que hay que rectificar.
+
+**Plomo.** Línea vertical exacta.
+
+**Desplome.** Desviación de una pared respecto a la vertical.
+
+**Planeidad.** Grado en que una superficie es plana.
+
+**Vasos comunicantes.** Principio por el que el líquido de dos recipientes unidos alcanza el mismo nivel.
+
+**Clase de láser.** Clasificación del fabricante según el riesgo del haz para los ojos.
+
+**Autotaladrante.** Tornillo con punta de broca que perfora la chapa al atornillar.
+
+**Taco.** Pieza que se aloja en un agujero del soporte y sujeta el tornillo.
+
+**Soporte.** Material de la obra existente al que se fija la estructura.
+
+**Fraguado.** Endurecimiento de la pasta por reacción química al mezclarse con agua.
+
+**Pasta lista al uso.** Producto ya preparado que no requiere mezcla.
+
+**Guardavivos.** Perfil que protege y alinea una esquina saliente.
+
+**Ficha de seguridad.** Documento con riesgos, protección y primeros auxilios de un producto.

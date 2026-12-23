@@ -11,7 +11,7 @@ Qué es la placa de yeso laminado, cómo funciona un tabique, tipos de placa, co
 4. Componentes de un sistema
 5. Seguridad y preparación de obra
 
-## Módulo 2 — Herramientas y materiales (proximamente)
+## Módulo 2 — Herramientas y materiales (disponible)
 Herramientas manuales y eléctricas, atornilladoras, corte, niveles y láser, tornillería y pastas.
 
 1. Herramientas manuales

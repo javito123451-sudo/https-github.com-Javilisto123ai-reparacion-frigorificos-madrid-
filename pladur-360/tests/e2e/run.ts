@@ -155,10 +155,11 @@ async function main() {
     check("sin matrícula activa: progreso 403", (await outsider.post("/api/progress", { lessonId: 1, event: "reading" })).status === 403);
 
     // ---------- Lecciones futuras / módulos no publicados ----------
-    const m2 = (await pool.query("SELECT id,status FROM modules WHERE position=2")).rows[0];
-    check("módulo 2 en estado 'próximamente' (no publicado)", m2.status !== "disponible");
-    check("examen final del módulo 2 no disponible", (await al.get(`/api/quiz?scope=module_final&id=${m2.id}`)).status === 404);
-    check("no hay lecciones publicadas fuera del módulo 1", Number((await pool.query("SELECT count(*) c FROM lessons l JOIN modules m ON m.id=l.module_id WHERE l.published AND m.position>1")).rows[0].c) === 0);
+    const m3 = (await pool.query("SELECT id,status FROM modules WHERE position=3")).rows[0];
+    check("módulo 3 en estado 'próximamente' (no publicado)", m3.status !== "disponible");
+    check("examen final del módulo 3 no disponible", (await al.get(`/api/quiz?scope=module_final&id=${m3.id}`)).status === 404);
+    check("no hay lecciones publicadas fuera de los módulos 1 y 2", Number((await pool.query("SELECT count(*) c FROM lessons l JOIN modules m ON m.id=l.module_id WHERE l.published AND m.position>2")).rows[0].c) === 0);
+    check("todas las lecciones del módulo 2 tienen contenido y test", Number((await pool.query("SELECT count(*) c FROM lessons l JOIN modules m ON m.id=l.module_id WHERE m.position=2 AND l.published AND jsonb_array_length(l.content)>0 AND EXISTS (SELECT 1 FROM questions q WHERE q.lesson_id=l.id)")).rows[0].c) === 8);
 
     // ---------- Certificado ----------
     check("certificado sin completar el módulo → 409", (await al.post("/api/certificates", { moduleId: 1 })).status === 409);
@@ -175,6 +176,18 @@ async function main() {
     check("verificación pública del certificado", ver.status === 200 && /Alumno E2E|válido|verificado/i.test(String(ver.data)));
     check("código falso no verifica", !/Alumno E2E/.test(String((await anon.get("/verificar/P360-ZZZZZZZZZZ")).data)));
     check("certificado imprimible solo para su titular", (await outsider.get(`/certificado/${cert.data.code}`)).status !== 200);
+
+    // ---------- Módulo 2 ----------
+    const mod2 = (await pool.query("SELECT id FROM modules WHERE position=2")).rows[0].id;
+    check("certificado M2 sin completar → 409", (await al.post("/api/certificates", { moduleId: mod2 })).status === 409);
+    const l2 = (await pool.query("SELECT id FROM lessons WHERE module_id=$1 AND published ORDER BY position", [mod2])).rows.map((r: any) => r.id);
+    let allOk = true; for (const id of l2) { const r = await completeLesson(al, id); if (!r.data?.lessonCompleted) allOk = false; }
+    check("las 8 lecciones del módulo 2 se completan por la API", l2.length === 8 && allOk);
+    const fq2 = (await pool.query("SELECT id,answer FROM questions WHERE module_id=$1 AND scope='module_final'", [mod2])).rows;
+    const fin2 = await al.post("/api/quiz/submit", { scope: "module_final", id: mod2, answers: Object.fromEntries(fq2.map((q: any) => [String(q.id), q.answer])) });
+    check("examen final del módulo 2 (15 preguntas) aprobado", fq2.length === 15 && fin2.data.passed === true);
+    const cert2 = await al.post("/api/certificates", { moduleId: mod2 });
+    check("certificado del módulo 2 emitido", cert2.status === 201 && cert2.data.code !== cert.data.code);
 
     // ---------- Laboratorio ----------
     const lab = await al.post("/api/lab", { tool: "montaje_completo", detail: { pasos: 8 } });

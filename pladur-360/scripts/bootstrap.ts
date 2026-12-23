@@ -1,7 +1,7 @@
 /**
  * Arranque seguro para despliegues (staging/producción). Idempotente y NO destructivo:
  *  1. aplica el esquema (CREATE IF NOT EXISTS);
- *  2. si la BD está vacía, siembra el curso SIN usuarios de prueba (después no vuelve a sembrar: no pisa ediciones del admin);
+ *  2. siembra/actualiza el curso SIN usuarios de prueba solo cuando cambia CONTENT_VERSION (no pisa ediciones del admin entre versiones);
  *  3. copia a STORAGE_DIR/uploads los materiales del repositorio que falten (PDF, PPTX, vídeo);
  *  4. si existen ADMIN_EMAIL y ADMIN_PASSWORD (≥ 12 caracteres) y no existe ese usuario, lo crea como administrador.
  */
@@ -11,6 +11,7 @@ import path from "node:path";
 import { pool, one } from "../lib/db";
 import { hashPassword } from "../lib/auth-hash";
 import { seed } from "./seed";
+import { CONTENT_VERSION } from "../courses/curso";
 
 const root = path.resolve(__dirname, "..");
 
@@ -18,9 +19,13 @@ async function main() {
   const p = pool();
   await p.query(fs.readFileSync(path.join(root, "database/schema.sql"), "utf8"));
   console.log("Esquema aplicado.");
-  const has = await one<{ c: string }>("SELECT count(*) c FROM courses");
-  if (Number(has?.c) === 0) { await seed({ users: false }); console.log("Curso sembrado (sin usuarios de prueba)."); }
-  else console.log("La BD ya tiene curso: no se vuelve a sembrar.");
+  await p.query("CREATE TABLE IF NOT EXISTS app_meta (key TEXT PRIMARY KEY, value TEXT NOT NULL)");
+  const cur = await one<{ value: string }>("SELECT value FROM app_meta WHERE key='content_version'");
+  if (cur?.value !== CONTENT_VERSION) {
+    await seed({ users: false });
+    await p.query("INSERT INTO app_meta(key,value) VALUES('content_version',$1) ON CONFLICT (key) DO UPDATE SET value=$1", [CONTENT_VERSION]);
+    console.log(`Contenido del curso sembrado/actualizado a la versión ${CONTENT_VERSION} (sin usuarios de prueba).`);
+  } else console.log(`Contenido ya en la versión ${CONTENT_VERSION}: no se vuelve a sembrar.`);
 
   const uploads = path.resolve(root, process.env.STORAGE_DIR ?? "./storage", "uploads");
   fs.mkdirSync(uploads, { recursive: true });

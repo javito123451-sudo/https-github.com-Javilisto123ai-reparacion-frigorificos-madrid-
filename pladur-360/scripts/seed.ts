@@ -79,6 +79,25 @@ export async function seed(opts: { users?: boolean } = { users: true }) {
         );
     }
 
+    // Materiales del módulo 2 (manual y presentación del módulo, colgados de su primera lección)
+    const lesson21 = (await c.query(
+      "SELECT l.id FROM lessons l JOIN modules m ON m.id=l.module_id WHERE m.position=2 AND l.position=1 AND l.published")).rows[0];
+    if (lesson21) {
+      const m2assets = [
+        { kind: "pdf", title: "Manual PDF — Módulo 2: Herramientas y materiales", file: "manuales/M2_Manual_Herramientas_y_materiales.pdf", mime: "application/pdf" },
+        { kind: "pptx", title: "Presentación PowerPoint — Módulo 2", file: "presentaciones/M2_Presentacion_Herramientas_y_materiales.pptx", mime: "application/vnd.openxmlformats-officedocument.presentationml.presentation" },
+      ];
+      for (const a of m2assets) {
+        const src = path.join(root, a.file);
+        if (!fs.existsSync(src)) { console.warn("Aviso: no existe", a.file); continue; }
+        const dest = path.resolve(root, process.env.STORAGE_DIR ?? "./storage", "uploads", path.basename(a.file));
+        fs.copyFileSync(src, dest);
+        if (!(await c.query("SELECT 1 FROM lesson_assets WHERE lesson_id=$1 AND filename=$2", [lesson21.id, path.basename(a.file)])).rowCount)
+          await c.query("INSERT INTO lesson_assets(lesson_id,kind,title,filename,mime,size_bytes,storage_path) VALUES($1,$2,$3,$4,$5,$6,$7)",
+            [lesson21.id, a.kind, a.title, path.basename(a.file), a.mime, fs.statSync(dest).size, path.basename(a.file)]);
+      }
+    }
+
     if (opts.users) {
       const users = [
         ["admin@pladur360.test", "Administrador PLADUR 360", "administrador", "Admin-Pladur360!"],

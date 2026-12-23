@@ -1,6 +1,6 @@
-# Resultados e2e (2026-12-22T23:40:43.865Z)
+# Resultados e2e (2026-12-23T14:11:44.194Z)
 
-PASS: 108   FAIL: 0
+PASS: 113   FAIL: 0
 
 ```
 PASS  health ok
@@ -62,9 +62,10 @@ PASS  sin matrícula activa: descarga 403
 PASS  sin matrícula activa: vídeo 403
 PASS  sin matrícula activa: examen 403
 PASS  sin matrícula activa: progreso 403
-PASS  módulo 2 en estado 'próximamente' (no publicado)
-PASS  examen final del módulo 2 no disponible
-PASS  no hay lecciones publicadas fuera del módulo 1
+PASS  módulo 3 en estado 'próximamente' (no publicado)
+PASS  examen final del módulo 3 no disponible
+PASS  no hay lecciones publicadas fuera de los módulos 1 y 2
+PASS  todas las lecciones del módulo 2 tienen contenido y test
 PASS  certificado sin completar el módulo → 409
 PASS  certificado sin examen final → 409
 PASS  examen final aprobado
@@ -73,6 +74,10 @@ PASS  emitir de nuevo devuelve el mismo código
 PASS  verificación pública del certificado
 PASS  código falso no verifica
 PASS  certificado imprimible solo para su titular
+PASS  certificado M2 sin completar → 409
+PASS  las 8 lecciones del módulo 2 se completan por la API
+PASS  examen final del módulo 2 (15 preguntas) aprobado
+PASS  certificado del módulo 2 emitido
 PASS  lab: montaje registrado y puntos
 PASS  lab: segundo montaje no repite puntos
 PASS  lab: herramienta desconocida rechazada
