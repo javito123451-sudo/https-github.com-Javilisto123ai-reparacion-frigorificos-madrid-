@@ -14,7 +14,9 @@
     "test:e2e": "tsx tests/e2e/run.ts",
     "test:ui": "tsx tests/e2e/ui.ts",
     "generate:assets": "tsx scripts/generate-assets.tsx && tsx scripts/generate-notebooklm.ts",
-    "generate:docs": "python3 scripts/make_pdf.py && python3 scripts/make_pptx.py"
+    "generate:docs": "python3 scripts/make_pdf.py && python3 scripts/make_pptx.py",
+    "start:prod": "next start -p ${PORT:-3360}",
+    "bootstrap": "tsx scripts/bootstrap.ts"
   },
   "dependencies": {
     "@react-three/drei": "^10.7.9",

@@ -1,0 +1,28 @@
+# Blueprint de Render para PLADUR 360 (staging). La app está en la subcarpeta pladur-360/.
+services:
+  - type: web
+    name: pladur360-staging
+    runtime: node
+    region: frankfurt
+    plan: free
+    rootDir: pladur-360
+    buildCommand: npm ci --include=dev && npm run build
+    startCommand: npm run bootstrap && npm run start:prod
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_VERSION
+        value: 22
+      - key: DATABASE_URL     # cadena de conexión de Neon (con sslmode=require)
+        sync: false
+      - key: SESSION_SECRET
+        generateValue: true
+      - key: ENROLLMENT_MODE
+        value: open          # staging: registro abierto. En producción: hotmart
+      - key: HOTMART_TEST_MODE
+        value: "true"        # en producción: false
+      - key: ADMIN_EMAIL
+        sync: false
+      - key: ADMIN_PASSWORD
+        sync: false
+      - key: STORAGE_DIR
+        value: ./storage
