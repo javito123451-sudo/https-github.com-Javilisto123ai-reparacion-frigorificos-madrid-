@@ -1,0 +1,2649 @@
+{
+ "title": "Herramientas y materiales",
+ "summary": "Herramientas manuales y eléctricas, atornilladoras, corte, niveles y láser, tornillería y pastas.",
+ "lessons": [
+  {
+   "slug": "herramientas-manuales",
+   "title": "Herramientas manuales",
+   "durationMin": 12,
+   "objectives": [
+    "Reconocer las herramientas manuales básicas del instalador de PYL.",
+    "Saber para qué sirve cada una.",
+    "Mantener las herramientas en buen estado y trabajar con seguridad.",
+    "Entender que la herramienta correcta ahorra tiempo y evita defectos."
+   ],
+   "content": [
+    {
+     "t": "h",
+     "text": "Poca herramienta, bien elegida"
+    },
+    {
+     "t": "p",
+     "text": "El montaje en seco se hace con un conjunto relativamente reducido de herramientas manuales. Una herramienta adecuada y en buen estado mejora la calidad del trabajo: un corte limpio, una línea recta o una junta bien rellena dependen tanto de la técnica como del útil."
+    },
+    {
+     "t": "h",
+     "text": "Las herramientas manuales básicas"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Cinta métrica y escuadra: toman medidas y comprueban ángulos antes de cortar.",
+      "Lápiz o rotulador de carpintero y cordel entizado: trazan líneas de replanteo y de corte.",
+      "Cúter o cuchillo de placa: corta la placa por una cara (ver lección 5).",
+      "Serrucho de punta o sierra de calar manual: para cortes curvos o recortes pequeños (por ejemplo, cajas de mecanismos).",
+      "Escofina o cepillo de borde: rebaja y rectifica los bordes cortados de la placa.",
+      "Tijeras de chapa o cizalla: cortan los perfiles metálicos (ver lección 4).",
+      "Martillo y granete: para marcar y fijar puntualmente cuando el sistema lo permita.",
+      "Espátulas y llana: aplican la pasta de juntas y los acabados (módulo 5).",
+      "Nivel de burbuja y plomada: comprueban horizontales y verticales (ver lección 6)."
+     ]
+    },
+    {
+     "t": "h",
+     "text": "Mantenimiento y orden"
+    },
+    {
+     "t": "p",
+     "text": "Una cuchilla desafilada rasga el cartón de la placa en lugar de cortarlo; una espátula con rebabas deja surcos en la pasta. Conviene cambiar las cuchillas con frecuencia, limpiar las espátulas al terminar y guardar las herramientas secas y ordenadas. Una herramienta oxidada o sucia da peor resultado y es más peligrosa."
+    },
+    {
+     "t": "warn",
+     "text": "Los cantos de los perfiles y las hojas de cúter cortan. Usa guantes adecuados para manipular perfiles, retira la cuchilla del cúter cuando no lo uses y deshazte de las hojas usadas en un recipiente seguro."
+    },
+    {
+     "t": "verify",
+     "text": "Borrador pendiente de revisión técnica: contenido didáctico general. Debe ser revisado por un profesional con experiencia y contrastado con la documentación del fabricante, el manual de cada herramienta y la normativa de prevención vigente antes de comercializarse."
+    }
+   ],
+   "glossary": [
+    {
+     "term": "Replanteo",
+     "def": "Trasladar al lugar de la obra las líneas y medidas del proyecto."
+    },
+    {
+     "term": "Cordel entizado",
+     "def": "Cordón impregnado de polvo de marcar que, tensado y soltado, deja una línea recta sobre la superficie."
+    },
+    {
+     "term": "Escofina",
+     "def": "Herramienta de dientes gruesos para rebajar el borde de la placa."
+    },
+    {
+     "term": "Cizalla",
+     "def": "Herramienta de corte de chapa por cizallamiento."
+    },
+    {
+     "term": "Plomada",
+     "def": "Peso colgado de un hilo que marca la vertical."
+    }
+   ],
+   "activity": {
+    "title": "Actividad: relaciona herramienta y uso",
+    "instructions": "Une cada herramienta con su función principal.",
+    "questions": [
+     {
+      "id": "a1",
+      "type": "match",
+      "prompt": "Relaciona cada herramienta con su uso.",
+      "payload": {
+       "left": [
+        {
+         "id": "l1",
+         "text": "Cinta métrica"
+        },
+        {
+         "id": "l2",
+         "text": "Cordel entizado"
+        },
+        {
+         "id": "l3",
+         "text": "Escofina"
+        },
+        {
+         "id": "l4",
+         "text": "Espátula"
+        }
+       ],
+       "right": [
+        {
+         "id": "r1",
+         "text": "Tomar medidas"
+        },
+        {
+         "id": "r2",
+         "text": "Marcar líneas rectas largas"
+        },
+        {
+         "id": "r3",
+         "text": "Rectificar el borde de una placa cortada"
+        },
+        {
+         "id": "r4",
+         "text": "Aplicar y alisar pasta de juntas"
+        }
+       ]
+      },
+      "answer": {
+       "pairs": {
+        "l1": "r1",
+        "l2": "r2",
+        "l3": "r3",
+        "l4": "r4"
+       }
+      },
+      "explanation": "Cada herramienta tiene una función concreta; usar la inadecuada empeora el resultado.",
+      "topic": "herramientas-manuales"
+     }
+    ]
+   },
+   "quiz": [
+    {
+     "type": "single",
+     "prompt": "¿Para qué sirve un cordel entizado?",
+     "payload": {
+      "options": [
+       {
+        "id": "a",
+        "text": "Cortar placas"
+       },
+       {
+        "id": "b",
+        "text": "Marcar líneas rectas largas"
+       },
+       {
+        "id": "c",
+        "text": "Atornillar"
+       },
+       {
+        "id": "d",
+        "text": "Aplicar pasta"
+       }
+      ]
+     },
+     "answer": {
+      "id": "b"
+     },
+     "explanation": "Se tensa y se suelta para dejar una línea de replanteo recta.",
+     "topic": "herramientas-manuales"
+    },
+    {
+     "type": "single",
+     "prompt": "Una cuchilla desafilada produce:",
+     "payload": {
+      "options": [
+       {
+        "id": "a",
+        "text": "Un corte más limpio"
+       },
+       {
+        "id": "b",
+        "text": "Un corte rasgado en el cartón de la placa"
+       },
+       {
+        "id": "c",
+        "text": "Más precisión"
+       },
+       {
+        "id": "d",
+        "text": "Ningún efecto"
+       }
+      ]
+     },
+     "answer": {
+      "id": "b"
+     },
+     "explanation": "Una hoja sin filo rasga el cartón; hay que cambiarla a menudo.",
+     "topic": "herramientas-manuales"
+    },
+    {
+     "type": "tf",
+     "prompt": "Basta una única herramienta para todo el montaje.",
+     "payload": {
+      "options": [
+       {
+        "id": "v",
+        "text": "Verdadero"
+       },
+       {
+        "id": "f",
+        "text": "Falso"
+       }
+      ]
+     },
+     "answer": {
+      "id": "f"
+     },
+     "explanation": "Cada operación (medir, cortar, rectificar, juntas) tiene su útil adecuado.",
+     "topic": "herramientas-manuales"
+    },
+    {
+     "type": "single",
+     "prompt": "¿Qué herramienta rectifica el borde de una placa recién cortada?",
+     "payload": {
+      "options": [
+       {
+        "id": "a",
+        "text": "Escofina o cepillo de borde"
+       },
+       {
+        "id": "b",
+        "text": "Granete"
+       },
+       {
+        "id": "c",
+        "text": "Plomada"
+       },
+       {
+        "id": "d",
+        "text": "Cinta métrica"
+       }
+      ]
+     },
+     "answer": {
+      "id": "a"
+     },
+     "explanation": "La escofina rebaja el borde para un ajuste limpio.",
+     "topic": "herramientas-manuales"
+    },
+    {
+     "type": "single",
+     "prompt": "Al terminar de usar un cúter conviene:",
+     "payload": {
+      "options": [
+       {
+        "id": "a",
+        "text": "Dejar la hoja fuera"
+       },
+       {
+        "id": "b",
+        "text": "Retirar la cuchilla y guardarlo en lugar seguro"
+       },
+       {
+        "id": "c",
+        "text": "Tirarlo al suelo"
+       },
+       {
+        "id": "d",
+        "text": "Dejarlo en el bolsillo"
+       }
+      ]
+     },
+     "answer": {
+      "id": "b"
+     },
+     "explanation": "Guardar la hoja evita cortes y accidentes.",
+     "topic": "seguridad-herramientas"
+    }
+   ]
+  },
+  {
+   "slug": "herramientas-electricas",
+   "title": "Herramientas eléctricas",
+   "durationMin": 12,
+   "objectives": [
+    "Identificar las herramientas eléctricas habituales en el montaje de PYL.",
+    "Conocer los riesgos eléctricos y de ruido y polvo.",
+    "Saber por qué se sigue siempre el manual del fabricante de cada máquina.",
+    "Aplicar hábitos básicos de seguridad con cables, alargaderas y protecciones."
+   ],
+   "content": [
+    {
+     "t": "h",
+     "text": "Qué aportan las máquinas"
+    },
+    {
+     "t": "p",
+     "text": "Las herramientas eléctricas aceleran tareas repetitivas y mejoran la precisión: taladrar, atornillar, cortar, lijar o iluminar. Pero también añaden riesgos (electricidad, ruido, polvo, proyecciones) y exigen formación y mantenimiento."
+    },
+    {
+     "t": "h",
+     "text": "Las más habituales"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Atornilladora: fija las placas a los perfiles (lección 3).",
+      "Taladro o taladro percutor: para anclar canales a suelo, techo y paramentos, con la broca adecuada al soporte.",
+      "Sierra de calar o sierra de campana (cortadora de agujeros): para huecos de focos, cajas y pasos de instalaciones.",
+      "Lijadora de pared con aspiración: para el lijado de juntas, con captación de polvo.",
+      "Aspirador de obra: para mantener limpia la zona y reducir polvo en suspensión.",
+      "Mezcladora o agitador: para preparar las pastas en polvo con agua de forma homogénea.",
+      "Láser y focos de obra: replanteo e iluminación (lección 6)."
+     ]
+    },
+    {
+     "t": "h",
+     "text": "Reglas básicas de uso"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Leer y seguir el manual del fabricante de cada herramienta: protecciones, velocidades, accesorios compatibles y mantenimiento.",
+      "Inspeccionar cables, enchufes y carcasas antes de usar; no usar herramientas dañadas.",
+      "Usar alargaderas y cuadros eléctricos de obra en buen estado, con protección diferencial, y no dejar cables por zonas de paso mojadas o con tránsito.",
+      "Desconectar la herramienta de la red antes de cambiar brocas, discos o accesorios.",
+      "Usar el accesorio adecuado al material y al soporte: una broca de metal no sirve en hormigón."
+     ]
+    },
+    {
+     "t": "warn",
+     "text": "Protege ojos, oídos y vías respiratorias. El polvo de la placa y de las pastas se evita con captación en origen (aspiración) y, si procede, mascarilla del tipo que indique la evaluación de riesgos. Las cifras de protección y los equipos exigibles los fija la normativa y el plan de seguridad de la obra, no este curso."
+    },
+    {
+     "t": "verify",
+     "text": "Borrador pendiente de revisión técnica: contenido didáctico general. Debe ser revisado por un profesional con experiencia y contrastado con la documentación del fabricante, el manual de cada herramienta y la normativa de prevención vigente antes de comercializarse."
+    }
+   ],
+   "glossary": [
+    {
+     "term": "Protección diferencial",
+     "def": "Dispositivo del cuadro eléctrico que corta la corriente ante una fuga a tierra, reduciendo el riesgo de electrocución."
+    },
+    {
+     "term": "Percutor",
+     "def": "Mecanismo que añade golpe al giro del taladro para perforar materiales duros."
+    },
+    {
+     "term": "Captación en origen",
+     "def": "Aspirar el polvo en el mismo punto donde se genera."
+    },
+    {
+     "term": "Alargadera",
+     "def": "Cable de extensión que permite alimentar una herramienta lejos de la toma."
+    },
+    {
+     "term": "Manual del fabricante",
+     "def": "Documento con las instrucciones y advertencias de seguridad de cada máquina."
+    }
+   ],
+   "activity": {
+    "title": "Actividad: seguridad eléctrica",
+    "instructions": "Ordena los pasos antes de cambiar una broca en un taladro conectado a la red.",
+    "questions": [
+     {
+      "id": "a1",
+      "type": "order",
+      "prompt": "Ordena los pasos para cambiar una broca con seguridad.",
+      "payload": {
+       "items": [
+        {
+         "id": "f5",
+         "text": "Volver a conectar y continuar"
+        },
+        {
+         "id": "f4",
+         "text": "Comprobar que queda bien sujeta"
+        },
+        {
+         "id": "f3",
+         "text": "Cambiar la broca por la adecuada al soporte"
+        },
+        {
+         "id": "f2",
+         "text": "Desconectarla de la red"
+        },
+        {
+         "id": "f1",
+         "text": "Parar la herramienta"
+        }
+       ]
+      },
+      "answer": {
+       "order": [
+        "f1",
+        "f2",
+        "f3",
+        "f4",
+        "f5"
+       ]
+      },
+      "explanation": "Siempre se desconecta de la red antes de manipular accesorios.",
+      "topic": "herramientas-electricas"
+     }
+    ]
+   },
+   "quiz": [
+    {
+     "type": "single",
+     "prompt": "Antes de cambiar un accesorio de una herramienta eléctrica hay que:",
+     "payload": {
+      "options": [
+       {
+        "id": "a",
+        "text": "Mantenerla conectada"
+       },
+       {
+        "id": "b",
+        "text": "Desconectarla de la red"
+       },
+       {
+        "id": "c",
+        "text": "Mojarla"
+       },
+       {
+        "id": "d",
+        "text": "Pedir prisa"
+       }
+      ]
+     },
+     "answer": {
+      "id": "b"
+     },
+     "explanation": "Desconectar evita arranques accidentales.",
+     "topic": "herramientas-electricas"
+    },
+    {
+     "type": "tf",
+     "prompt": "Se puede usar una herramienta con el cable pelado si se termina pronto.",
+     "payload": {
+      "options": [
+       {
+        "id": "v",
+        "text": "Verdadero"
+       },
+       {
+        "id": "f",
+        "text": "Falso"
+       }
+      ]
+     },
+     "answer": {
+      "id": "f"
+     },
+     "explanation": "Nunca: una herramienta dañada se retira de uso.",
+     "topic": "herramientas-electricas"
+    },
+    {
+     "type": "single",
+     "prompt": "¿Qué reduce el polvo del lijado?",
+     "payload": {
+      "options": [
+       {
+        "id": "a",
+        "text": "Lijar más fuerte"
+       },
+       {
+        "id": "b",
+        "text": "Captación en origen con aspiración"
+       },
+       {
+        "id": "c",
+        "text": "Abrir menos ventanas"
+       },
+       {
+        "id": "d",
+        "text": "Nada"
+       }
+      ]
+     },
+     "answer": {
+      "id": "b"
+     },
+     "explanation": "La aspiración en el punto de trabajo reduce el polvo en suspensión.",
+     "topic": "herramientas-electricas"
+    },
+    {
+     "type": "single",
+     "prompt": "¿De dónde salen los accesorios y velocidades correctos de una máquina?",
+     "payload": {
+      "options": [
+       {
+        "id": "a",
+        "text": "Del manual del fabricante"
+       },
+       {
+        "id": "b",
+        "text": "De la costumbre"
+       },
+       {
+        "id": "c",
+        "text": "Del color del cable"
+       },
+       {
+        "id": "d",
+        "text": "De este curso"
+       }
+      ]
+     },
+     "answer": {
+      "id": "a"
+     },
+     "explanation": "El manual del fabricante es la referencia.",
+     "topic": "herramientas-electricas"
+    },
+    {
+     "type": "single",
+     "prompt": "Un cuadro eléctrico de obra debe tener:",
+     "payload": {
+      "options": [
+       {
+        "id": "a",
+        "text": "Protección diferencial"
+       },
+       {
+        "id": "b",
+        "text": "Solo un enchufe"
+       },
+       {
+        "id": "c",
+        "text": "Cables sueltos"
+       },
+       {
+        "id": "d",
+        "text": "Ninguna protección"
+       }
+      ]
+     },
+     "answer": {
+      "id": "a"
+     },
+     "explanation": "La protección diferencial es una medida básica de seguridad.",
+     "topic": "herramientas-electricas"
+    }
+   ]
+  },
+  {
+   "slug": "atornilladoras-y-puntas",
+   "title": "Atornilladoras y puntas",
+   "durationMin": 12,
+   "objectives": [
+    "Explicar la función de la atornilladora en el sistema.",
+    "Distinguir atornilladora y taladro.",
+    "Conocer por qué importa el tope de profundidad y el tipo de punta.",
+    "Reconocer un atornillado correcto y los defectos más comunes."
+   ],
+   "content": [
+    {
+     "t": "h",
+     "text": "La herramienta que une placa y perfil"
+    },
+    {
+     "t": "p",
+     "text": "La atornilladora es la herramienta más usada en el montaje de PYL. Una atornilladora específica para placa dispone de un tope de profundidad que detiene el tornillo cuando la cabeza queda a ras de la superficie, sin romper el cartón. Eso importa: la unión depende del cartón de la placa sujeto por la cabeza del tornillo."
+    },
+    {
+     "t": "h",
+     "text": "Atornilladora y taladro"
+    },
+    {
+     "t": "p",
+     "text": "Un taladro o atornillador común no limita la profundidad, por lo que es fácil hundirse demasiado y rasgar el cartón. Algunos equipos permiten regular el par; otros usan un tope mecánico. En cualquier caso, el ajuste y las especificaciones los da el fabricante de la herramienta y el sistema de PYL elegido."
+    },
+    {
+     "t": "h",
+     "text": "Las puntas"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "La punta debe ser la que corresponde a la cabeza del tornillo; una punta gastada patina y estropea la cabeza.",
+      "Conviene tener puntas de repuesto y sustituirlas cuando muestren desgaste.",
+      "El portapuntas y el tope deben estar limpios y bien montados."
+     ]
+    },
+    {
+     "t": "h",
+     "text": "Cómo debe quedar un atornillado"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Cabeza a ras o ligeramente por debajo de la superficie, sin romper el cartón.",
+      "Tornillo perpendicular a la placa, sobre el ala del perfil y no a un lado.",
+      "Sin tornillos «flotantes» (que no agarran el perfil) ni con el cartón desgarrado."
+     ]
+    },
+    {
+     "t": "note",
+     "text": "La distancia entre tornillos y a los bordes y su longitud se toman siempre de la documentación del sistema. El simulador del laboratorio los lee de la ficha del sistema; este curso no fija cifras universales."
+    },
+    {
+     "t": "verify",
+     "text": "Borrador pendiente de revisión técnica: contenido didáctico general. Debe ser revisado por un profesional con experiencia y contrastado con la documentación del fabricante, el manual de cada herramienta y la normativa de prevención vigente antes de comercializarse."
+    }
+   ],
+   "glossary": [
+    {
+     "term": "Tope de profundidad",
+     "def": "Dispositivo que detiene el tornillo cuando la cabeza llega a la profundidad ajustada."
+    },
+    {
+     "term": "Par de apriete",
+     "def": "Fuerza de giro con la que se aprieta un tornillo."
+    },
+    {
+     "term": "Punta",
+     "def": "Pieza que se acopla a la herramienta y encaja en la cabeza del tornillo."
+    },
+    {
+     "term": "Tornillo flotante",
+     "def": "Tornillo que atraviesa la placa pero no agarra el perfil, por lo que no fija nada."
+    },
+    {
+     "term": "Ala del perfil",
+     "def": "Parte plana del perfil sobre la que se atornilla la placa."
+    }
+   ],
+   "activity": {
+    "title": "Actividad: ¿atornillado correcto?",
+    "instructions": "Identifica el defecto más probable en cada caso.",
+    "questions": [
+     {
+      "id": "a1",
+      "type": "match",
+      "prompt": "Relaciona la causa con el defecto.",
+      "payload": {
+       "left": [
+        {
+         "id": "l1",
+         "text": "Sin tope de profundidad y mucha presión"
+        },
+        {
+         "id": "l2",
+         "text": "Punta gastada"
+        },
+        {
+         "id": "l3",
+         "text": "Tornillo fuera del ala del perfil"
+        },
+        {
+         "id": "l4",
+         "text": "Tornillo a ras con el cartón intacto"
+        }
+       ],
+       "right": [
+        {
+         "id": "r1",
+         "text": "Cartón roto alrededor de la cabeza"
+        },
+        {
+         "id": "r2",
+         "text": "La punta patina y daña la cabeza"
+        },
+        {
+         "id": "r3",
+         "text": "Tornillo flotante que no sujeta"
+        },
+        {
+         "id": "r4",
+         "text": "Atornillado correcto"
+        }
+       ]
+      },
+      "answer": {
+       "pairs": {
+        "l1": "r1",
+        "l2": "r2",
+        "l3": "r3",
+        "l4": "r4"
+       }
+      },
+      "explanation": "La profundidad, la punta y la posición determinan la calidad de la unión.",
+      "topic": "atornilladoras"
+     }
+    ]
+   },
+   "quiz": [
+    {
+     "type": "single",
+     "prompt": "¿Qué función tiene el tope de profundidad?",
+     "payload": {
+      "options": [
+       {
+        "id": "a",
+        "text": "Aumenta la velocidad"
+       },
+       {
+        "id": "b",
+        "text": "Detiene el tornillo a ras sin romper el cartón"
+       },
+       {
+        "id": "c",
+        "text": "Corta la placa"
+       },
+       {
+        "id": "d",
+        "text": "Sustituye al tornillo"
+       }
+      ]
+     },
+     "answer": {
+      "id": "b"
+     },
+     "explanation": "Evita hundir el tornillo y rasgar el cartón.",
+     "topic": "atornilladoras"
+    },
+    {
+     "type": "tf",
+     "prompt": "Es indiferente romper el cartón al atornillar.",
+     "payload": {
+      "options": [
+       {
+        "id": "v",
+        "text": "Verdadero"
+       },
+       {
+        "id": "f",
+        "text": "Falso"
+       }
+      ]
+     },
+     "answer": {
+      "id": "f"
+     },
+     "explanation": "El cartón sujeto por la cabeza es lo que fija la placa.",
+     "topic": "atornilladoras"
+    },
+    {
+     "type": "single",
+     "prompt": "Una punta gastada provoca:",
+     "payload": {
+      "options": [
+       {
+        "id": "a",
+        "text": "Mejor agarre"
+       },
+       {
+        "id": "b",
+        "text": "Que la punta patine y dañe la cabeza del tornillo"
+       },
+       {
+        "id": "c",
+        "text": "Que no se necesiten tornillos"
+       },
+       {
+        "id": "d",
+        "text": "Nada"
+       }
+      ]
+     },
+     "answer": {
+      "id": "b"
+     },
+     "explanation": "Hay que sustituirla cuando muestre desgaste.",
+     "topic": "atornilladoras"
+    },
+    {
+     "type": "single",
+     "prompt": "¿Dónde debe agarrar el tornillo?",
+     "payload": {
+      "options": [
+       {
+        "id": "a",
+        "text": "Solo en el cartón"
+       },
+       {
+        "id": "b",
+        "text": "En el ala del perfil"
+       },
+       {
+        "id": "c",
+        "text": "En el aire"
+       },
+       {
+        "id": "d",
+        "text": "En la pared de al lado"
+       }
+      ]
+     },
+     "answer": {
+      "id": "b"
+     },
+     "explanation": "Debe atravesar la placa y sujetarse en el perfil.",
+     "topic": "atornilladoras"
+    },
+    {
+     "type": "single",
+     "prompt": "La distancia entre tornillos se toma de:",
+     "payload": {
+      "options": [
+       {
+        "id": "a",
+        "text": "Una regla universal"
+       },
+       {
+        "id": "b",
+        "text": "La documentación del sistema"
+       },
+       {
+        "id": "c",
+        "text": "Del tipo de punta"
+       },
+       {
+        "id": "d",
+        "text": "Del color de la placa"
+       }
+      ]
+     },
+     "answer": {
+      "id": "b"
+     },
+     "explanation": "Depende del sistema elegido.",
+     "topic": "tornillos-y-anclajes"
+    }
+   ]
+  },
+  {
+   "slug": "tijeras-de-chapa",
+   "title": "Tijeras de chapa",
+   "durationMin": 10,
+   "objectives": [
+    "Conocer las tijeras de chapa y su uso en el corte de perfiles.",
+    "Distinguir los tipos de tijera según el sentido de corte.",
+    "Cortar perfiles con limpieza y seguridad.",
+    "Evitar los daños en el recubrimiento del perfil."
+   ],
+   "content": [
+    {
+     "t": "h",
+     "text": "Cortar perfiles a medida"
+    },
+    {
+     "t": "p",
+     "text": "Los canales y montantes se suministran en longitudes comerciales y casi siempre hay que cortarlos a la medida de la obra. Para ello se usan tijeras o cizallas de chapa, que cortan por cizallamiento sin generar chispas ni calor."
+    },
+    {
+     "t": "h",
+     "text": "Tipos y elección"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Tijeras de corte recto: para cortes en línea.",
+      "Tijeras de corte a izquierda o a derecha: curvan la viruta de chapa hacia un lado, útiles en cortes largos o con curva.",
+      "Cizallas de mayor tamaño o eléctricas: para trabajos repetitivos, siempre según su manual."
+     ]
+    },
+    {
+     "t": "h",
+     "text": "Cómo cortar bien"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Marcar la medida con escuadra antes de cortar.",
+      "Cortar de forma continua, sin forzar la tijera hacia un lado.",
+      "Cortar el perfil completo de modo que el extremo quede recto y a escuadra.",
+      "Retirar rebabas si las hubiera y comprobar que el recubrimiento protector del perfil no queda dañado."
+     ]
+    },
+    {
+     "t": "warn",
+     "text": "Los extremos cortados de los perfiles son muy cortantes. Usa guantes de protección frente a cortes, protección ocular y no lleves el cuerpo en la trayectoria del corte. Recoge los recortes y no los dejes por el suelo."
+    },
+    {
+     "t": "note",
+     "text": "La chapa de los perfiles lleva un recubrimiento de protección. Si se daña en un corte o un golpe, la documentación del sistema indica cómo actuar; no se improvisa."
+    },
+    {
+     "t": "verify",
+     "text": "Borrador pendiente de revisión técnica: contenido didáctico general. Debe ser revisado por un profesional con experiencia y contrastado con la documentación del fabricante, el manual de cada herramienta y la normativa de prevención vigente antes de comercializarse."
+    }
+   ],
+   "glossary": [
+    {
+     "term": "Cizallamiento",
+     "def": "Corte por desplazamiento de dos cuchillas en sentido opuesto."
+    },
+    {
+     "term": "Rebaba",
+     "def": "Resalte metálico que queda en el borde de un corte."
+    },
+    {
+     "term": "Longitud comercial",
+     "def": "Longitud estándar en la que se suministra un perfil."
+    },
+    {
+     "term": "Recubrimiento",
+     "def": "Capa protectora de la chapa del perfil."
+    },
+    {
+     "term": "A escuadra",
+     "def": "Formando ángulo recto con el eje del perfil."
+    }
+   ],
+   "activity": {
+    "title": "Actividad: ordena el corte de un perfil",
+    "instructions": "Ordena el procedimiento de corte.",
+    "questions": [
+     {
+      "id": "a1",
+      "type": "order",
+      "prompt": "Ordena el procedimiento para cortar un perfil a medida.",
+      "payload": {
+       "items": [
+        {
+         "id": "f4",
+         "text": "Retirar rebabas y recoger los recortes"
+        },
+        {
+         "id": "f3",
+         "text": "Cortar de forma continua con la tijera adecuada"
+        },
+        {
+         "id": "f2",
+         "text": "Colocar guantes y protección ocular"
+        },
+        {
+         "id": "f1",
+         "text": "Medir y marcar con escuadra"
+        }
+       ]
+      },
+      "answer": {
+       "order": [
+        "f1",
+        "f2",
+        "f3",
+        "f4"
+       ]
+      },
+      "explanation": "Se prepara la medida y los EPI antes de cortar, y se limpia al terminar.",
+      "topic": "tijeras-de-chapa"
+     }
+    ]
+   },
+   "quiz": [
+    {
+     "type": "single",
+     "prompt": "Las tijeras de chapa cortan por:",
+     "payload": {
+      "options": [
+       {
+        "id": "a",
+        "text": "Cizallamiento"
+       },
+       {
+        "id": "b",
+        "text": "Fusión"
+       },
+       {
+        "id": "c",
+        "text": "Impacto"
+       },
+       {
+        "id": "d",
+        "text": "Lijado"
+       }
+      ]
+     },
+     "answer": {
+      "id": "a"
+     },
+     "explanation": "Cortan sin calor ni chispas.",
+     "topic": "tijeras-de-chapa"
+    },
+    {
+     "type": "single",
+     "prompt": "Los extremos de un perfil recién cortado:",
+     "payload": {
+      "options": [
+       {
+        "id": "a",
+        "text": "Son inofensivos"
+       },
+       {
+        "id": "b",
+        "text": "Son cortantes: hay que usar guantes"
+       },
+       {
+        "id": "c",
+        "text": "Se pueden coger sin guantes"
+       },
+       {
+        "id": "d",
+        "text": "Se pegan solos"
+       }
+      ]
+     },
+     "answer": {
+      "id": "b"
+     },
+     "explanation": "Los cantos cortan; guantes y protección ocular.",
+     "topic": "seguridad-herramientas"
+    },
+    {
+     "type": "tf",
+     "prompt": "Es lo mismo cortar un perfil con tijera que con radial, sin precauciones.",
+     "payload": {
+      "options": [
+       {
+        "id": "v",
+        "text": "Verdadero"
+       },
+       {
+        "id": "f",
+        "text": "Falso"
+       }
+      ]
+     },
+     "answer": {
+      "id": "f"
+     },
+     "explanation": "Son herramientas distintas, con riesgos distintos (chispas, polvo metálico) y se rigen por su manual.",
+     "topic": "tijeras-de-chapa"
+    },
+    {
+     "type": "single",
+     "prompt": "Después del corte conviene:",
+     "payload": {
+      "options": [
+       {
+        "id": "a",
+        "text": "Dejar los recortes en el suelo"
+       },
+       {
+        "id": "b",
+        "text": "Retirar rebabas y recoger los recortes"
+       },
+       {
+        "id": "c",
+        "text": "Pintar el perfil"
+       },
+       {
+        "id": "d",
+        "text": "Guardar la tijera sin limpiar"
+       }
+      ]
+     },
+     "answer": {
+      "id": "b"
+     },
+     "explanation": "Se evitan cortes y tropiezos.",
+     "topic": "tijeras-de-chapa"
+    },
+    {
+     "type": "single",
+     "prompt": "Si se daña el recubrimiento del perfil:",
+     "payload": {
+      "options": [
+       {
+        "id": "a",
+        "text": "No importa"
+       },
+       {
+        "id": "b",
+        "text": "Se sigue lo que indique la documentación del sistema"
+       },
+       {
+        "id": "c",
+        "text": "Se cambia de color"
+       },
+       {
+        "id": "d",
+        "text": "Se corta más"
+       }
+      ]
+     },
+     "answer": {
+      "id": "b"
+     },
+     "explanation": "No se improvisa: la documentación del sistema indica cómo actuar.",
+     "topic": "tornillos-y-anclajes"
+    }
+   ]
+  },
+  {
+   "slug": "cuteres-y-herramientas-de-corte",
+   "title": "Cúteres y herramientas de corte",
+   "durationMin": 12,
+   "objectives": [
+    "Describir el método de corte de la placa por una cara y rotura.",
+    "Elegir la herramienta según el tipo de corte.",
+    "Cortar con seguridad y obtener bordes limpios.",
+    "Reconocer cuándo se necesita sierra o corona."
+   ],
+   "content": [
+    {
+     "t": "h",
+     "text": "El corte de la placa"
+    },
+    {
+     "t": "p",
+     "text": "La placa de yeso laminado tiene un núcleo de yeso entre dos cartones. El método clásico de corte recto es marcarla con el cúter por una cara, cortando el cartón, romper el núcleo plegando la placa hacia atrás y cortar el cartón de la cara opuesta."
+    },
+    {
+     "t": "h",
+     "text": "Paso a paso, en línea recta"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Marcar la medida con lápiz y regla o escuadra.",
+      "Pasar el cúter con firmeza a lo largo de la línea, apoyado en la regla, cortando el cartón de la cara vista.",
+      "Plegar la placa por la línea para romper el núcleo.",
+      "Cortar el cartón de la cara posterior con el cúter.",
+      "Rectificar el borde con escofina o cepillo de borde."
+     ]
+    },
+    {
+     "t": "h",
+     "text": "Cuando el cúter no basta"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Cortes curvos o recortes interiores pequeños: serrucho de punta o sierra de calar.",
+      "Agujeros para cajas de mecanismos y focos: sierra de corona o de campana, del diámetro adecuado.",
+      "Cortes largos y repetitivos: existen herramientas específicas de corte; siempre según su manual."
+     ]
+    },
+    {
+     "t": "h",
+     "text": "Evitar defectos"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Una hoja afilada corta el cartón sin rasgarlo.",
+      "Un corte hecho con prisa deja el borde astillado y mal ajustado.",
+      "Un borde mal rectificado deja una junta mal cerrada después."
+     ]
+    },
+    {
+     "t": "warn",
+     "text": "Corta siempre alejando la mano de la trayectoria de la hoja y apoyando la placa estable. Usa guantes adecuados y gafas; la manipulación y el corte generan polvo: trabaja con ventilación o captación y la protección respiratoria que determine la evaluación de riesgos de la obra."
+    },
+    {
+     "t": "verify",
+     "text": "Borrador pendiente de revisión técnica: contenido didáctico general. Debe ser revisado por un profesional con experiencia y contrastado con la documentación del fabricante, el manual de cada herramienta y la normativa de prevención vigente antes de comercializarse."
+    }
+   ],
+   "glossary": [
+    {
+     "term": "Cartón",
+     "def": "Capa de papel que recubre las caras de la placa y le da su resistencia a la tracción."
+    },
+    {
+     "term": "Núcleo",
+     "def": "Yeso comprendido entre los dos cartones."
+    },
+    {
+     "term": "Sierra de corona",
+     "def": "Herramienta circular que perfora agujeros en una placa o en otro material."
+    },
+    {
+     "term": "Borde cortado",
+     "def": "Borde de una placa que no es el de fábrica y que hay que rectificar."
+    },
+    {
+     "term": "Escofina",
+     "def": "Herramienta para rebajar el borde de una placa."
+    }
+   ],
+   "activity": {
+    "title": "Actividad: el corte recto de una placa",
+    "instructions": "Ordena los pasos del corte recto.",
+    "questions": [
+     {
+      "id": "a1",
+      "type": "order",
+      "prompt": "Ordena el método de corte recto de una placa.",
+      "payload": {
+       "items": [
+        {
+         "id": "f5",
+         "text": "Rectificar el borde con escofina"
+        },
+        {
+         "id": "f4",
+         "text": "Cortar el cartón de la cara posterior"
+        },
+        {
+         "id": "f3",
+         "text": "Plegar la placa para romper el núcleo"
+        },
+        {
+         "id": "f2",
+         "text": "Cortar el cartón de la cara vista con el cúter"
+        },
+        {
+         "id": "f1",
+         "text": "Marcar la medida con lápiz y escuadra"
+        }
+       ]
+      },
+      "answer": {
+       "order": [
+        "f1",
+        "f2",
+        "f3",
+        "f4",
+        "f5"
+       ]
+      },
+      "explanation": "Marcar, cortar cartón, romper el núcleo, cortar el segundo cartón y rectificar.",
+      "topic": "cuteres"
+     }
+    ]
+   },
+   "quiz": [
+    {
+     "type": "single",
+     "prompt": "En el corte recto con cúter, primero se corta:",
+     "payload": {
+      "options": [
+       {
+        "id": "a",
+        "text": "El núcleo con el martillo"
+       },
+       {
+        "id": "b",
+        "text": "El cartón de una cara"
+       },
+       {
+        "id": "c",
+        "text": "Los dos cartones a la vez"
+       },
+       {
+        "id": "d",
+        "text": "El perfil"
+       }
+      ]
+     },
+     "answer": {
+      "id": "b"
+     },
+     "explanation": "Se corta el cartón de la cara vista, se rompe el núcleo y se corta el otro cartón.",
+     "topic": "cuteres"
+    },
+    {
+     "type": "single",
+     "prompt": "Para un agujero redondo de caja de mecanismos se usa:",
+     "payload": {
+      "options": [
+       {
+        "id": "a",
+        "text": "Sierra de corona o campana"
+       },
+       {
+        "id": "b",
+        "text": "Cinta métrica"
+       },
+       {
+        "id": "c",
+        "text": "Espátula"
+       },
+       {
+        "id": "d",
+        "text": "Plomada"
+       }
+      ]
+     },
+     "answer": {
+      "id": "a"
+     },
+     "explanation": "La corona perfora el diámetro adecuado.",
+     "topic": "cuteres"
+    },
+    {
+     "type": "tf",
+     "prompt": "Un borde mal rectificado no afecta a la junta posterior.",
+     "payload": {
+      "options": [
+       {
+        "id": "v",
+        "text": "Verdadero"
+       },
+       {
+        "id": "f",
+        "text": "Falso"
+       }
+      ]
+     },
+     "answer": {
+      "id": "f"
+     },
+     "explanation": "Un borde irregular dificulta cerrar bien la junta.",
+     "topic": "cuteres"
+    },
+    {
+     "type": "single",
+     "prompt": "Una hoja de cúter afilada:",
+     "payload": {
+      "options": [
+       {
+        "id": "a",
+        "text": "Rasga el cartón"
+       },
+       {
+        "id": "b",
+        "text": "Corta el cartón limpiamente"
+       },
+       {
+        "id": "c",
+        "text": "No se necesita"
+       },
+       {
+        "id": "d",
+        "text": "Rompe el núcleo sola"
+       }
+      ]
+     },
+     "answer": {
+      "id": "b"
+     },
+     "explanation": "La hoja afilada da cortes más limpios y seguros.",
+     "topic": "cuteres"
+    },
+    {
+     "type": "single",
+     "prompt": "Al cortar la placa se genera:",
+     "payload": {
+      "options": [
+       {
+        "id": "a",
+        "text": "Polvo: hay que ventilar y protegerse"
+       },
+       {
+        "id": "b",
+        "text": "Agua"
+       },
+       {
+        "id": "c",
+        "text": "Chispas de soldadura"
+       },
+       {
+        "id": "d",
+        "text": "Nada"
+       }
+      ]
+     },
+     "answer": {
+      "id": "a"
+     },
+     "explanation": "El corte genera polvo que debe controlarse.",
+     "topic": "herramientas-electricas"
+    }
+   ]
+  },
+  {
+   "slug": "niveles-y-laser",
+   "title": "Niveles y láser",
+   "durationMin": 12,
+   "objectives": [
+    "Distinguir nivel de burbuja, nivel láser y plomada.",
+    "Explicar para qué se comprueba horizontalidad y verticalidad.",
+    "Conocer las precauciones de uso del láser.",
+    "Entender por qué una mala nivelación se ve al final."
+   ],
+   "content": [
+    {
+     "t": "h",
+     "text": "Si el replanteo falla, todo falla"
+    },
+    {
+     "t": "p",
+     "text": "Un tabique desplomado o un techo ondulado se notan al pintar, con luz rasante. Por eso el trabajo comienza y se comprueba con instrumentos de nivelación y alineación."
+    },
+    {
+     "t": "h",
+     "text": "Los instrumentos"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Nivel de burbuja: indica la horizontal o la vertical sobre una regla o un nivel largo.",
+      "Plomada: marca la vertical con un hilo y una pesa; sencilla y fiable.",
+      "Nivel láser: proyecta líneas o puntos horizontales y verticales que se materializan sobre las superficies; permite trasladar el replanteo del suelo al techo.",
+      "Manguera de niveles: transfiere la misma altura entre puntos separados, por el principio de vasos comunicantes.",
+      "Reglas y cordel entizado: líneas largas y comprobación de planeidad."
+     ]
+    },
+    {
+     "t": "h",
+     "text": "Buen uso del láser"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Colocarlo estable y comprobarlo con una referencia conocida antes de confiar en él.",
+      "Las líneas de los láseres de obra pueden verse mal con luz fuerte; algunos equipos usan receptor o gafas específicas.",
+      "Respetar la clase del láser que indica el fabricante."
+     ]
+    },
+    {
+     "t": "warn",
+     "text": "No mires directamente al haz del láser ni lo dirijas a otras personas. Sigue las instrucciones de seguridad del fabricante de tu equipo."
+    },
+    {
+     "t": "note",
+     "text": "Las tolerancias de planeidad y desplome admisibles dependen de la documentación del sistema, del proyecto y de la normativa aplicable. Este curso no fija valores."
+    },
+    {
+     "t": "verify",
+     "text": "Borrador pendiente de revisión técnica: contenido didáctico general. Debe ser revisado por un profesional con experiencia y contrastado con la documentación del fabricante, el manual de cada herramienta y la normativa de prevención vigente antes de comercializarse."
+    }
+   ],
+   "glossary": [
+    {
+     "term": "Plomo",
+     "def": "Línea vertical exacta."
+    },
+    {
+     "term": "Desplome",
+     "def": "Desviación de una pared respecto a la vertical."
+    },
+    {
+     "term": "Planeidad",
+     "def": "Grado en que una superficie es plana."
+    },
+    {
+     "term": "Vasos comunicantes",
+     "def": "Principio por el que el líquido de dos recipientes unidos alcanza el mismo nivel."
+    },
+    {
+     "term": "Clase de láser",
+     "def": "Clasificación del fabricante según el riesgo del haz para los ojos."
+    }
+   ],
+   "activity": {
+    "title": "Actividad: elige el instrumento",
+    "instructions": "Relaciona cada instrumento con su uso.",
+    "questions": [
+     {
+      "id": "a1",
+      "type": "match",
+      "prompt": "Relaciona cada instrumento con su uso.",
+      "payload": {
+       "left": [
+        {
+         "id": "l1",
+         "text": "Plomada"
+        },
+        {
+         "id": "l2",
+         "text": "Nivel láser"
+        },
+        {
+         "id": "l3",
+         "text": "Nivel de burbuja"
+        },
+        {
+         "id": "l4",
+         "text": "Manguera de niveles"
+        }
+       ],
+       "right": [
+        {
+         "id": "r1",
+         "text": "Marcar la vertical con un hilo y una pesa"
+        },
+        {
+         "id": "r2",
+         "text": "Proyectar líneas de referencia sobre las superficies"
+        },
+        {
+         "id": "r3",
+         "text": "Comprobar horizontal o vertical sobre una regla"
+        },
+        {
+         "id": "r4",
+         "text": "Transferir una misma altura entre puntos alejados"
+        }
+       ]
+      },
+      "answer": {
+       "pairs": {
+        "l1": "r1",
+        "l2": "r2",
+        "l3": "r3",
+        "l4": "r4"
+       }
+      },
+      "explanation": "Cada instrumento resuelve un tipo de comprobación.",
+      "topic": "niveles-y-laser"
+     }
+    ]
+   },
+   "quiz": [
+    {
+     "type": "single",
+     "prompt": "¿Qué instrumento permite trasladar el replanteo del suelo al techo con una línea proyectada?",
+     "payload": {
+      "options": [
+       {
+        "id": "a",
+        "text": "Cinta métrica"
+       },
+       {
+        "id": "b",
+        "text": "Nivel láser"
+       },
+       {
+        "id": "c",
+        "text": "Cúter"
+       },
+       {
+        "id": "d",
+        "text": "Escofina"
+       }
+      ]
+     },
+     "answer": {
+      "id": "b"
+     },
+     "explanation": "El láser proyecta líneas de referencia.",
+     "topic": "niveles-y-laser"
+    },
+    {
+     "type": "tf",
+     "prompt": "Está permitido mirar directamente al haz de un láser de obra.",
+     "payload": {
+      "options": [
+       {
+        "id": "v",
+        "text": "Verdadero"
+       },
+       {
+        "id": "f",
+        "text": "Falso"
+       }
+      ]
+     },
+     "answer": {
+      "id": "f"
+     },
+     "explanation": "Nunca se mira al haz ni se dirige a las personas.",
+     "topic": "niveles-y-laser"
+    },
+    {
+     "type": "single",
+     "prompt": "La plomada indica:",
+     "payload": {
+      "options": [
+       {
+        "id": "a",
+        "text": "La horizontal"
+       },
+       {
+        "id": "b",
+        "text": "La vertical"
+       },
+       {
+        "id": "c",
+        "text": "La temperatura"
+       },
+       {
+        "id": "d",
+        "text": "El peso del perfil"
+       }
+      ]
+     },
+     "answer": {
+      "id": "b"
+     },
+     "explanation": "Marca la vertical.",
+     "topic": "niveles-y-laser"
+    },
+    {
+     "type": "single",
+     "prompt": "Las tolerancias de desplome admisibles se toman de:",
+     "payload": {
+      "options": [
+       {
+        "id": "a",
+        "text": "Este curso"
+       },
+       {
+        "id": "b",
+        "text": "La documentación del sistema, el proyecto y la normativa"
+       },
+       {
+        "id": "c",
+        "text": "Una regla universal"
+       },
+       {
+        "id": "d",
+        "text": "El instalador"
+       }
+      ]
+     },
+     "answer": {
+      "id": "b"
+     },
+     "explanation": "No se improvisan valores: salen de la documentación aplicable.",
+     "topic": "tornillos-y-anclajes"
+    },
+    {
+     "type": "single",
+     "prompt": "Un error de nivelación al inicio:",
+     "payload": {
+      "options": [
+       {
+        "id": "a",
+        "text": "Se corrige solo"
+       },
+       {
+        "id": "b",
+        "text": "Se nota después, al acabar y pintar"
+       },
+       {
+        "id": "c",
+        "text": "No afecta"
+       },
+       {
+        "id": "d",
+        "text": "Solo afecta a los perfiles"
+       }
+      ]
+     },
+     "answer": {
+      "id": "b"
+     },
+     "explanation": "Los defectos de planeidad se hacen visibles con luz rasante.",
+     "topic": "niveles-y-laser"
+    }
+   ]
+  },
+  {
+   "slug": "tornillos-y-anclajes",
+   "title": "Tornillos y anclajes",
+   "durationMin": 12,
+   "objectives": [
+    "Distinguir tornillos de placa y tornillos de unión de perfiles.",
+    "Saber que el anclaje depende del soporte.",
+    "Entender por qué la elección de longitud y tipo la marca el sistema.",
+    "Evitar errores habituales de fijación."
+   ],
+   "content": [
+    {
+     "t": "h",
+     "text": "Las uniones del sistema"
+    },
+    {
+     "t": "p",
+     "text": "En un sistema PYL hay dos tipos de unión que conviene no confundir: la unión de las placas a la perfilería y la fijación de la perfilería a la obra existente (suelo, techo, muros o forjado)."
+    },
+    {
+     "t": "h",
+     "text": "Tornillos"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Tornillos para fijar placa a perfil: tienen una cabeza adecuada para quedar a ras con el cartón. Su longitud y tipo dependen del espesor de las placas, del número de capas y del grosor del perfil, según el sistema.",
+      "Tornillos para unir perfiles entre sí (cuando el sistema lo prevé): de cabeza distinta, pensados para chapa con chapa.",
+      "Hay tornillos con punta de broca (autotaladrantes) y de punta aguda; el uso de cada uno depende del tipo de perfil y de la documentación del sistema."
+     ]
+    },
+    {
+     "t": "h",
+     "text": "Anclajes a la obra"
+    },
+    {
+     "t": "p",
+     "text": "Los canales se anclan al soporte (suelo, techo, forjado o paramentos). El anclaje adecuado depende del tipo de soporte: hormigón, ladrillo macizo, ladrillo hueco, madera, etc. Cada soporte tiene sus tacos o fijaciones y la separación y el tipo de anclaje los define el sistema."
+    },
+    {
+     "t": "warn",
+     "text": "Un taco que no corresponde al soporte puede no agarrar y la carga acabará cayendo. Si no sabes cuál es el soporte, averígualo antes de fijar."
+    },
+    {
+     "t": "h",
+     "text": "Errores habituales"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Usar tornillos demasiado cortos o demasiado largos para el número de capas.",
+      "Anclar con un taco no apto para el soporte.",
+      "Reutilizar tornillos oxidados o dañados.",
+      "No comprobar que el anclaje ha agarrado."
+     ]
+    },
+    {
+     "t": "note",
+     "text": "Longitudes, diámetros, cantidades y separaciones: siempre de la documentación del sistema. La calculadora del laboratorio lo muestra como estimación educativa y no calcula lo que la ficha no documenta."
+    },
+    {
+     "t": "verify",
+     "text": "Borrador pendiente de revisión técnica: contenido didáctico general. Debe ser revisado por un profesional con experiencia y contrastado con la documentación del fabricante, el manual de cada herramienta y la normativa de prevención vigente antes de comercializarse."
+    }
+   ],
+   "glossary": [
+    {
+     "term": "Autotaladrante",
+     "def": "Tornillo con punta de broca que perfora la chapa al atornillar."
+    },
+    {
+     "term": "Taco",
+     "def": "Pieza que se aloja en un agujero del soporte y sujeta el tornillo."
+    },
+    {
+     "term": "Soporte",
+     "def": "Material de la obra existente al que se fija la estructura."
+    },
+    {
+     "term": "Anclaje",
+     "def": "Elemento que fija un perfil o carga al soporte."
+    },
+    {
+     "term": "Capa",
+     "def": "Cada placa superpuesta en una cara."
+    }
+   ],
+   "activity": {
+    "title": "Actividad: ¿qué unión es cada una?",
+    "instructions": "Relaciona cada elemento con su función.",
+    "questions": [
+     {
+      "id": "a1",
+      "type": "match",
+      "prompt": "Relaciona cada elemento con su función.",
+      "payload": {
+       "left": [
+        {
+         "id": "l1",
+         "text": "Tornillo de placa"
+        },
+        {
+         "id": "l2",
+         "text": "Tornillo para chapa con chapa"
+        },
+        {
+         "id": "l3",
+         "text": "Taco"
+        },
+        {
+         "id": "l4",
+         "text": "Soporte"
+        }
+       ],
+       "right": [
+        {
+         "id": "r1",
+         "text": "Fijar la placa al perfil"
+        },
+        {
+         "id": "r2",
+         "text": "Unir perfiles entre sí"
+        },
+        {
+         "id": "r3",
+         "text": "Alojar la fijación en el soporte"
+        },
+        {
+         "id": "r4",
+         "text": "Material de la obra al que se fija la estructura"
+        }
+       ]
+      },
+      "answer": {
+       "pairs": {
+        "l1": "r1",
+        "l2": "r2",
+        "l3": "r3",
+        "l4": "r4"
+       }
+      },
+      "explanation": "Hay uniones distintas y cada una tiene su elemento.",
+      "topic": "tornillos-y-anclajes"
+     }
+    ]
+   },
+   "quiz": [
+    {
+     "type": "single",
+     "prompt": "¿Qué determina el taco adecuado?",
+     "payload": {
+      "options": [
+       {
+        "id": "a",
+        "text": "El color del perfil"
+       },
+       {
+        "id": "b",
+        "text": "El tipo de soporte"
+       },
+       {
+        "id": "c",
+        "text": "La hora del día"
+       },
+       {
+        "id": "d",
+        "text": "El tamaño de la placa"
+       }
+      ]
+     },
+     "answer": {
+      "id": "b"
+     },
+     "explanation": "Cada soporte exige su tipo de fijación.",
+     "topic": "tornillos-y-anclajes"
+    },
+    {
+     "type": "tf",
+     "prompt": "La longitud del tornillo de placa es la misma para cualquier número de capas.",
+     "payload": {
+      "options": [
+       {
+        "id": "v",
+        "text": "Verdadero"
+       },
+       {
+        "id": "f",
+        "text": "Falso"
+       }
+      ]
+     },
+     "answer": {
+      "id": "f"
+     },
+     "explanation": "Depende del espesor de las placas y del sistema.",
+     "topic": "tornillos-y-anclajes"
+    },
+    {
+     "type": "single",
+     "prompt": "La separación entre anclajes de un canal la define:",
+     "payload": {
+      "options": [
+       {
+        "id": "a",
+        "text": "La documentación del sistema"
+       },
+       {
+        "id": "b",
+        "text": "La suerte"
+       },
+       {
+        "id": "c",
+        "text": "Una norma única universal"
+       },
+       {
+        "id": "d",
+        "text": "El tipo de punta"
+       }
+      ]
+     },
+     "answer": {
+      "id": "a"
+     },
+     "explanation": "Se toma de la ficha del sistema.",
+     "topic": "tornillos-y-anclajes"
+    },
+    {
+     "type": "single",
+     "prompt": "Antes de anclar hay que:",
+     "payload": {
+      "options": [
+       {
+        "id": "a",
+        "text": "Averiguar de qué material es el soporte"
+       },
+       {
+        "id": "b",
+        "text": "Pintar el suelo"
+       },
+       {
+        "id": "c",
+        "text": "Cortar el perfil dos veces"
+       },
+       {
+        "id": "d",
+        "text": "Nada"
+       }
+      ]
+     },
+     "answer": {
+      "id": "a"
+     },
+     "explanation": "El anclaje depende del soporte.",
+     "topic": "tornillos-y-anclajes"
+    },
+    {
+     "type": "single",
+     "prompt": "Un tornillo oxidado o dañado:",
+     "payload": {
+      "options": [
+       {
+        "id": "a",
+        "text": "Se reutiliza"
+       },
+       {
+        "id": "b",
+        "text": "Se descarta"
+       },
+       {
+        "id": "c",
+        "text": "Se pinta"
+       },
+       {
+        "id": "d",
+        "text": "Se dobla"
+       }
+      ]
+     },
+     "answer": {
+      "id": "b"
+     },
+     "explanation": "No se reutilizan tornillos dañados.",
+     "topic": "tornillos-y-anclajes"
+    }
+   ]
+  },
+  {
+   "slug": "pastas-cintas-y-accesorios",
+   "title": "Pastas, cintas y accesorios",
+   "durationMin": 12,
+   "objectives": [
+    "Identificar los materiales del tratamiento de juntas.",
+    "Distinguir pastas de secado y pastas listas al uso.",
+    "Conocer cintas, esquineros y accesorios.",
+    "Entender por qué el tratamiento de juntas determina el aspecto final."
+   ],
+   "content": [
+    {
+     "t": "h",
+     "text": "Hacer continua una superficie hecha de piezas"
+    },
+    {
+     "t": "p",
+     "text": "Una pared de PYL está formada por placas unidas: el tratamiento de juntas las convierte en una superficie continua. Los materiales empleados son las pastas, las cintas y los perfiles de protección de esquinas."
+    },
+    {
+     "t": "h",
+     "text": "Pastas"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Pastas en polvo, que se mezclan con agua: algunas fraguan (endurecen por reacción química) con un tiempo de trabajo definido, y otras secan por evaporación. Se prepara solo la cantidad que se pueda usar.",
+      "Pastas listas al uso (en pasta, en cubo): ya preparadas, secan por evaporación y se suelen emplear sobre todo para el acabado.",
+      "Cada pasta tiene su uso, su tiempo de secado y sus condiciones de aplicación, que indica su fabricante."
+     ]
+    },
+    {
+     "t": "h",
+     "text": "Cintas"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Cinta de papel: se embebe en la pasta; es la tradicional en las juntas entre placas.",
+      "Cinta de malla autoadhesiva: se pega sobre la junta antes de aplicar la pasta.",
+      "Cintas especiales para ángulos o encuentros, según el sistema."
+     ]
+    },
+    {
+     "t": "h",
+     "text": "Accesorios"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Esquineros y guardavivos: protegen las esquinas salientes de golpes y marcan una arista recta.",
+      "Perfiles de remate: terminan el borde de la placa contra otros materiales.",
+      "Juntas de dilatación y de control, cuando el proyecto o el sistema las exige."
+     ]
+    },
+    {
+     "t": "warn",
+     "text": "Las pastas y sus polvos pueden irritar ojos y piel y generan polvo al lijar. Lee la ficha de seguridad del producto, usa guantes y protección ocular, y lija con captación del polvo."
+    },
+    {
+     "t": "note",
+     "text": "Consumos, tiempos de secado y número de manos: siempre del fabricante de la pasta y del sistema. En el módulo 5 veremos el proceso completo de aplicación."
+    },
+    {
+     "t": "verify",
+     "text": "Borrador pendiente de revisión técnica: contenido didáctico general. Debe ser revisado por un profesional con experiencia y contrastado con la documentación del fabricante, el manual de cada herramienta y la normativa de prevención vigente antes de comercializarse."
+    }
+   ],
+   "glossary": [
+    {
+     "term": "Fraguado",
+     "def": "Endurecimiento de la pasta por reacción química al mezclarse con agua."
+    },
+    {
+     "term": "Pasta lista al uso",
+     "def": "Producto ya preparado que no requiere mezcla."
+    },
+    {
+     "term": "Guardavivos",
+     "def": "Perfil que protege y alinea una esquina saliente."
+    },
+    {
+     "term": "Cinta de juntas",
+     "def": "Banda que refuerza la unión entre placas bajo la pasta."
+    },
+    {
+     "term": "Ficha de seguridad",
+     "def": "Documento con riesgos, protección y primeros auxilios de un producto."
+    }
+   ],
+   "activity": {
+    "title": "Actividad: ordena el tratamiento de una junta",
+    "instructions": "Ordena los pasos básicos.",
+    "questions": [
+     {
+      "id": "a1",
+      "type": "order",
+      "prompt": "Ordena el tratamiento básico de una junta entre placas.",
+      "payload": {
+       "items": [
+        {
+         "id": "f5",
+         "text": "Lijar la superficie con captación de polvo"
+        },
+        {
+         "id": "f4",
+         "text": "Aplicar la capa de acabado"
+        },
+        {
+         "id": "f3",
+         "text": "Pasar la espátula para alisar y dejar secar"
+        },
+        {
+         "id": "f2",
+         "text": "Aplicar pasta y colocar la cinta"
+        },
+        {
+         "id": "f1",
+         "text": "Comprobar que la junta está limpia y sin polvo"
+        }
+       ]
+      },
+      "answer": {
+       "order": [
+        "f1",
+        "f2",
+        "f3",
+        "f4",
+        "f5"
+       ]
+      },
+      "explanation": "Limpieza, cinta y pasta, alisado, acabado y lijado, respetando los tiempos del fabricante.",
+      "topic": "pastas-y-cintas"
+     }
+    ]
+   },
+   "quiz": [
+    {
+     "type": "single",
+     "prompt": "La función de la cinta de juntas es:",
+     "payload": {
+      "options": [
+       {
+        "id": "a",
+        "text": "Decorar"
+       },
+       {
+        "id": "b",
+        "text": "Reforzar la unión entre placas bajo la pasta"
+       },
+       {
+        "id": "c",
+        "text": "Cortar la placa"
+       },
+       {
+        "id": "d",
+        "text": "Sustituir al tornillo"
+       }
+      ]
+     },
+     "answer": {
+      "id": "b"
+     },
+     "explanation": "La cinta refuerza la junta y evita fisuras.",
+     "topic": "pastas-y-cintas"
+    },
+    {
+     "type": "tf",
+     "prompt": "Todas las pastas tienen el mismo tiempo de secado.",
+     "payload": {
+      "options": [
+       {
+        "id": "v",
+        "text": "Verdadero"
+       },
+       {
+        "id": "f",
+        "text": "Falso"
+       }
+      ]
+     },
+     "answer": {
+      "id": "f"
+     },
+     "explanation": "Cada producto tiene sus tiempos; se siguen los del fabricante.",
+     "topic": "pastas-y-cintas"
+    },
+    {
+     "type": "single",
+     "prompt": "Los guardavivos sirven para:",
+     "payload": {
+      "options": [
+       {
+        "id": "a",
+        "text": "Proteger y alinear esquinas salientes"
+       },
+       {
+        "id": "b",
+        "text": "Cortar perfiles"
+       },
+       {
+        "id": "c",
+        "text": "Medir"
+       },
+       {
+        "id": "d",
+        "text": "Atornillar"
+       }
+      ]
+     },
+     "answer": {
+      "id": "a"
+     },
+     "explanation": "Protegen las esquinas de golpes.",
+     "topic": "pastas-y-cintas"
+    },
+    {
+     "type": "single",
+     "prompt": "Una pasta en polvo que fragua conviene prepararla:",
+     "payload": {
+      "options": [
+       {
+        "id": "a",
+        "text": "En gran cantidad por si acaso"
+       },
+       {
+        "id": "b",
+        "text": "Solo en la cantidad que se pueda usar"
+       },
+       {
+        "id": "c",
+        "text": "Con vino"
+       },
+       {
+        "id": "d",
+        "text": "Sin agua"
+       }
+      ]
+     },
+     "answer": {
+      "id": "b"
+     },
+     "explanation": "Tiene un tiempo de trabajo limitado.",
+     "topic": "pastas-y-cintas"
+    },
+    {
+     "type": "single",
+     "prompt": "Antes de usar un producto hay que leer:",
+     "payload": {
+      "options": [
+       {
+        "id": "a",
+        "text": "Su ficha de seguridad y las instrucciones del fabricante"
+       },
+       {
+        "id": "b",
+        "text": "Una novela"
+       },
+       {
+        "id": "c",
+        "text": "Nada"
+       },
+       {
+        "id": "d",
+        "text": "El catálogo de otra marca"
+       }
+      ]
+     },
+     "answer": {
+      "id": "a"
+     },
+     "explanation": "Los riesgos y condiciones de uso figuran en la ficha.",
+     "topic": "seguridad-herramientas"
+    }
+   ]
+  }
+ ],
+ "finalExam": [
+  {
+   "type": "single",
+   "prompt": "¿Qué herramienta marca líneas rectas largas de replanteo?",
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "Cordel entizado"
+     },
+     {
+      "id": "b",
+      "text": "Escofina"
+     },
+     {
+      "id": "c",
+      "text": "Tijera de chapa"
+     },
+     {
+      "id": "d",
+      "text": "Tornillo"
+     }
+    ]
+   },
+   "answer": {
+    "id": "a"
+   },
+   "explanation": "El cordel entizado deja una línea recta tensada.",
+   "topic": "herramientas-manuales"
+  },
+  {
+   "type": "single",
+   "prompt": "Antes de cambiar una broca en una herramienta eléctrica se debe:",
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "Dejarla conectada"
+     },
+     {
+      "id": "b",
+      "text": "Desconectarla de la red"
+     },
+     {
+      "id": "c",
+      "text": "Mojarla"
+     },
+     {
+      "id": "d",
+      "text": "Usar guantes mojados"
+     }
+    ]
+   },
+   "answer": {
+    "id": "b"
+   },
+   "explanation": "Desconectar evita arranques accidentales.",
+   "topic": "herramientas-electricas"
+  },
+  {
+   "type": "tf",
+   "prompt": "La documentación del fabricante de cada máquina es la referencia para su uso y mantenimiento.",
+   "payload": {
+    "options": [
+     {
+      "id": "v",
+      "text": "Verdadero"
+     },
+     {
+      "id": "f",
+      "text": "Falso"
+     }
+    ]
+   },
+   "answer": {
+    "id": "v"
+   },
+   "explanation": "Accesorios, velocidades y seguridad figuran en su manual.",
+   "topic": "herramientas-electricas"
+  },
+  {
+   "type": "single",
+   "prompt": "El tope de profundidad de una atornilladora para placa sirve para:",
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "Cortar perfiles"
+     },
+     {
+      "id": "b",
+      "text": "Dejar el tornillo a ras sin romper el cartón"
+     },
+     {
+      "id": "c",
+      "text": "Medir"
+     },
+     {
+      "id": "d",
+      "text": "Taladrar hormigón"
+     }
+    ]
+   },
+   "answer": {
+    "id": "b"
+   },
+   "explanation": "Evita hundir el tornillo.",
+   "topic": "atornilladoras"
+  },
+  {
+   "type": "single",
+   "prompt": "Un tornillo que no agarra el ala del perfil se llama:",
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "Tornillo flotante"
+     },
+     {
+      "id": "b",
+      "text": "Taco"
+     },
+     {
+      "id": "c",
+      "text": "Cinta"
+     },
+     {
+      "id": "d",
+      "text": "Punta"
+     }
+    ]
+   },
+   "answer": {
+    "id": "a"
+   },
+   "explanation": "No sujeta la placa.",
+   "topic": "atornilladoras"
+  },
+  {
+   "type": "single",
+   "prompt": "Las tijeras de chapa se usan para cortar:",
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "La placa"
+     },
+     {
+      "id": "b",
+      "text": "Los perfiles metálicos"
+     },
+     {
+      "id": "c",
+      "text": "La pasta"
+     },
+     {
+      "id": "d",
+      "text": "El aislamiento"
+     }
+    ]
+   },
+   "answer": {
+    "id": "b"
+   },
+   "explanation": "Para canales y montantes.",
+   "topic": "tijeras-de-chapa"
+  },
+  {
+   "type": "tf",
+   "prompt": "Los extremos recién cortados de un perfil son cortantes y requieren guantes.",
+   "payload": {
+    "options": [
+     {
+      "id": "v",
+      "text": "Verdadero"
+     },
+     {
+      "id": "f",
+      "text": "Falso"
+     }
+    ]
+   },
+   "answer": {
+    "id": "v"
+   },
+   "explanation": "Hay riesgo de cortes.",
+   "topic": "seguridad-herramientas"
+  },
+  {
+   "type": "order",
+   "prompt": "Ordena el corte recto de una placa con cúter.",
+   "payload": {
+    "items": [
+     {
+      "id": "f5",
+      "text": "Rectificar el borde"
+     },
+     {
+      "id": "f4",
+      "text": "Cortar el cartón de la cara posterior"
+     },
+     {
+      "id": "f3",
+      "text": "Plegar para romper el núcleo"
+     },
+     {
+      "id": "f2",
+      "text": "Cortar el cartón de la cara vista"
+     },
+     {
+      "id": "f1",
+      "text": "Marcar la medida"
+     }
+    ]
+   },
+   "answer": {
+    "order": [
+     "f1",
+     "f2",
+     "f3",
+     "f4",
+     "f5"
+    ]
+   },
+   "explanation": "Marcar, cortar cartón, romper el núcleo, cortar el segundo cartón y rectificar.",
+   "topic": "cuteres"
+  },
+  {
+   "type": "single",
+   "prompt": "Para un agujero redondo de foco o caja de mecanismos se usa:",
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "Sierra de corona"
+     },
+     {
+      "id": "b",
+      "text": "Escofina"
+     },
+     {
+      "id": "c",
+      "text": "Plomada"
+     },
+     {
+      "id": "d",
+      "text": "Espátula"
+     }
+    ]
+   },
+   "answer": {
+    "id": "a"
+   },
+   "explanation": "La corona perfora el diámetro adecuado.",
+   "topic": "cuteres"
+  },
+  {
+   "type": "single",
+   "prompt": "El instrumento que proyecta líneas de referencia es:",
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "Nivel láser"
+     },
+     {
+      "id": "b",
+      "text": "Granete"
+     },
+     {
+      "id": "c",
+      "text": "Martillo"
+     },
+     {
+      "id": "d",
+      "text": "Llana"
+     }
+    ]
+   },
+   "answer": {
+    "id": "a"
+   },
+   "explanation": "El láser proyecta líneas horizontales y verticales.",
+   "topic": "niveles-y-laser"
+  },
+  {
+   "type": "tf",
+   "prompt": "Se puede mirar directamente al haz de un láser de obra.",
+   "payload": {
+    "options": [
+     {
+      "id": "v",
+      "text": "Verdadero"
+     },
+     {
+      "id": "f",
+      "text": "Falso"
+     }
+    ]
+   },
+   "answer": {
+    "id": "f"
+   },
+   "explanation": "Nunca se mira al haz.",
+   "topic": "niveles-y-laser"
+  },
+  {
+   "type": "single",
+   "prompt": "El taco adecuado para anclar un canal depende de:",
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "El soporte"
+     },
+     {
+      "id": "b",
+      "text": "El color"
+     },
+     {
+      "id": "c",
+      "text": "La marca de la cinta"
+     },
+     {
+      "id": "d",
+      "text": "La longitud de la tijera"
+     }
+    ]
+   },
+   "answer": {
+    "id": "a"
+   },
+   "explanation": "Cada soporte exige su fijación.",
+   "topic": "tornillos-y-anclajes"
+  },
+  {
+   "type": "single",
+   "prompt": "La separación entre anclajes y tornillos se toma de:",
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "La documentación del sistema"
+     },
+     {
+      "id": "b",
+      "text": "Una costumbre"
+     },
+     {
+      "id": "c",
+      "text": "Un dato universal único"
+     },
+     {
+      "id": "d",
+      "text": "Lo que parezca"
+     }
+    ]
+   },
+   "answer": {
+    "id": "a"
+   },
+   "explanation": "No hay cifras universales.",
+   "topic": "tornillos-y-anclajes"
+  },
+  {
+   "type": "match",
+   "prompt": "Relaciona cada material con su función.",
+   "payload": {
+    "left": [
+     {
+      "id": "l1",
+      "text": "Cinta de juntas"
+     },
+     {
+      "id": "l2",
+      "text": "Guardavivos"
+     },
+     {
+      "id": "l3",
+      "text": "Pasta de acabado"
+     },
+     {
+      "id": "l4",
+      "text": "Taco"
+     }
+    ],
+    "right": [
+     {
+      "id": "r1",
+      "text": "Refuerza la unión entre placas"
+     },
+     {
+      "id": "r2",
+      "text": "Protege una esquina saliente"
+     },
+     {
+      "id": "r3",
+      "text": "Deja la superficie continua"
+     },
+     {
+      "id": "r4",
+      "text": "Aloja la fijación en el soporte"
+     }
+    ]
+   },
+   "answer": {
+    "pairs": {
+     "l1": "r1",
+     "l2": "r2",
+     "l3": "r3",
+     "l4": "r4"
+    }
+   },
+   "explanation": "Cada material tiene su función.",
+   "topic": "pastas-y-cintas"
+  },
+  {
+   "type": "single",
+   "prompt": "Las pastas y sus polvos requieren:",
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "Leer la ficha de seguridad y protegerse"
+     },
+     {
+      "id": "b",
+      "text": "Nada"
+     },
+     {
+      "id": "c",
+      "text": "Comerlos"
+     },
+     {
+      "id": "d",
+      "text": "Mezclarlos con aceite"
+     }
+    ]
+   },
+   "answer": {
+    "id": "a"
+   },
+   "explanation": "Pueden irritar y generan polvo.",
+   "topic": "seguridad-herramientas"
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+@import "tailwindcss";
+
+@theme {
+  --color-grafito: #182B3A;
+  --color-grafito-700: #24394a;
+  --color-grafito-100: #e6ecf0;
+  --color-naranja: #F29B38;
+  --color-naranja-700: #d9811c;
+  --color-cemento: #AAB2B8;
+  --font-sans: Inter, "Helvetica Neue", Arial, system-ui, sans-serif;
+}
+
+html { color-scheme: light; }
+body { background: #f3f5f7; color: #182B3A; font-family: var(--font-sans); }
+
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: .5rem; border-radius: .5rem; padding: .55rem 1rem; font-weight: 700; font-size: .95rem; transition: background .15s; cursor: pointer; }
+.btn-primary { background: #F29B38; color: #182B3A; }
+.btn-primary:hover { background: #ffb15c; }
+.btn-dark { background: #182B3A; color: #fff; }
+.btn-dark:hover { background: #24394a; }
+.btn-ghost { border: 1px solid #AAB2B8; background: #fff; color: #182B3A; }
+.btn-ghost:hover { background: #eef1f3; }
+.btn:disabled { opacity: .5; cursor: not-allowed; }
+.btn-icon { display: inline-flex; align-items: center; justify-content: center; width: 2.25rem; height: 2.25rem; border-radius: .5rem; border: 1px solid #cbd2d7; background: #fff; color: #182B3A; cursor: pointer; }
+.btn-icon:hover { background: #eef1f3; }
+.card { background: #fff; border: 1px solid #dde2e6; border-radius: .9rem; padding: 1.25rem; }
+.input { width: 100%; border: 1px solid #aab2b8; border-radius: .5rem; padding: .55rem .75rem; background: #fff; }
+.input:focus { outline: 3px solid #F29B3866; border-color: #F29B38; }
+.label { font-size: .85rem; font-weight: 700; color: #34495a; display: block; margin-bottom: .25rem; }
+.badge { display: inline-block; border-radius: 999px; padding: .1rem .6rem; font-size: .75rem; font-weight: 700; }
+.prose-p360 p { margin: .75rem 0; line-height: 1.7; }
+.prose-p360 h3 { margin-top: 1.75rem; font-size: 1.25rem; font-weight: 800; }
+.prose-p360 ul { margin: .75rem 0 .75rem 1.25rem; list-style: disc; }
+.prose-p360 li { margin: .35rem 0; line-height: 1.6; }
+@media print { .no-print { display: none !important; } body { background: #fff; } }
