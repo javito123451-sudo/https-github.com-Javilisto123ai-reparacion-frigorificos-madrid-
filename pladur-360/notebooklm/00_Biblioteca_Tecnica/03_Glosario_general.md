@@ -137,3 +137,75 @@
 **Guardavivos.** Perfil que protege y alinea una esquina saliente.
 
 **Ficha de seguridad.** Documento con riesgos, protección y primeros auxilios de un producto.
+
+**Eje.** Línea de referencia a partir de la cual se miden las posiciones.
+
+**Cota.** Medida indicada en un plano.
+
+**Escuadra.** Ángulo recto entre dos líneas o paramentos.
+
+**Referencia.** Punto o línea fiable desde el que se mide todo lo demás.
+
+**Interferencia.** Elemento (instalación, estructura) que choca con lo previsto.
+
+**Medición.** Cuantificación de las unidades de obra a ejecutar.
+
+**Merma.** Material que se pierde o sobra por recortes y formatos.
+
+**Formato.** Dimensión comercial de una placa.
+
+**Descuento de huecos.** Restar de la superficie los huecos que no llevan tabique.
+
+**Criterio de medición.** Regla del proyecto para medir y descontar.
+
+**Modulación.** Separación entre montantes definida por el sistema.
+
+**Banda de estanqueidad.** Banda que se coloca bajo el canal para sellar y desolidarizar del soporte.
+
+**Aplomar.** Colocar en vertical exacta.
+
+**Estructura.** Conjunto de canales y montantes que sostiene las placas.
+
+**Estructura doble.** Dos filas de perfiles, según el sistema, por altura o por prestaciones.
+
+**Junta de dilatación.** Interrupción prevista en el tabique para absorber movimientos.
+
+**Jamba.** Cada uno de los lados verticales del hueco.
+
+**Dintel.** Parte horizontal que cierra el hueco por arriba.
+
+**Cerco.** Marco fijo de la puerta.
+
+**Recorte en L.** Placa recortada con forma de L para rodear la esquina del hueco.
+
+**Refuerzo.** Elemento añadido para soportar una carga o fijación.
+
+**Carga puntual.** Peso concentrado en un punto de fijación.
+
+**Tablero.** Panel de madera o derivados usado a veces como refuerzo, si el sistema lo permite.
+
+**Cerrar la cara.** Atornillar las placas sobre la estructura.
+
+**Registro fotográfico.** Fotografías que documentan lo que queda oculto.
+
+**Aislante acústico.** Material que reduce la transmisión de ruido.
+
+**Aislante térmico.** Material que reduce la transmisión de calor.
+
+**Sistema ensayado.** Combinación de materiales cuyas prestaciones han sido ensayadas en conjunto.
+
+**Trabar.** Desplazar las juntas de modo que no coincidan.
+
+**A tope.** Placas colocadas sin separación forzada entre ellas.
+
+**Abombamiento.** Deformación de la placa por tensiones de montaje.
+
+**Cara.** Cada lado del tabique.
+
+**Remate.** Terminación de un borde o encuentro del tabique.
+
+**Esquina entrante.** Encuentro de dos paramentos que forman un rincón.
+
+**Sellado.** Cierre de una junta con un material flexible.
+
+**Banda perimetral.** Banda que se coloca en el perímetro para absorber movimientos.

@@ -1,0 +1,2887 @@
+{
+ "title": "Construcción de tabiques",
+ "summary": "Replanteo, mediciones, estructura, huecos, refuerzos, aislamiento, placas y remates.",
+ "lessons": [
+  {
+   "slug": "replanteo",
+   "title": "Replanteo",
+   "durationMin": 12,
+   "objectives": [
+    "Explicar qué es el replanteo y por qué se hace antes de montar.",
+    "Trasladar una línea de tabique del plano a la obra.",
+    "Comprobar escuadras, alineaciones y niveles de referencia.",
+    "Detectar discrepancias entre plano y obra antes de empezar."
+   ],
+   "content": [
+    {
+     "t": "h",
+     "text": "Del plano a la obra"
+    },
+    {
+     "t": "p",
+     "text": "El replanteo consiste en marcar sobre el suelo, el techo y los paramentos la posición exacta de cada tabique según el proyecto. Un error aquí se arrastra a todo lo demás: es el paso más barato de revisar y el más caro de corregir después."
+    },
+    {
+     "t": "h",
+     "text": "Pasos habituales"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Revisar el plano y localizar ejes, cotas de referencia y espesor total del tabique.",
+      "Establecer una referencia fiable (un eje, una pared existente o un nivel marcado) y medir siempre desde ella.",
+      "Marcar en el suelo la línea del canal con cordel entizado o láser.",
+      "Trasladar esa línea al techo con plomada o láser, comprobando que ambas coinciden.",
+      "Marcar la posición de huecos de puertas y cruces con otros tabiques.",
+      "Comprobar escuadras y alineaciones y revisar posibles interferencias con instalaciones y estructura."
+     ]
+    },
+    {
+     "t": "h",
+     "text": "Cuando plano y obra no coinciden"
+    },
+    {
+     "t": "p",
+     "text": "Es habitual encontrar diferencias entre el proyecto y la realidad: paredes fuera de escuadra, suelos con desnivel, pilares no previstos. Hay que detectarlas ahora y consultarlas con la dirección de obra, no resolverlas improvisando sobre la marcha."
+    },
+    {
+     "t": "note",
+     "text": "Las cifras concretas se toman siempre de la documentación del sistema elegido, del proyecto y de la normativa aplicable; este curso no fija valores."
+    },
+    {
+     "t": "verify",
+     "text": "Borrador pendiente de revisión técnica: contenido didáctico general. Debe ser revisado por un profesional con experiencia y contrastado con la documentación del fabricante, el manual de cada herramienta y la normativa de prevención vigente antes de comercializarse."
+    }
+   ],
+   "glossary": [
+    {
+     "term": "Eje",
+     "def": "Línea de referencia a partir de la cual se miden las posiciones."
+    },
+    {
+     "term": "Cota",
+     "def": "Medida indicada en un plano."
+    },
+    {
+     "term": "Escuadra",
+     "def": "Ángulo recto entre dos líneas o paramentos."
+    },
+    {
+     "term": "Referencia",
+     "def": "Punto o línea fiable desde el que se mide todo lo demás."
+    },
+    {
+     "term": "Interferencia",
+     "def": "Elemento (instalación, estructura) que choca con lo previsto."
+    }
+   ],
+   "activity": {
+    "title": "Actividad: ordena el replanteo",
+    "instructions": "Ordena los pasos del replanteo de un tabique.",
+    "questions": [
+     {
+      "id": "a1",
+      "type": "order",
+      "prompt": "Ordena el replanteo de un tabique.",
+      "payload": {
+       "items": [
+        {
+         "id": "f5",
+         "text": "Comprobar escuadras y posibles interferencias"
+        },
+        {
+         "id": "f4",
+         "text": "Marcar huecos y cruces"
+        },
+        {
+         "id": "f3",
+         "text": "Trasladar la línea al techo con plomada o láser"
+        },
+        {
+         "id": "f2",
+         "text": "Marcar la línea del canal en el suelo"
+        },
+        {
+         "id": "f1",
+         "text": "Revisar el plano y fijar la referencia"
+        }
+       ]
+      },
+      "answer": {
+       "order": [
+        "f1",
+        "f2",
+        "f3",
+        "f4",
+        "f5"
+       ]
+      },
+      "explanation": "Primero la referencia, luego suelo, techo, huecos y comprobaciones.",
+      "topic": "replanteo"
+     }
+    ]
+   },
+   "quiz": [
+    {
+     "type": "single",
+     "prompt": "¿Cuándo es más barato corregir un error de posición del tabique?",
+     "payload": {
+      "options": [
+       {
+        "id": "a",
+        "text": "En el replanteo"
+       },
+       {
+        "id": "b",
+        "text": "Al pintar"
+       },
+       {
+        "id": "c",
+        "text": "Al entregar la obra"
+       },
+       {
+        "id": "d",
+        "text": "Nunca se corrige"
+       }
+      ]
+     },
+     "answer": {
+      "id": "a"
+     },
+     "explanation": "El replanteo es el paso más barato de revisar.",
+     "topic": "replanteo"
+    },
+    {
+     "type": "single",
+     "prompt": "Para trasladar la línea del suelo al techo se usa:",
+     "payload": {
+      "options": [
+       {
+        "id": "a",
+        "text": "Plomada o láser"
+       },
+       {
+        "id": "b",
+        "text": "Espátula"
+       },
+       {
+        "id": "c",
+        "text": "Escofina"
+       },
+       {
+        "id": "d",
+        "text": "Cinta de juntas"
+       }
+      ]
+     },
+     "answer": {
+      "id": "a"
+     },
+     "explanation": "Ambos marcan la vertical.",
+     "topic": "replanteo"
+    },
+    {
+     "type": "tf",
+     "prompt": "Si plano y obra no coinciden, se resuelve improvisando durante el montaje.",
+     "payload": {
+      "options": [
+       {
+        "id": "v",
+        "text": "Verdadero"
+       },
+       {
+        "id": "f",
+        "text": "Falso"
+       }
+      ]
+     },
+     "answer": {
+      "id": "f"
+     },
+     "explanation": "Se consulta con la dirección de obra antes de empezar.",
+     "topic": "replanteo"
+    },
+    {
+     "type": "single",
+     "prompt": "Todas las medidas deben partir de:",
+     "payload": {
+      "options": [
+       {
+        "id": "a",
+        "text": "Una referencia fiable"
+       },
+       {
+        "id": "b",
+        "text": "Cualquier pared"
+       },
+       {
+        "id": "c",
+        "text": "Lo que parezca"
+       },
+       {
+        "id": "d",
+        "text": "El último tabique montado"
+       }
+      ]
+     },
+     "answer": {
+      "id": "a"
+     },
+     "explanation": "Una referencia única evita errores acumulados.",
+     "topic": "replanteo"
+    },
+    {
+     "type": "single",
+     "prompt": "Los valores concretos de espesor total y modulación se toman de:",
+     "payload": {
+      "options": [
+       {
+        "id": "a",
+        "text": "La documentación del sistema y el proyecto"
+       },
+       {
+        "id": "b",
+        "text": "Una regla general de este curso"
+       },
+       {
+        "id": "c",
+        "text": "La costumbre"
+       },
+       {
+        "id": "d",
+        "text": "El color del perfil"
+       }
+      ]
+     },
+     "answer": {
+      "id": "a"
+     },
+     "explanation": "Este curso no fija cifras.",
+     "topic": "replanteo"
+    }
+   ]
+  },
+  {
+   "slug": "mediciones",
+   "title": "Mediciones",
+   "durationMin": 12,
+   "objectives": [
+    "Medir superficies y alturas de tabique con orden.",
+    "Distinguir medición de obra y cantidad de material necesaria.",
+    "Entender por qué se prevén recortes y desperdicios.",
+    "Usar la calculadora del laboratorio como estimación educativa."
+   ],
+   "content": [
+    {
+     "t": "h",
+     "text": "Medir para pedir y para planificar"
+    },
+    {
+     "t": "p",
+     "text": "La medición permite calcular cuánta superficie hay que construir y, a partir de ella, qué material pedir y cuánto trabajo supone. Se mide por tramos y se anota por separado: longitud, altura, huecos a descontar y particularidades."
+    },
+    {
+     "t": "h",
+     "text": "Cómo ordenar la medición"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Medir cada tabique por separado y anotar longitud y altura reales, no las del plano si difieren.",
+      "Anotar los huecos (puertas, ventanas, pasos) para descontarlos o tratarlos aparte, según el criterio de medición del proyecto.",
+      "Separar tabiques con distinto sistema o número de capas: no se pueden sumar sin distinguir.",
+      "Prever recortes y mermas: no toda la placa se aprovecha."
+     ]
+    },
+    {
+     "t": "h",
+     "text": "Cantidad de obra y cantidad de material"
+    },
+    {
+     "t": "p",
+     "text": "La superficie medida no es igual que el material comprado: las placas tienen formatos fijos y los perfiles longitudes comerciales, así que siempre sobra algo. El porcentaje de merma depende de la obra y del sistema."
+    },
+    {
+     "t": "note",
+     "text": "La calculadora del laboratorio calcula con las hipótesis de la ficha del sistema y muestra fórmulas, desperdicio y limitaciones. Es una estimación educativa, no un presupuesto. Las cifras concretas se toman siempre de la documentación del sistema elegido, del proyecto y de la normativa aplicable; este curso no fija valores."
+    },
+    {
+     "t": "verify",
+     "text": "Borrador pendiente de revisión técnica: contenido didáctico general. Debe ser revisado por un profesional con experiencia y contrastado con la documentación del fabricante, el manual de cada herramienta y la normativa de prevención vigente antes de comercializarse."
+    }
+   ],
+   "glossary": [
+    {
+     "term": "Medición",
+     "def": "Cuantificación de las unidades de obra a ejecutar."
+    },
+    {
+     "term": "Merma",
+     "def": "Material que se pierde o sobra por recortes y formatos."
+    },
+    {
+     "term": "Formato",
+     "def": "Dimensión comercial de una placa."
+    },
+    {
+     "term": "Descuento de huecos",
+     "def": "Restar de la superficie los huecos que no llevan tabique."
+    },
+    {
+     "term": "Criterio de medición",
+     "def": "Regla del proyecto para medir y descontar."
+    }
+   ],
+   "activity": {
+    "title": "Actividad: medición correcta",
+    "instructions": "Relaciona cada situación con la buena práctica.",
+    "questions": [
+     {
+      "id": "a1",
+      "type": "match",
+      "prompt": "Relaciona cada situación con la buena práctica.",
+      "payload": {
+       "left": [
+        {
+         "id": "l1",
+         "text": "Altura distinta a la del plano"
+        },
+        {
+         "id": "l2",
+         "text": "Dos tabiques con distinto número de capas"
+        },
+        {
+         "id": "l3",
+         "text": "Hueco de puerta"
+        },
+        {
+         "id": "l4",
+         "text": "Formato fijo de placa"
+        }
+       ],
+       "right": [
+        {
+         "id": "r1",
+         "text": "Medir y anotar la real"
+        },
+        {
+         "id": "r2",
+         "text": "Medirlos por separado"
+        },
+        {
+         "id": "r3",
+         "text": "Tratarlo según el criterio de medición"
+        },
+        {
+         "id": "r4",
+         "text": "Prever recortes y merma"
+        }
+       ]
+      },
+      "answer": {
+       "pairs": {
+        "l1": "r1",
+        "l2": "r2",
+        "l3": "r3",
+        "l4": "r4"
+       }
+      },
+      "explanation": "Se mide lo real, por separado, y se prevé la merma.",
+      "topic": "mediciones"
+     }
+    ]
+   },
+   "quiz": [
+    {
+     "type": "single",
+     "prompt": "La superficie medida y el material a pedir:",
+     "payload": {
+      "options": [
+       {
+        "id": "a",
+        "text": "Son siempre iguales"
+       },
+       {
+        "id": "b",
+        "text": "Difieren por recortes y formatos"
+       },
+       {
+        "id": "c",
+        "text": "No se relacionan"
+       },
+       {
+        "id": "d",
+        "text": "Dependen del color"
+       }
+      ]
+     },
+     "answer": {
+      "id": "b"
+     },
+     "explanation": "Siempre hay merma.",
+     "topic": "mediciones"
+    },
+    {
+     "type": "tf",
+     "prompt": "Basta con copiar las medidas del plano aunque la obra difiera.",
+     "payload": {
+      "options": [
+       {
+        "id": "v",
+        "text": "Verdadero"
+       },
+       {
+        "id": "f",
+        "text": "Falso"
+       }
+      ]
+     },
+     "answer": {
+      "id": "f"
+     },
+     "explanation": "Se mide lo real.",
+     "topic": "mediciones"
+    },
+    {
+     "type": "single",
+     "prompt": "Los huecos de puertas se:",
+     "payload": {
+      "options": [
+       {
+        "id": "a",
+        "text": "Ignoran siempre"
+       },
+       {
+        "id": "b",
+        "text": "Tratan según el criterio de medición del proyecto"
+       },
+       {
+        "id": "c",
+        "text": "Suman al tabique"
+       },
+       {
+        "id": "d",
+        "text": "Pintan"
+       }
+      ]
+     },
+     "answer": {
+      "id": "b"
+     },
+     "explanation": "El criterio lo marca el proyecto.",
+     "topic": "mediciones"
+    },
+    {
+     "type": "single",
+     "prompt": "La calculadora del laboratorio ofrece:",
+     "payload": {
+      "options": [
+       {
+        "id": "a",
+        "text": "Una estimación educativa con hipótesis"
+       },
+       {
+        "id": "b",
+        "text": "Un presupuesto cerrado"
+       },
+       {
+        "id": "c",
+        "text": "Una garantía"
+       },
+       {
+        "id": "d",
+        "text": "Un dato oficial"
+       }
+      ]
+     },
+     "answer": {
+      "id": "a"
+     },
+     "explanation": "Muestra fórmulas, merma y limitaciones.",
+     "topic": "mediciones"
+    },
+    {
+     "type": "single",
+     "prompt": "¿Se suman tabiques con distinto sistema sin distinguirlos?",
+     "payload": {
+      "options": [
+       {
+        "id": "a",
+        "text": "Sí"
+       },
+       {
+        "id": "b",
+        "text": "No: se miden por separado"
+       },
+       {
+        "id": "c",
+        "text": "Solo en techos"
+       },
+       {
+        "id": "d",
+        "text": "Solo si son cortos"
+       }
+      ]
+     },
+     "answer": {
+      "id": "b"
+     },
+     "explanation": "Cada sistema lleva su material.",
+     "topic": "mediciones"
+    }
+   ]
+  },
+  {
+   "slug": "canales-y-montantes",
+   "title": "Canales y montantes",
+   "durationMin": 12,
+   "objectives": [
+    "Distinguir canal y montante y su función.",
+    "Saber dónde y cómo se fija el canal.",
+    "Colocar los montantes con orientación y encaje correctos.",
+    "Evitar los errores más comunes de montaje de la estructura."
+   ],
+   "content": [
+    {
+     "t": "h",
+     "text": "Dos perfiles, dos funciones"
+    },
+    {
+     "t": "p",
+     "text": "El canal es el perfil horizontal que se fija al suelo y al techo y guía a los montantes. El montante es el perfil vertical que da rigidez al tabique y sobre el que se atornillan las placas."
+    },
+    {
+     "t": "h",
+     "text": "Fijación del canal"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Sigue exactamente la línea replanteada, en suelo y techo.",
+      "Se ancla al soporte con el taco adecuado a su material (lección 7 del módulo 2).",
+      "Entre el canal y el soporte suele colocarse una banda de estanqueidad o acústica cuando el sistema lo prevé.",
+      "Los extremos y encuentros se cortan y ajustan sin dejar huecos."
+     ]
+    },
+    {
+     "t": "h",
+     "text": "Colocación de montantes"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Se cortan a la altura del tabique, algo menos que la distancia entre canales para que encajen sin forzar.",
+      "Se introducen en el canal inferior y se giran hasta el superior, aplomándolos.",
+      "Se orientan todos en el mismo sentido, de modo que las alas queden coherentes con el sentido de colocación de las placas.",
+      "La separación entre montantes (modulación) la define el sistema."
+     ]
+    },
+    {
+     "t": "warn",
+     "text": "Los perfiles recién cortados tienen cantos cortantes: usa guantes. Al elevar y girar montantes de gran altura, asegura espacio libre y no trabajes sobre superficies inestables."
+    },
+    {
+     "t": "note",
+     "text": "Las cifras concretas se toman siempre de la documentación del sistema elegido, del proyecto y de la normativa aplicable; este curso no fija valores."
+    },
+    {
+     "t": "verify",
+     "text": "Borrador pendiente de revisión técnica: contenido didáctico general. Debe ser revisado por un profesional con experiencia y contrastado con la documentación del fabricante, el manual de cada herramienta y la normativa de prevención vigente antes de comercializarse."
+    }
+   ],
+   "glossary": [
+    {
+     "term": "Canal",
+     "def": "Perfil horizontal en forma de U que se fija al suelo y al techo."
+    },
+    {
+     "term": "Montante",
+     "def": "Perfil vertical que forma la estructura del tabique."
+    },
+    {
+     "term": "Modulación",
+     "def": "Separación entre montantes definida por el sistema."
+    },
+    {
+     "term": "Banda de estanqueidad",
+     "def": "Banda que se coloca bajo el canal para sellar y desolidarizar del soporte."
+    },
+    {
+     "term": "Aplomar",
+     "def": "Colocar en vertical exacta."
+    }
+   ],
+   "activity": {
+    "title": "Actividad: canal o montante",
+    "instructions": "Relaciona cada elemento con su función.",
+    "questions": [
+     {
+      "id": "a1",
+      "type": "match",
+      "prompt": "Relaciona cada elemento con su función.",
+      "payload": {
+       "left": [
+        {
+         "id": "l1",
+         "text": "Canal"
+        },
+        {
+         "id": "l2",
+         "text": "Montante"
+        },
+        {
+         "id": "l3",
+         "text": "Modulación"
+        },
+        {
+         "id": "l4",
+         "text": "Banda bajo el canal"
+        }
+       ],
+       "right": [
+        {
+         "id": "r1",
+         "text": "Guía horizontal fijada a suelo y techo"
+        },
+        {
+         "id": "r2",
+         "text": "Perfil vertical que rigidiza el tabique"
+        },
+        {
+         "id": "r3",
+         "text": "Separación entre montantes según el sistema"
+        },
+        {
+         "id": "r4",
+         "text": "Sella y desolidariza del soporte"
+        }
+       ]
+      },
+      "answer": {
+       "pairs": {
+        "l1": "r1",
+        "l2": "r2",
+        "l3": "r3",
+        "l4": "r4"
+       }
+      },
+      "explanation": "Cada elemento tiene una función distinta.",
+      "topic": "canales-y-montantes"
+     }
+    ]
+   },
+   "quiz": [
+    {
+     "type": "single",
+     "prompt": "El perfil que se fija al suelo y al techo es:",
+     "payload": {
+      "options": [
+       {
+        "id": "a",
+        "text": "El canal"
+       },
+       {
+        "id": "b",
+        "text": "El montante"
+       },
+       {
+        "id": "c",
+        "text": "El guardavivos"
+       },
+       {
+        "id": "d",
+        "text": "La cinta"
+       }
+      ]
+     },
+     "answer": {
+      "id": "a"
+     },
+     "explanation": "El canal guía a los montantes.",
+     "topic": "canales-y-montantes"
+    },
+    {
+     "type": "single",
+     "prompt": "El montante debe cortarse:",
+     "payload": {
+      "options": [
+       {
+        "id": "a",
+        "text": "Algo menos que la distancia entre canales"
+       },
+       {
+        "id": "b",
+        "text": "Más largo que ella"
+       },
+       {
+        "id": "c",
+        "text": "Exactamente igual forzado"
+       },
+       {
+        "id": "d",
+        "text": "No se corta"
+       }
+      ]
+     },
+     "answer": {
+      "id": "a"
+     },
+     "explanation": "Para que encaje sin forzar.",
+     "topic": "canales-y-montantes"
+    },
+    {
+     "type": "tf",
+     "prompt": "La separación entre montantes es igual en cualquier sistema.",
+     "payload": {
+      "options": [
+       {
+        "id": "v",
+        "text": "Verdadero"
+       },
+       {
+        "id": "f",
+        "text": "Falso"
+       }
+      ]
+     },
+     "answer": {
+      "id": "f"
+     },
+     "explanation": "La define el sistema.",
+     "topic": "canales-y-montantes"
+    },
+    {
+     "type": "single",
+     "prompt": "Para anclar el canal se usa el taco según:",
+     "payload": {
+      "options": [
+       {
+        "id": "a",
+        "text": "El soporte"
+       },
+       {
+        "id": "b",
+        "text": "El color"
+       },
+       {
+        "id": "c",
+        "text": "La marca de cinta"
+       },
+       {
+        "id": "d",
+        "text": "El día"
+       }
+      ]
+     },
+     "answer": {
+      "id": "a"
+     },
+     "explanation": "Cada soporte exige su fijación.",
+     "topic": "canales-y-montantes"
+    },
+    {
+     "type": "single",
+     "prompt": "Los montantes se colocan:",
+     "payload": {
+      "options": [
+       {
+        "id": "a",
+        "text": "Aplomados y con orientación coherente"
+       },
+       {
+        "id": "b",
+        "text": "Inclinados"
+       },
+       {
+        "id": "c",
+        "text": "Al azar"
+       },
+       {
+        "id": "d",
+        "text": "Sin canal"
+       }
+      ]
+     },
+     "answer": {
+      "id": "a"
+     },
+     "explanation": "Aplomados y orientados.",
+     "topic": "canales-y-montantes"
+    }
+   ]
+  },
+  {
+   "slug": "estructura-metalica",
+   "title": "Estructura metálica",
+   "durationMin": 12,
+   "objectives": [
+    "Entender la estructura como conjunto: canales, montantes y uniones.",
+    "Comprobar verticalidad, planeidad y estabilidad.",
+    "Reconocer los puntos donde la estructura se debe reforzar o interrumpir.",
+    "Revisar la estructura antes de cerrar con placas."
+   ],
+   "content": [
+    {
+     "t": "h",
+     "text": "Un esqueleto que trabaja en conjunto"
+    },
+    {
+     "t": "p",
+     "text": "La estructura metálica es el esqueleto del tabique: debe ser recta, estable y estar bien fijada, porque las placas copiarán todos sus defectos. Una estructura desplomada da un tabique desplomado."
+    },
+    {
+     "t": "h",
+     "text": "Qué se comprueba"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Verticalidad de cada montante y alineación del conjunto con una regla larga o el láser.",
+      "Planeidad del plano en el que se atornillarán las placas.",
+      "Encaje firme de montantes en los canales y fijación del canal en todo su recorrido.",
+      "Continuidad en los encuentros y esquinas, según los detalles del sistema.",
+      "Ausencia de perfiles dañados o deformados."
+     ]
+    },
+    {
+     "t": "h",
+     "text": "Cuándo se hace doble estructura o se interrumpe"
+    },
+    {
+     "t": "p",
+     "text": "Algunos sistemas emplean estructuras dobles o desfasadas por razones acústicas o de altura, y en las juntas de dilatación la estructura se interrumpe. Son decisiones de proyecto y del sistema, no del instalador."
+    },
+    {
+     "t": "note",
+     "text": "Las cifras concretas se toman siempre de la documentación del sistema elegido, del proyecto y de la normativa aplicable; este curso no fija valores."
+    },
+    {
+     "t": "verify",
+     "text": "Borrador pendiente de revisión técnica: contenido didáctico general. Debe ser revisado por un profesional con experiencia y contrastado con la documentación del fabricante, el manual de cada herramienta y la normativa de prevención vigente antes de comercializarse."
+    }
+   ],
+   "glossary": [
+    {
+     "term": "Estructura",
+     "def": "Conjunto de canales y montantes que sostiene las placas."
+    },
+    {
+     "term": "Desplome",
+     "def": "Desviación de la vertical."
+    },
+    {
+     "term": "Estructura doble",
+     "def": "Dos filas de perfiles, según el sistema, por altura o por prestaciones."
+    },
+    {
+     "term": "Junta de dilatación",
+     "def": "Interrupción prevista en el tabique para absorber movimientos."
+    },
+    {
+     "term": "Planeidad",
+     "def": "Grado en que una superficie es plana."
+    }
+   ],
+   "activity": {
+    "title": "Actividad: revisión de estructura",
+    "instructions": "Ordena la revisión antes de cerrar con placas.",
+    "questions": [
+     {
+      "id": "a1",
+      "type": "order",
+      "prompt": "Ordena la revisión de la estructura antes de cerrar.",
+      "payload": {
+       "items": [
+        {
+         "id": "f5",
+         "text": "Dar el visto bueno para cerrar"
+        },
+        {
+         "id": "f4",
+         "text": "Revisar encuentros, huecos y refuerzos"
+        },
+        {
+         "id": "f3",
+         "text": "Comprobar la planeidad del plano de placas"
+        },
+        {
+         "id": "f2",
+         "text": "Comprobar la verticalidad de los montantes"
+        },
+        {
+         "id": "f1",
+         "text": "Revisar la fijación del canal"
+        }
+       ]
+      },
+      "answer": {
+       "order": [
+        "f1",
+        "f2",
+        "f3",
+        "f4",
+        "f5"
+       ]
+      },
+      "explanation": "Se revisa de la base al conjunto y luego se cierra.",
+      "topic": "estructura-metalica"
+     }
+    ]
+   },
+   "quiz": [
+    {
+     "type": "single",
+     "prompt": "Un defecto de la estructura:",
+     "payload": {
+      "options": [
+       {
+        "id": "a",
+        "text": "Se corrige solo al poner la placa"
+       },
+       {
+        "id": "b",
+        "text": "Lo reproducirá la placa"
+       },
+       {
+        "id": "c",
+        "text": "No tiene efecto"
+       },
+       {
+        "id": "d",
+        "text": "Solo afecta al aislamiento"
+       }
+      ]
+     },
+     "answer": {
+      "id": "b"
+     },
+     "explanation": "La placa copia los defectos.",
+     "topic": "estructura-metalica"
+    },
+    {
+     "type": "single",
+     "prompt": "La planeidad del plano de montantes se comprueba con:",
+     "payload": {
+      "options": [
+       {
+        "id": "a",
+        "text": "Regla larga o láser"
+       },
+       {
+        "id": "b",
+        "text": "Cinta de juntas"
+       },
+       {
+        "id": "c",
+        "text": "Tijeras"
+       },
+       {
+        "id": "d",
+        "text": "Espátula"
+       }
+      ]
+     },
+     "answer": {
+      "id": "a"
+     },
+     "explanation": "Se comprueba antes de cerrar.",
+     "topic": "estructura-metalica"
+    },
+    {
+     "type": "tf",
+     "prompt": "Las estructuras dobles o interrumpidas las decide el instalador a su gusto.",
+     "payload": {
+      "options": [
+       {
+        "id": "v",
+        "text": "Verdadero"
+       },
+       {
+        "id": "f",
+        "text": "Falso"
+       }
+      ]
+     },
+     "answer": {
+      "id": "f"
+     },
+     "explanation": "Las define el sistema y el proyecto.",
+     "topic": "estructura-metalica"
+    },
+    {
+     "type": "single",
+     "prompt": "Antes de cerrar con placas conviene:",
+     "payload": {
+      "options": [
+       {
+        "id": "a",
+        "text": "Revisar la estructura"
+       },
+       {
+        "id": "b",
+        "text": "Pintar"
+       },
+       {
+        "id": "c",
+        "text": "Lijar"
+       },
+       {
+        "id": "d",
+        "text": "Nada"
+       }
+      ]
+     },
+     "answer": {
+      "id": "a"
+     },
+     "explanation": "Cerrar sin revisar impide corregir.",
+     "topic": "estructura-metalica"
+    },
+    {
+     "type": "single",
+     "prompt": "Un perfil deformado:",
+     "payload": {
+      "options": [
+       {
+        "id": "a",
+        "text": "Se sustituye"
+       },
+       {
+        "id": "b",
+        "text": "Se usa igual"
+       },
+       {
+        "id": "c",
+        "text": "Se pinta"
+       },
+       {
+        "id": "d",
+        "text": "Se dobla más"
+       }
+      ]
+     },
+     "answer": {
+      "id": "a"
+     },
+     "explanation": "No se usan perfiles dañados.",
+     "topic": "estructura-metalica"
+    }
+   ]
+  },
+  {
+   "slug": "huecos-de-puertas",
+   "title": "Huecos de puertas",
+   "durationMin": 12,
+   "objectives": [
+    "Identificar los elementos que forman un hueco de puerta.",
+    "Entender por qué el hueco exige refuerzo estructural.",
+    "Reconocer cómo se enmarca y se cierra el dintel.",
+    "Prevenir fisuras en las esquinas del hueco."
+   ],
+   "content": [
+    {
+     "t": "h",
+     "text": "El punto más exigido del tabique"
+    },
+    {
+     "t": "p",
+     "text": "Una puerta rompe la continuidad del tabique y concentra cargas y movimientos: la hoja se abre y cierra, el marco recibe golpes y los extremos del dintel trabajan. Por eso el hueco lleva estructura propia."
+    },
+    {
+     "t": "h",
+     "text": "Elementos del hueco"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Montantes laterales (jambas), a veces reforzados o dobles según el peso de la puerta.",
+      "Dintel: perfil horizontal sobre el hueco, unido a los montantes con las uniones que indique el sistema.",
+      "Montantes cortos sobre el dintel, que continúan la modulación hasta el techo.",
+      "Refuerzos para fijar el cerco o el marco de la puerta, según la documentación."
+     ]
+    },
+    {
+     "t": "h",
+     "text": "Cómo se evitan las fisuras"
+    },
+    {
+     "t": "p",
+     "text": "Las fisuras aparecen sobre todo en las esquinas superiores del hueco. Se previenen no haciendo coincidir una junta de placas con la esquina: la placa se recorta en L y la junta queda desplazada del vértice."
+    },
+    {
+     "t": "warn",
+     "text": "Las puertas pesadas o con cierres especiales requieren refuerzos específicos. No se fija una puerta pesada solo a las placas."
+    },
+    {
+     "t": "note",
+     "text": "Las cifras concretas se toman siempre de la documentación del sistema elegido, del proyecto y de la normativa aplicable; este curso no fija valores."
+    },
+    {
+     "t": "verify",
+     "text": "Borrador pendiente de revisión técnica: contenido didáctico general. Debe ser revisado por un profesional con experiencia y contrastado con la documentación del fabricante, el manual de cada herramienta y la normativa de prevención vigente antes de comercializarse."
+    }
+   ],
+   "glossary": [
+    {
+     "term": "Jamba",
+     "def": "Cada uno de los lados verticales del hueco."
+    },
+    {
+     "term": "Dintel",
+     "def": "Parte horizontal que cierra el hueco por arriba."
+    },
+    {
+     "term": "Cerco",
+     "def": "Marco fijo de la puerta."
+    },
+    {
+     "term": "Recorte en L",
+     "def": "Placa recortada con forma de L para rodear la esquina del hueco."
+    },
+    {
+     "term": "Refuerzo",
+     "def": "Elemento añadido para soportar una carga o fijación."
+    }
+   ],
+   "activity": {
+    "title": "Actividad: partes del hueco",
+    "instructions": "Relaciona cada parte con su función.",
+    "questions": [
+     {
+      "id": "a1",
+      "type": "match",
+      "prompt": "Relaciona cada parte del hueco con su función.",
+      "payload": {
+       "left": [
+        {
+         "id": "l1",
+         "text": "Jambas"
+        },
+        {
+         "id": "l2",
+         "text": "Dintel"
+        },
+        {
+         "id": "l3",
+         "text": "Montantes sobre el dintel"
+        },
+        {
+         "id": "l4",
+         "text": "Recorte en L"
+        }
+       ],
+       "right": [
+        {
+         "id": "r1",
+         "text": "Lados verticales del hueco, a menudo reforzados"
+        },
+        {
+         "id": "r2",
+         "text": "Cierra el hueco por arriba"
+        },
+        {
+         "id": "r3",
+         "text": "Continúan la modulación hasta el techo"
+        },
+        {
+         "id": "r4",
+         "text": "Evita juntas en las esquinas del hueco"
+        }
+       ]
+      },
+      "answer": {
+       "pairs": {
+        "l1": "r1",
+        "l2": "r2",
+        "l3": "r3",
+        "l4": "r4"
+       }
+      },
+      "explanation": "Cada parte cumple un papel estructural.",
+      "topic": "huecos-de-puertas"
+     }
+    ]
+   },
+   "quiz": [
+    {
+     "type": "single",
+     "prompt": "¿Dónde aparecen más fisuras en un hueco?",
+     "payload": {
+      "options": [
+       {
+        "id": "a",
+        "text": "En las esquinas superiores"
+       },
+       {
+        "id": "b",
+        "text": "En el centro del tabique"
+       },
+       {
+        "id": "c",
+        "text": "En el suelo"
+       },
+       {
+        "id": "d",
+        "text": "Nunca"
+       }
+      ]
+     },
+     "answer": {
+      "id": "a"
+     },
+     "explanation": "Las esquinas concentran tensiones.",
+     "topic": "huecos-de-puertas"
+    },
+    {
+     "type": "single",
+     "prompt": "La placa en las esquinas del hueco se corta:",
+     "payload": {
+      "options": [
+       {
+        "id": "a",
+        "text": "En L, sin junta en el vértice"
+       },
+       {
+        "id": "b",
+        "text": "Recta con junta en la esquina"
+       },
+       {
+        "id": "c",
+        "text": "En diagonal siempre"
+       },
+       {
+        "id": "d",
+        "text": "No se corta"
+       }
+      ]
+     },
+     "answer": {
+      "id": "a"
+     },
+     "explanation": "Se evita que la junta coincida con el vértice.",
+     "topic": "huecos-de-puertas"
+    },
+    {
+     "type": "tf",
+     "prompt": "Una puerta pesada se fija solo a las placas.",
+     "payload": {
+      "options": [
+       {
+        "id": "v",
+        "text": "Verdadero"
+       },
+       {
+        "id": "f",
+        "text": "Falso"
+       }
+      ]
+     },
+     "answer": {
+      "id": "f"
+     },
+     "explanation": "Requiere refuerzo estructural.",
+     "topic": "huecos-de-puertas"
+    },
+    {
+     "type": "single",
+     "prompt": "El dintel es:",
+     "payload": {
+      "options": [
+       {
+        "id": "a",
+        "text": "Perfil horizontal sobre el hueco"
+       },
+       {
+        "id": "b",
+        "text": "Un tornillo"
+       },
+       {
+        "id": "c",
+        "text": "Un tipo de pasta"
+       },
+       {
+        "id": "d",
+        "text": "Una cinta"
+       }
+      ]
+     },
+     "answer": {
+      "id": "a"
+     },
+     "explanation": "Cierra el hueco por arriba.",
+     "topic": "huecos-de-puertas"
+    },
+    {
+     "type": "single",
+     "prompt": "Los refuerzos del hueco los define:",
+     "payload": {
+      "options": [
+       {
+        "id": "a",
+        "text": "El sistema y la documentación"
+       },
+       {
+        "id": "b",
+        "text": "El azar"
+       },
+       {
+        "id": "c",
+        "text": "El color"
+       },
+       {
+        "id": "d",
+        "text": "Una regla única"
+       }
+      ]
+     },
+     "answer": {
+      "id": "a"
+     },
+     "explanation": "Se siguen los detalles del sistema.",
+     "topic": "huecos-de-puertas"
+    }
+   ]
+  },
+  {
+   "slug": "refuerzos",
+   "title": "Refuerzos",
+   "durationMin": 11,
+   "objectives": [
+    "Saber cuándo un tabique necesita refuerzo interior.",
+    "Planificar los refuerzos antes de cerrar la cara.",
+    "Distinguir refuerzo de estructura y refuerzo de fijación.",
+    "Dejar registrada la posición de los refuerzos."
+   ],
+   "content": [
+    {
+     "t": "h",
+     "text": "Cargas que el tabique no sostiene por sí solo"
+    },
+    {
+     "t": "p",
+     "text": "Un tabique de PYL no está pensado para colgar cargas importantes sin preparación. Cuando se prevé fijar elementos pesados (muebles altos, lavabos, radiadores, televisores, barras), hay que prever un refuerzo dentro del tabique."
+    },
+    {
+     "t": "h",
+     "text": "Tipos habituales"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Refuerzos de perfil: perfiles adicionales horizontales o verticales entre montantes.",
+      "Refuerzos de madera o de tablero entre montantes, cuando el sistema los admite, para fijar mecanismos o cargas.",
+      "Placas o chapas de refuerzo específicas, según el fabricante.",
+      "Elementos de fijación específicos para cargas, indicados por el fabricante del sistema."
+     ]
+    },
+    {
+     "t": "h",
+     "text": "Antes de cerrar"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Conocer qué se va a colgar y dónde, antes de cerrar la segunda cara.",
+      "Colocar el refuerzo en su posición exacta y fijarlo bien a los montantes.",
+      "Fotografiar y anotar la posición de los refuerzos: después de cerrar no se ven."
+     ]
+    },
+    {
+     "t": "warn",
+     "text": "Si no se previó un refuerzo y hay que colgar una carga, no se improvisa con tacos en la placa: se consulta el sistema o se abre y se refuerza correctamente."
+    },
+    {
+     "t": "note",
+     "text": "La carga admisible y el tipo de refuerzo dependen del sistema y del fabricante. Las cifras concretas se toman siempre de la documentación del sistema elegido, del proyecto y de la normativa aplicable; este curso no fija valores."
+    },
+    {
+     "t": "verify",
+     "text": "Borrador pendiente de revisión técnica: contenido didáctico general. Debe ser revisado por un profesional con experiencia y contrastado con la documentación del fabricante, el manual de cada herramienta y la normativa de prevención vigente antes de comercializarse."
+    }
+   ],
+   "glossary": [
+    {
+     "term": "Refuerzo",
+     "def": "Elemento añadido dentro del tabique para soportar cargas o fijaciones."
+    },
+    {
+     "term": "Carga puntual",
+     "def": "Peso concentrado en un punto de fijación."
+    },
+    {
+     "term": "Tablero",
+     "def": "Panel de madera o derivados usado a veces como refuerzo, si el sistema lo permite."
+    },
+    {
+     "term": "Cerrar la cara",
+     "def": "Atornillar las placas sobre la estructura."
+    },
+    {
+     "term": "Registro fotográfico",
+     "def": "Fotografías que documentan lo que queda oculto."
+    }
+   ],
+   "activity": {
+    "title": "Actividad: ordena la previsión de refuerzos",
+    "instructions": "Ordena los pasos.",
+    "questions": [
+     {
+      "id": "a1",
+      "type": "order",
+      "prompt": "Ordena la previsión de refuerzos.",
+      "payload": {
+       "items": [
+        {
+         "id": "f4",
+         "text": "Cerrar la cara con las placas"
+        },
+        {
+         "id": "f3",
+         "text": "Fotografiar y anotar su posición"
+        },
+        {
+         "id": "f2",
+         "text": "Colocar y fijar el refuerzo entre montantes"
+        },
+        {
+         "id": "f1",
+         "text": "Saber qué elementos se van a colgar y dónde"
+        }
+       ]
+      },
+      "answer": {
+       "order": [
+        "f1",
+        "f2",
+        "f3",
+        "f4"
+       ]
+      },
+      "explanation": "Se prevé, se coloca, se documenta y luego se cierra.",
+      "topic": "refuerzos"
+     }
+    ]
+   },
+   "quiz": [
+    {
+     "type": "single",
+     "prompt": "¿Cuándo se coloca un refuerzo?",
+     "payload": {
+      "options": [
+       {
+        "id": "a",
+        "text": "Antes de cerrar la segunda cara"
+       },
+       {
+        "id": "b",
+        "text": "Después de pintar"
+       },
+       {
+        "id": "c",
+        "text": "Nunca"
+       },
+       {
+        "id": "d",
+        "text": "Con la obra entregada"
+       }
+      ]
+     },
+     "answer": {
+      "id": "a"
+     },
+     "explanation": "Después de cerrar no se puede.",
+     "topic": "refuerzos"
+    },
+    {
+     "type": "tf",
+     "prompt": "Basta un taco en la placa para colgar un mueble pesado.",
+     "payload": {
+      "options": [
+       {
+        "id": "v",
+        "text": "Verdadero"
+       },
+       {
+        "id": "f",
+        "text": "Falso"
+       }
+      ]
+     },
+     "answer": {
+      "id": "f"
+     },
+     "explanation": "Las cargas importantes necesitan refuerzo.",
+     "topic": "refuerzos"
+    },
+    {
+     "type": "single",
+     "prompt": "Conviene registrar la posición de los refuerzos porque:",
+     "payload": {
+      "options": [
+       {
+        "id": "a",
+        "text": "Quedan ocultos tras las placas"
+       },
+       {
+        "id": "b",
+        "text": "Es decorativo"
+       },
+       {
+        "id": "c",
+        "text": "Lo exige el color"
+       },
+       {
+        "id": "d",
+        "text": "No sirve"
+       }
+      ]
+     },
+     "answer": {
+      "id": "a"
+     },
+     "explanation": "Después no se ven.",
+     "topic": "refuerzos"
+    },
+    {
+     "type": "single",
+     "prompt": "La carga admisible la define:",
+     "payload": {
+      "options": [
+       {
+        "id": "a",
+        "text": "El sistema y el fabricante"
+       },
+       {
+        "id": "b",
+        "text": "El instalador a ojo"
+       },
+       {
+        "id": "c",
+        "text": "El color"
+       },
+       {
+        "id": "d",
+        "text": "Este curso"
+       }
+      ]
+     },
+     "answer": {
+      "id": "a"
+     },
+     "explanation": "Depende del sistema.",
+     "topic": "refuerzos"
+    },
+    {
+     "type": "single",
+     "prompt": "Si no se previó un refuerzo y hay que colgar una carga:",
+     "payload": {
+      "options": [
+       {
+        "id": "a",
+        "text": "Se consulta y se refuerza bien"
+       },
+       {
+        "id": "b",
+        "text": "Se cuelga igual"
+       },
+       {
+        "id": "c",
+        "text": "Se pega"
+       },
+       {
+        "id": "d",
+        "text": "Se ignora"
+       }
+      ]
+     },
+     "answer": {
+      "id": "a"
+     },
+     "explanation": "No se improvisa.",
+     "topic": "refuerzos"
+    }
+   ]
+  },
+  {
+   "slug": "aislamiento",
+   "title": "Aislamiento",
+   "durationMin": 12,
+   "objectives": [
+    "Explicar para qué se coloca aislamiento en el tabique.",
+    "Distinguir aislamiento térmico y acústico.",
+    "Colocar el aislamiento sin huecos ni compresiones.",
+    "Manipularlo con las protecciones adecuadas."
+   ],
+   "content": [
+    {
+     "t": "h",
+     "text": "Para qué sirve"
+    },
+    {
+     "t": "p",
+     "text": "El aislamiento colocado en la cámara del tabique mejora su comportamiento acústico, térmico o frente al fuego, según el material elegido. No todos los tabiques lo llevan: lo decide el proyecto y el sistema."
+    },
+    {
+     "t": "h",
+     "text": "Buenas prácticas de colocación"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Colocar el material ajustado a la cámara, sin huecos ni zonas sin cubrir.",
+      "No comprimirlo ni plegarlo: pierde parte de sus prestaciones.",
+      "Cortar con la herramienta adecuada y rellenar cuidadosamente los entornos de cajas e instalaciones.",
+      "Respetar el sentido y las instrucciones del fabricante, y mantenerlo seco.",
+      "Colocarlo antes de cerrar la segunda cara y después de revisar instalaciones."
+     ]
+    },
+    {
+     "t": "h",
+     "text": "Acústica y fuego"
+    },
+    {
+     "t": "p",
+     "text": "Las prestaciones acústicas o de resistencia al fuego de un tabique son resultado del sistema completo (estructura, placas, aislamiento y sellados) ensayado: no se garantizan cambiando materiales por otros parecidos."
+    },
+    {
+     "t": "warn",
+     "text": "Muchos aislantes irritan piel, ojos y vías respiratorias. Usa guantes, gafas y la protección respiratoria que indique la ficha de seguridad y la evaluación de riesgos."
+    },
+    {
+     "t": "note",
+     "text": "Las cifras concretas se toman siempre de la documentación del sistema elegido, del proyecto y de la normativa aplicable; este curso no fija valores."
+    },
+    {
+     "t": "verify",
+     "text": "Borrador pendiente de revisión técnica: contenido didáctico general. Debe ser revisado por un profesional con experiencia y contrastado con la documentación del fabricante, el manual de cada herramienta y la normativa de prevención vigente antes de comercializarse."
+    }
+   ],
+   "glossary": [
+    {
+     "term": "Cámara",
+     "def": "Espacio entre las dos caras del tabique."
+    },
+    {
+     "term": "Aislante acústico",
+     "def": "Material que reduce la transmisión de ruido."
+    },
+    {
+     "term": "Aislante térmico",
+     "def": "Material que reduce la transmisión de calor."
+    },
+    {
+     "term": "Sistema ensayado",
+     "def": "Combinación de materiales cuyas prestaciones han sido ensayadas en conjunto."
+    },
+    {
+     "term": "Ficha de seguridad",
+     "def": "Documento con riesgos y protecciones de un producto."
+    }
+   ],
+   "activity": {
+    "title": "Actividad: ¿bien o mal colocado?",
+    "instructions": "Relaciona la situación con su efecto.",
+    "questions": [
+     {
+      "id": "a1",
+      "type": "match",
+      "prompt": "Relaciona la situación con su efecto.",
+      "payload": {
+       "left": [
+        {
+         "id": "l1",
+         "text": "Aislante comprimido o plegado"
+        },
+        {
+         "id": "l2",
+         "text": "Huecos sin cubrir"
+        },
+        {
+         "id": "l3",
+         "text": "Aislante ajustado a la cámara"
+        },
+        {
+         "id": "l4",
+         "text": "Material mojado"
+        }
+       ],
+       "right": [
+        {
+         "id": "r1",
+         "text": "Pierde parte de sus prestaciones"
+        },
+        {
+         "id": "r2",
+         "text": "Puntos débiles acústicos o térmicos"
+        },
+        {
+         "id": "r3",
+         "text": "Colocación correcta"
+        },
+        {
+         "id": "r4",
+         "text": "Debe protegerse y mantenerse seco"
+        }
+       ]
+      },
+      "answer": {
+       "pairs": {
+        "l1": "r1",
+        "l2": "r2",
+        "l3": "r3",
+        "l4": "r4"
+       }
+      },
+      "explanation": "La colocación determina el rendimiento.",
+      "topic": "aislamiento"
+     }
+    ]
+   },
+   "quiz": [
+    {
+     "type": "single",
+     "prompt": "El aislamiento debe colocarse:",
+     "payload": {
+      "options": [
+       {
+        "id": "a",
+        "text": "Ajustado, sin huecos"
+       },
+       {
+        "id": "b",
+        "text": "Comprimido"
+       },
+       {
+        "id": "c",
+        "text": "Plegado"
+       },
+       {
+        "id": "d",
+        "text": "Solo en una zona"
+       }
+      ]
+     },
+     "answer": {
+      "id": "a"
+     },
+     "explanation": "Sin huecos ni compresión.",
+     "topic": "aislamiento-tabique"
+    },
+    {
+     "type": "tf",
+     "prompt": "Se puede sustituir un material por otro parecido sin afectar a las prestaciones del sistema.",
+     "payload": {
+      "options": [
+       {
+        "id": "v",
+        "text": "Verdadero"
+       },
+       {
+        "id": "f",
+        "text": "Falso"
+       }
+      ]
+     },
+     "answer": {
+      "id": "f"
+     },
+     "explanation": "El sistema es un conjunto ensayado.",
+     "topic": "aislamiento-tabique"
+    },
+    {
+     "type": "single",
+     "prompt": "Antes de manipular lana mineral o similar conviene:",
+     "payload": {
+      "options": [
+       {
+        "id": "a",
+        "text": "Leer la ficha de seguridad y protegerse"
+       },
+       {
+        "id": "b",
+        "text": "Nada"
+       },
+       {
+        "id": "c",
+        "text": "Quitar los guantes"
+       },
+       {
+        "id": "d",
+        "text": "Soplar"
+       }
+      ]
+     },
+     "answer": {
+      "id": "a"
+     },
+     "explanation": "Puede irritar.",
+     "topic": "aislamiento-tabique"
+    },
+    {
+     "type": "single",
+     "prompt": "El aislamiento se instala:",
+     "payload": {
+      "options": [
+       {
+        "id": "a",
+        "text": "Antes de cerrar la segunda cara"
+       },
+       {
+        "id": "b",
+        "text": "Después de pintar"
+       },
+       {
+        "id": "c",
+        "text": "Sin revisar instalaciones"
+       },
+       {
+        "id": "d",
+        "text": "Nunca"
+       }
+      ]
+     },
+     "answer": {
+      "id": "a"
+     },
+     "explanation": "Tras revisar instalaciones y antes de cerrar.",
+     "topic": "aislamiento-tabique"
+    },
+    {
+     "type": "single",
+     "prompt": "¿Todos los tabiques llevan aislamiento?",
+     "payload": {
+      "options": [
+       {
+        "id": "a",
+        "text": "No, lo decide el proyecto y el sistema"
+       },
+       {
+        "id": "b",
+        "text": "Sí siempre"
+       },
+       {
+        "id": "c",
+        "text": "Solo los altos"
+       },
+       {
+        "id": "d",
+        "text": "Solo los largos"
+       }
+      ]
+     },
+     "answer": {
+      "id": "a"
+     },
+     "explanation": "Depende del proyecto.",
+     "topic": "aislamiento-tabique"
+    }
+   ]
+  },
+  {
+   "slug": "colocacion-de-placas",
+   "title": "Colocación de placas",
+   "durationMin": 13,
+   "objectives": [
+    "Colocar las placas ajustadas, en el orden y sentido correctos.",
+    "Entender el trabado de las juntas y por qué se evitan las coincidencias.",
+    "Atornillar con la profundidad y el reparto adecuados.",
+    "Detectar defectos antes del tratamiento de juntas."
+   ],
+   "content": [
+    {
+     "t": "h",
+     "text": "Cerrar el tabique"
+    },
+    {
+     "t": "p",
+     "text": "Con la estructura revisada y las instalaciones y el aislamiento colocados, se cierra el tabique con las placas. De esta fase depende en buena parte el aspecto final: placas bien ajustadas facilitan mucho el tratamiento de juntas."
+    },
+    {
+     "t": "h",
+     "text": "Reglas de colocación"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Las placas se colocan con sus bordes sobre un montante, de modo que cada junta quede respaldada por perfil.",
+      "Se traban las juntas: no deben coincidir en línea continua entre las dos caras ni entre capas.",
+      "Se ajustan a tope, sin forzar, dejando la holgura al suelo y al techo que indique el sistema.",
+      "Con varias capas, la segunda capa se coloca desplazada respecto a la primera.",
+      "Los bordes cortados se rectifican; los bordes de fábrica se colocan sobre juntas cuando sea posible."
+     ]
+    },
+    {
+     "t": "h",
+     "text": "Atornillado"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Se empieza por un punto y se avanza en un sentido, evitando tensiones y abombamientos.",
+      "La separación y la distancia a bordes se toman de la documentación del sistema.",
+      "Cabeza a ras, sin romper el cartón (lección 3 del módulo 2)."
+     ]
+    },
+    {
+     "t": "warn",
+     "text": "Las placas son pesadas y se manipulan en vertical con riesgo de golpes y atrapamientos. Trabaja en pareja con placas grandes, protege manos y espalda y usa medios de elevación cuando sean necesarios."
+    },
+    {
+     "t": "note",
+     "text": "Las cifras concretas se toman siempre de la documentación del sistema elegido, del proyecto y de la normativa aplicable; este curso no fija valores."
+    },
+    {
+     "t": "verify",
+     "text": "Borrador pendiente de revisión técnica: contenido didáctico general. Debe ser revisado por un profesional con experiencia y contrastado con la documentación del fabricante, el manual de cada herramienta y la normativa de prevención vigente antes de comercializarse."
+    }
+   ],
+   "glossary": [
+    {
+     "term": "Trabar",
+     "def": "Desplazar las juntas de modo que no coincidan."
+    },
+    {
+     "term": "A tope",
+     "def": "Placas colocadas sin separación forzada entre ellas."
+    },
+    {
+     "term": "Abombamiento",
+     "def": "Deformación de la placa por tensiones de montaje."
+    },
+    {
+     "term": "Cara",
+     "def": "Cada lado del tabique."
+    },
+    {
+     "term": "Capa",
+     "def": "Cada placa superpuesta en una cara."
+    }
+   ],
+   "activity": {
+    "title": "Actividad: ordena el cierre de una cara",
+    "instructions": "Ordena los pasos básicos.",
+    "questions": [
+     {
+      "id": "a1",
+      "type": "order",
+      "prompt": "Ordena la colocación de una placa.",
+      "payload": {
+       "items": [
+        {
+         "id": "f4",
+         "text": "Comprobar planeidad y ausencia de defectos"
+        },
+        {
+         "id": "f3",
+         "text": "Atornillar avanzando en un sentido"
+        },
+        {
+         "id": "f2",
+         "text": "Ajustar a tope respetando la holgura del sistema"
+        },
+        {
+         "id": "f1",
+         "text": "Presentar la placa con sus bordes sobre montantes"
+        }
+       ]
+      },
+      "answer": {
+       "order": [
+        "f1",
+        "f2",
+        "f3",
+        "f4"
+       ]
+      },
+      "explanation": "Presentar, ajustar, atornillar y comprobar.",
+      "topic": "colocacion-de-placas"
+     }
+    ]
+   },
+   "quiz": [
+    {
+     "type": "single",
+     "prompt": "Cada junta de placas debe quedar:",
+     "payload": {
+      "options": [
+       {
+        "id": "a",
+        "text": "Sobre un montante"
+       },
+       {
+        "id": "b",
+        "text": "En el aire"
+       },
+       {
+        "id": "c",
+        "text": "Sobre el suelo"
+       },
+       {
+        "id": "d",
+        "text": "Sobre el canal siempre"
+       }
+      ]
+     },
+     "answer": {
+      "id": "a"
+     },
+     "explanation": "Respaldada por perfil.",
+     "topic": "colocacion-de-placas"
+    },
+    {
+     "type": "single",
+     "prompt": "En tabiques de varias capas la segunda se coloca:",
+     "payload": {
+      "options": [
+       {
+        "id": "a",
+        "text": "Desplazada respecto a la primera"
+       },
+       {
+        "id": "b",
+        "text": "Coincidiendo"
+       },
+       {
+        "id": "c",
+        "text": "Sin tornillos"
+       },
+       {
+        "id": "d",
+        "text": "Sin cartón"
+       }
+      ]
+     },
+     "answer": {
+      "id": "a"
+     },
+     "explanation": "Se traban las juntas.",
+     "topic": "colocacion-de-placas"
+    },
+    {
+     "type": "tf",
+     "prompt": "La holgura al suelo y al techo se decide a ojo.",
+     "payload": {
+      "options": [
+       {
+        "id": "v",
+        "text": "Verdadero"
+       },
+       {
+        "id": "f",
+        "text": "Falso"
+       }
+      ]
+     },
+     "answer": {
+      "id": "f"
+     },
+     "explanation": "La indica el sistema.",
+     "topic": "colocacion-de-placas"
+    },
+    {
+     "type": "single",
+     "prompt": "Al atornillar conviene:",
+     "payload": {
+      "options": [
+       {
+        "id": "a",
+        "text": "Avanzar en un sentido sin tensiones"
+       },
+       {
+        "id": "b",
+        "text": "Saltar al azar"
+       },
+       {
+        "id": "c",
+        "text": "Forzar la placa"
+       },
+       {
+        "id": "d",
+        "text": "Romper el cartón"
+       }
+      ]
+     },
+     "answer": {
+      "id": "a"
+     },
+     "explanation": "Evita abombamientos.",
+     "topic": "colocacion-de-placas"
+    },
+    {
+     "type": "single",
+     "prompt": "Las placas grandes se manipulan:",
+     "payload": {
+      "options": [
+       {
+        "id": "a",
+        "text": "Con ayuda y protección"
+       },
+       {
+        "id": "b",
+        "text": "Una persona sola sin más"
+       },
+       {
+        "id": "c",
+        "text": "Lanzándolas"
+       },
+       {
+        "id": "d",
+        "text": "De canto sobre el pie"
+       }
+      ]
+     },
+     "answer": {
+      "id": "a"
+     },
+     "explanation": "Pesan y pueden atrapar.",
+     "topic": "colocacion-de-placas"
+    }
+   ]
+  },
+  {
+   "slug": "remates",
+   "title": "Remates",
+   "durationMin": 11,
+   "objectives": [
+    "Reconocer los remates de un tabique terminado.",
+    "Tratar encuentros con suelo, techo y otros paramentos.",
+    "Colocar guardavivos y perfiles de remate.",
+    "Revisar el tabique antes del tratamiento de juntas."
+   ],
+   "content": [
+    {
+     "t": "h",
+     "text": "Los detalles que se ven"
+    },
+    {
+     "t": "p",
+     "text": "Los remates son las terminaciones en los bordes y encuentros del tabique: contra suelo, techo, paredes existentes, esquinas y huecos. Un remate bien hecho protege y da un aspecto limpio; uno mal hecho es el origen de fisuras y desperfectos."
+    },
+    {
+     "t": "h",
+     "text": "Encuentros habituales"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Con el suelo: la holgura prevista se sella según el sistema, sin dejar la placa apoyada si no corresponde.",
+      "Con el techo y paredes: encuentros con banda o sellado cuando el sistema lo prevé, para evitar fisuras por movimiento.",
+      "Esquinas salientes: guardavivos u otros perfiles de protección.",
+      "Esquinas entrantes y encuentros con otros materiales: juntas o perfiles de remate indicados en el sistema."
+     ]
+    },
+    {
+     "t": "h",
+     "text": "Revisión final"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Tornillos a ras y sin cartón roto.",
+      "Placas sin golpes, roturas ni bordes dañados.",
+      "Perfiles de remate bien alineados.",
+      "Superficie plana y limpia, lista para el tratamiento de juntas del módulo 5."
+     ]
+    },
+    {
+     "t": "note",
+     "text": "Las cifras concretas se toman siempre de la documentación del sistema elegido, del proyecto y de la normativa aplicable; este curso no fija valores."
+    },
+    {
+     "t": "verify",
+     "text": "Borrador pendiente de revisión técnica: contenido didáctico general. Debe ser revisado por un profesional con experiencia y contrastado con la documentación del fabricante, el manual de cada herramienta y la normativa de prevención vigente antes de comercializarse."
+    }
+   ],
+   "glossary": [
+    {
+     "term": "Remate",
+     "def": "Terminación de un borde o encuentro del tabique."
+    },
+    {
+     "term": "Guardavivos",
+     "def": "Perfil que protege una esquina saliente."
+    },
+    {
+     "term": "Esquina entrante",
+     "def": "Encuentro de dos paramentos que forman un rincón."
+    },
+    {
+     "term": "Sellado",
+     "def": "Cierre de una junta con un material flexible."
+    },
+    {
+     "term": "Banda perimetral",
+     "def": "Banda que se coloca en el perímetro para absorber movimientos."
+    }
+   ],
+   "activity": {
+    "title": "Actividad: relaciona remate y función",
+    "instructions": "Relaciona cada remate con su función.",
+    "questions": [
+     {
+      "id": "a1",
+      "type": "match",
+      "prompt": "Relaciona cada remate con su función.",
+      "payload": {
+       "left": [
+        {
+         "id": "l1",
+         "text": "Guardavivos"
+        },
+        {
+         "id": "l2",
+         "text": "Sellado en el suelo"
+        },
+        {
+         "id": "l3",
+         "text": "Banda perimetral"
+        },
+        {
+         "id": "l4",
+         "text": "Revisión final"
+        }
+       ],
+       "right": [
+        {
+         "id": "r1",
+         "text": "Protege una esquina saliente"
+        },
+        {
+         "id": "r2",
+         "text": "Cierra la holgura según el sistema"
+        },
+        {
+         "id": "r3",
+         "text": "Absorbe movimientos en los encuentros"
+        },
+        {
+         "id": "r4",
+         "text": "Comprueba tornillos, placas y superficie"
+        }
+       ]
+      },
+      "answer": {
+       "pairs": {
+        "l1": "r1",
+        "l2": "r2",
+        "l3": "r3",
+        "l4": "r4"
+       }
+      },
+      "explanation": "Cada remate resuelve un encuentro.",
+      "topic": "remates"
+     }
+    ]
+   },
+   "quiz": [
+    {
+     "type": "single",
+     "prompt": "El guardavivos protege:",
+     "payload": {
+      "options": [
+       {
+        "id": "a",
+        "text": "Esquinas salientes"
+       },
+       {
+        "id": "b",
+        "text": "El suelo"
+       },
+       {
+        "id": "c",
+        "text": "El techo"
+       },
+       {
+        "id": "d",
+        "text": "Los tornillos"
+       }
+      ]
+     },
+     "answer": {
+      "id": "a"
+     },
+     "explanation": "Protege y alinea.",
+     "topic": "remates"
+    },
+    {
+     "type": "tf",
+     "prompt": "Los remates son un detalle sin importancia.",
+     "payload": {
+      "options": [
+       {
+        "id": "v",
+        "text": "Verdadero"
+       },
+       {
+        "id": "f",
+        "text": "Falso"
+       }
+      ]
+     },
+     "answer": {
+      "id": "f"
+     },
+     "explanation": "Son origen de fisuras si se hacen mal.",
+     "topic": "remates"
+    },
+    {
+     "type": "single",
+     "prompt": "La holgura con el suelo se trata:",
+     "payload": {
+      "options": [
+       {
+        "id": "a",
+        "text": "Según el sistema"
+       },
+       {
+        "id": "b",
+        "text": "Siempre igual"
+       },
+       {
+        "id": "c",
+        "text": "Con cinta de papel"
+       },
+       {
+        "id": "d",
+        "text": "Pintando"
+       }
+      ]
+     },
+     "answer": {
+      "id": "a"
+     },
+     "explanation": "La define el sistema.",
+     "topic": "remates"
+    },
+    {
+     "type": "single",
+     "prompt": "Antes del tratamiento de juntas se revisa:",
+     "payload": {
+      "options": [
+       {
+        "id": "a",
+        "text": "Tornillos, placas y superficie"
+       },
+       {
+        "id": "b",
+        "text": "Solo el color"
+       },
+       {
+        "id": "c",
+        "text": "Nada"
+       },
+       {
+        "id": "d",
+        "text": "El techo del vecino"
+       }
+      ]
+     },
+     "answer": {
+      "id": "a"
+     },
+     "explanation": "La superficie debe estar lista.",
+     "topic": "remates"
+    },
+    {
+     "type": "single",
+     "prompt": "El tratamiento de juntas se estudia en:",
+     "payload": {
+      "options": [
+       {
+        "id": "a",
+        "text": "El módulo 5"
+       },
+       {
+        "id": "b",
+        "text": "El módulo 1"
+       },
+       {
+        "id": "c",
+        "text": "No se estudia"
+       },
+       {
+        "id": "d",
+        "text": "El módulo 8 solo"
+       }
+      ]
+     },
+     "answer": {
+      "id": "a"
+     },
+     "explanation": "Módulo 5.",
+     "topic": "remates"
+    }
+   ]
+  }
+ ],
+ "finalExam": [
+  {
+   "type": "single",
+   "prompt": "El replanteo debe hacerse:",
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "Antes de montar"
+     },
+     {
+      "id": "b",
+      "text": "Después de pintar"
+     },
+     {
+      "id": "c",
+      "text": "Al entregar"
+     },
+     {
+      "id": "d",
+      "text": "Nunca"
+     }
+    ]
+   },
+   "answer": {
+    "id": "a"
+   },
+   "explanation": "Es el paso más barato de corregir.",
+   "topic": "replanteo"
+  },
+  {
+   "type": "single",
+   "prompt": "Todas las medidas de replanteo parten de:",
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "Una referencia fiable"
+     },
+     {
+      "id": "b",
+      "text": "Cualquier pared"
+     },
+     {
+      "id": "c",
+      "text": "El último tabique"
+     },
+     {
+      "id": "d",
+      "text": "El plano sin revisar"
+     }
+    ]
+   },
+   "answer": {
+    "id": "a"
+   },
+   "explanation": "Una referencia única evita errores.",
+   "topic": "replanteo"
+  },
+  {
+   "type": "tf",
+   "prompt": "La superficie medida coincide con el material a pedir.",
+   "payload": {
+    "options": [
+     {
+      "id": "v",
+      "text": "Verdadero"
+     },
+     {
+      "id": "f",
+      "text": "Falso"
+     }
+    ]
+   },
+   "answer": {
+    "id": "f"
+   },
+   "explanation": "Hay recortes y formatos fijos.",
+   "topic": "mediciones"
+  },
+  {
+   "type": "single",
+   "prompt": "Los tabiques con distinto sistema se miden:",
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "Por separado"
+     },
+     {
+      "id": "b",
+      "text": "Juntos"
+     },
+     {
+      "id": "c",
+      "text": "Solo uno"
+     },
+     {
+      "id": "d",
+      "text": "Sin altura"
+     }
+    ]
+   },
+   "answer": {
+    "id": "a"
+   },
+   "explanation": "Cada sistema lleva su material.",
+   "topic": "mediciones"
+  },
+  {
+   "type": "single",
+   "prompt": "El perfil vertical de la estructura es:",
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "El montante"
+     },
+     {
+      "id": "b",
+      "text": "El canal"
+     },
+     {
+      "id": "c",
+      "text": "El guardavivos"
+     },
+     {
+      "id": "d",
+      "text": "La banda"
+     }
+    ]
+   },
+   "answer": {
+    "id": "a"
+   },
+   "explanation": "El montante rigidiza el tabique.",
+   "topic": "canales-y-montantes"
+  },
+  {
+   "type": "single",
+   "prompt": "El canal se ancla al soporte con:",
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "El taco adecuado al soporte"
+     },
+     {
+      "id": "b",
+      "text": "Pasta"
+     },
+     {
+      "id": "c",
+      "text": "Cinta"
+     },
+     {
+      "id": "d",
+      "text": "Nada"
+     }
+    ]
+   },
+   "answer": {
+    "id": "a"
+   },
+   "explanation": "Depende del soporte.",
+   "topic": "canales-y-montantes"
+  },
+  {
+   "type": "single",
+   "prompt": "Antes de cerrar con placas se revisa:",
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "La estructura"
+     },
+     {
+      "id": "b",
+      "text": "El color"
+     },
+     {
+      "id": "c",
+      "text": "La cinta"
+     },
+     {
+      "id": "d",
+      "text": "El nivel de ruido"
+     }
+    ]
+   },
+   "answer": {
+    "id": "a"
+   },
+   "explanation": "Para corregir a tiempo.",
+   "topic": "estructura-metalica"
+  },
+  {
+   "type": "tf",
+   "prompt": "Un montante desplomado no afecta al tabique final.",
+   "payload": {
+    "options": [
+     {
+      "id": "v",
+      "text": "Verdadero"
+     },
+     {
+      "id": "f",
+      "text": "Falso"
+     }
+    ]
+   },
+   "answer": {
+    "id": "f"
+   },
+   "explanation": "La placa reproduce el defecto.",
+   "topic": "estructura-metalica"
+  },
+  {
+   "type": "single",
+   "prompt": "Las fisuras de un hueco aparecen sobre todo:",
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "En las esquinas superiores"
+     },
+     {
+      "id": "b",
+      "text": "En el suelo"
+     },
+     {
+      "id": "c",
+      "text": "En el centro"
+     },
+     {
+      "id": "d",
+      "text": "En el techo"
+     }
+    ]
+   },
+   "answer": {
+    "id": "a"
+   },
+   "explanation": "Concentran tensiones.",
+   "topic": "huecos-de-puertas"
+  },
+  {
+   "type": "single",
+   "prompt": "La placa alrededor del hueco se corta:",
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "En L"
+     },
+     {
+      "id": "b",
+      "text": "Con junta en el vértice"
+     },
+     {
+      "id": "c",
+      "text": "Sin cortar"
+     },
+     {
+      "id": "d",
+      "text": "En círculo"
+     }
+    ]
+   },
+   "answer": {
+    "id": "a"
+   },
+   "explanation": "Evita juntas en la esquina.",
+   "topic": "huecos-de-puertas"
+  },
+  {
+   "type": "single",
+   "prompt": "Un refuerzo para colgar una carga pesada se coloca:",
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "Antes de cerrar la cara"
+     },
+     {
+      "id": "b",
+      "text": "Después de pintar"
+     },
+     {
+      "id": "c",
+      "text": "Nunca"
+     },
+     {
+      "id": "d",
+      "text": "En la placa"
+     }
+    ]
+   },
+   "answer": {
+    "id": "a"
+   },
+   "explanation": "Después no se puede.",
+   "topic": "refuerzos"
+  },
+  {
+   "type": "tf",
+   "prompt": "Un taco en la placa basta para una carga pesada.",
+   "payload": {
+    "options": [
+     {
+      "id": "v",
+      "text": "Verdadero"
+     },
+     {
+      "id": "f",
+      "text": "Falso"
+     }
+    ]
+   },
+   "answer": {
+    "id": "f"
+   },
+   "explanation": "Requiere refuerzo.",
+   "topic": "refuerzos"
+  },
+  {
+   "type": "single",
+   "prompt": "El aislamiento debe colocarse:",
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "Ajustado y sin huecos"
+     },
+     {
+      "id": "b",
+      "text": "Comprimido"
+     },
+     {
+      "id": "c",
+      "text": "Plegado"
+     },
+     {
+      "id": "d",
+      "text": "A medias"
+     }
+    ]
+   },
+   "answer": {
+    "id": "a"
+   },
+   "explanation": "Mantiene sus prestaciones.",
+   "topic": "aislamiento-tabique"
+  },
+  {
+   "type": "order",
+   "prompt": "Ordena la colocación de una placa.",
+   "payload": {
+    "items": [
+     {
+      "id": "f4",
+      "text": "Comprobar planeidad"
+     },
+     {
+      "id": "f3",
+      "text": "Atornillar en un sentido"
+     },
+     {
+      "id": "f2",
+      "text": "Ajustar a tope respetando la holgura"
+     },
+     {
+      "id": "f1",
+      "text": "Presentar con bordes sobre montantes"
+     }
+    ]
+   },
+   "answer": {
+    "order": [
+     "f1",
+     "f2",
+     "f3",
+     "f4"
+    ]
+   },
+   "explanation": "Presentar, ajustar, atornillar y comprobar.",
+   "topic": "colocacion-de-placas"
+  },
+  {
+   "type": "match",
+   "prompt": "Relaciona cada remate con su función.",
+   "payload": {
+    "left": [
+     {
+      "id": "l1",
+      "text": "Guardavivos"
+     },
+     {
+      "id": "l2",
+      "text": "Banda perimetral"
+     },
+     {
+      "id": "l3",
+      "text": "Sellado"
+     },
+     {
+      "id": "l4",
+      "text": "Revisión final"
+     }
+    ],
+    "right": [
+     {
+      "id": "r1",
+      "text": "Protege una esquina saliente"
+     },
+     {
+      "id": "r2",
+      "text": "Absorbe movimientos"
+     },
+     {
+      "id": "r3",
+      "text": "Cierra holguras según el sistema"
+     },
+     {
+      "id": "r4",
+      "text": "Deja el tabique listo para juntas"
+     }
+    ]
+   },
+   "answer": {
+    "pairs": {
+     "l1": "r1",
+     "l2": "r2",
+     "l3": "r3",
+     "l4": "r4"
+    }
+   },
+   "explanation": "Cada remate resuelve un encuentro.",
+   "topic": "remates"
+  },
+  {
+   "type": "single",
+   "prompt": "Las cifras de separación, holgura y modulación se toman de:",
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "La documentación del sistema"
+     },
+     {
+      "id": "b",
+      "text": "Este curso"
+     },
+     {
+      "id": "c",
+      "text": "La costumbre"
+     },
+     {
+      "id": "d",
+      "text": "El color"
+     }
+    ]
+   },
+   "answer": {
+    "id": "a"
+   },
+   "explanation": "No hay valores universales.",
+   "topic": "replanteo"
+  }
+ ]
+}

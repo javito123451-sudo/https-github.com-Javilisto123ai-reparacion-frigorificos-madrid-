@@ -1,6 +1,6 @@
 # Módulo 3 — Construcción de tabiques
 
-**Estado:** solo estructura; contenido pendiente de desarrollo
+**Estado:** contenido desarrollado (pendiente de revisión técnica)
 
 Replanteo, mediciones, estructura, huecos, refuerzos, aislamiento, placas y remates.
 

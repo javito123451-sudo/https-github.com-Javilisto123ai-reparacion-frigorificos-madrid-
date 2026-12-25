@@ -155,10 +155,10 @@ async function main() {
     check("sin matrícula activa: progreso 403", (await outsider.post("/api/progress", { lessonId: 1, event: "reading" })).status === 403);
 
     // ---------- Lecciones futuras / módulos no publicados ----------
-    const m3 = (await pool.query("SELECT id,status FROM modules WHERE position=3")).rows[0];
-    check("módulo 3 en estado 'próximamente' (no publicado)", m3.status !== "disponible");
-    check("examen final del módulo 3 no disponible", (await al.get(`/api/quiz?scope=module_final&id=${m3.id}`)).status === 404);
-    check("no hay lecciones publicadas fuera de los módulos 1 y 2", Number((await pool.query("SELECT count(*) c FROM lessons l JOIN modules m ON m.id=l.module_id WHERE l.published AND m.position>2")).rows[0].c) === 0);
+    const m3 = (await pool.query("SELECT id,status FROM modules WHERE position=4")).rows[0];
+    check("módulo 4 en estado 'próximamente' (no publicado)", m3.status !== "disponible");
+    check("examen final del módulo 4 no disponible", (await al.get(`/api/quiz?scope=module_final&id=${m3.id}`)).status === 404);
+    check("no hay lecciones publicadas fuera de los módulos 1 a 3", Number((await pool.query("SELECT count(*) c FROM lessons l JOIN modules m ON m.id=l.module_id WHERE l.published AND m.position>3")).rows[0].c) === 0);
     check("todas las lecciones del módulo 2 tienen contenido y test", Number((await pool.query("SELECT count(*) c FROM lessons l JOIN modules m ON m.id=l.module_id WHERE m.position=2 AND l.published AND jsonb_array_length(l.content)>0 AND EXISTS (SELECT 1 FROM questions q WHERE q.lesson_id=l.id)")).rows[0].c) === 8);
 
     // ---------- Certificado ----------
@@ -188,6 +188,16 @@ async function main() {
     check("examen final del módulo 2 (15 preguntas) aprobado", fq2.length === 15 && fin2.data.passed === true);
     const cert2 = await al.post("/api/certificates", { moduleId: mod2 });
     check("certificado del módulo 2 emitido", cert2.status === 201 && cert2.data.code !== cert.data.code);
+
+    // ---------- Módulo 3 ----------
+    const mod3 = (await pool.query("SELECT id FROM modules WHERE position=3")).rows[0].id;
+    const l3 = (await pool.query("SELECT id FROM lessons WHERE module_id=$1 AND published ORDER BY position", [mod3])).rows.map((r: any) => r.id);
+    let ok3 = true; for (const id of l3) { const r = await completeLesson(al, id); if (!r.data?.lessonCompleted) ok3 = false; }
+    check("las 9 lecciones del módulo 3 se completan por la API", l3.length === 9 && ok3);
+    const fq3 = (await pool.query("SELECT id,answer FROM questions WHERE module_id=$1 AND scope='module_final'", [mod3])).rows;
+    const fin3 = await al.post("/api/quiz/submit", { scope: "module_final", id: mod3, answers: Object.fromEntries(fq3.map((q: any) => [String(q.id), q.answer])) });
+    check("examen final del módulo 3 (16 preguntas) aprobado", fq3.length === 16 && fin3.data.passed === true);
+    check("certificado del módulo 3 emitido", (await al.post("/api/certificates", { moduleId: mod3 })).status === 201);
 
     // ---------- Laboratorio ----------
     const lab = await al.post("/api/lab", { tool: "montaje_completo", detail: { pasos: 8 } });

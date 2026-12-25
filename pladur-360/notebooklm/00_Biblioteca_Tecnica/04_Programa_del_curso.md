@@ -23,7 +23,7 @@ Herramientas manuales y eléctricas, atornilladoras, corte, niveles y láser, to
 7. Tornillos y anclajes
 8. Pastas, cintas y accesorios
 
-## Módulo 3 — Construcción de tabiques (proximamente)
+## Módulo 3 — Construcción de tabiques (disponible)
 Replanteo, mediciones, estructura, huecos, refuerzos, aislamiento, placas y remates.
 
 1. Replanteo

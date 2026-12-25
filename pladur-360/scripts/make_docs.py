@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Manual PDF y presentación PPTX del módulo 2 a partir de courses/m2.json (npx tsx scripts/export-m2.ts)."""
-import json, os
+import json, os, sys, re, unicodedata
 from reportlab.lib.pagesizes import A4
 from reportlab.lib.units import mm
 from reportlab.lib import colors
@@ -10,7 +10,9 @@ from pptx import Presentation
 from pptx.util import Inches, Pt
 from pptx.dml.color import RGBColor
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-D = json.load(open(os.path.join(ROOT, "courses/m2.json"), encoding="utf-8"))
+N = sys.argv[1]
+D = json.load(open(os.path.join(ROOT, f"courses/m{N}.json"), encoding="utf-8"))
+SL = re.sub(r"[^A-Za-z0-9]+", "_", unicodedata.normalize("NFD", D["title"]).encode("ascii", "ignore").decode()).strip("_")
 G, O = colors.HexColor("#182B3A"), colors.HexColor("#F29B38")
 def S(n, **k):
     b = dict(fontName="Helvetica", fontSize=10.5, leading=15, textColor=G); b.update(k); return ParagraphStyle(n, **b)
@@ -24,12 +26,12 @@ st = {"p": S("p", spaceAfter=6), "h1": S("h1", fontName="Helvetica-Bold", fontSi
 e = lambda t: t.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;")
 def page(c, d):
     c.saveState(); c.setFillColor(G); c.rect(0, A4[1] - 12*mm, A4[0], 12*mm, stroke=0, fill=1); c.setFillColor(O); c.rect(0, A4[1] - 12*mm, 22*mm, 12*mm, stroke=0, fill=1)
-    c.setFillColor(colors.white); c.setFont("Helvetica-Bold", 9); c.drawString(26*mm, A4[1] - 7.8*mm, "PLADUR 360  |  Módulo 2 · Herramientas y materiales")
+    c.setFillColor(colors.white); c.setFont("Helvetica-Bold", 9); c.drawString(26*mm, A4[1] - 7.8*mm, f"PLADUR 360  |  Módulo {N} · {D['title']}")
     c.setFillColor(colors.HexColor("#51606c")); c.setFont("Helvetica", 8); c.drawString(20*mm, 10*mm, "Contenido didáctico pendiente de revisión técnica. No sustituye la documentación del fabricante ni la normativa aplicable.")
     c.drawRightString(A4[0] - 20*mm, 10*mm, "Página %d" % d.page); c.restoreState()
-doc = SimpleDocTemplate(os.path.join(ROOT, "manuales/M2_Manual_Herramientas_y_materiales.pdf"), pagesize=A4, leftMargin=20*mm, rightMargin=20*mm, topMargin=22*mm, bottomMargin=18*mm,
-                        title="PLADUR 360 · Módulo 2 · Herramientas y materiales", author="PLADUR 360")
-f = [Spacer(1, 50*mm), Paragraph("PLADUR 360", st["kick"]), Paragraph("Módulo 2", st["h1"]), Paragraph("Herramientas y materiales", st["h1"]), Spacer(1, 6*mm), Paragraph(e(D["summary"]), st["p"]),
+doc = SimpleDocTemplate(os.path.join(ROOT, f"manuales/M{N}_Manual_{SL}.pdf"), pagesize=A4, leftMargin=20*mm, rightMargin=20*mm, topMargin=22*mm, bottomMargin=18*mm,
+                        title=f"PLADUR 360 · Módulo {N} · {D['title']}", author="PLADUR 360")
+f = [Spacer(1, 50*mm), Paragraph("PLADUR 360", st["kick"]), Paragraph(f"Módulo {N}", st["h1"]), Paragraph(e(D["title"]), st["h1"]), Spacer(1, 6*mm), Paragraph(e(D["summary"]), st["p"]),
      Spacer(1, 10*mm), Paragraph("Manual del alumno · borrador pendiente de revisión técnica por un profesional.", st["verify"]), PageBreak()]
 f.append(Paragraph("Índice", st["h1"]))
 for i, l in enumerate(D["lessons"], 1): f.append(Paragraph(f"{i}. {e(l['title'])} — {l.get('durationMin','')} min", st["p"]))
@@ -62,7 +64,7 @@ def slide(title, bullets, notes="", dark=False):
         q = tf.paragraphs[0] if i == 0 else tf.add_paragraph(); q.text = "• " + b; q.font.size = Pt(20); q.space_after = Pt(10)
         q.font.color.rgb = RGBColor(255, 255, 255) if dark else RGBColor(0x18, 0x2B, 0x3A)
     if notes: s.notes_slide.notes_text_frame.text = notes
-slide("Módulo 2 · Herramientas y materiales", [D["summary"], "Borrador pendiente de revisión técnica"], dark=True)
+slide(f"Módulo {N} · {D['title']}", [D["summary"], "Borrador pendiente de revisión técnica"], dark=True)
 for i, l in enumerate(D["lessons"], 1):
     slide(f"Lección {i}: {l['title']}", l["objectives"], "Objetivos de la lección. Guion: ver manual del módulo.")
     pts = []
@@ -72,5 +74,5 @@ for i, l in enumerate(D["lessons"], 1):
     warns = [b["text"] for b in l["content"] if b["t"] == "warn"]
     if warns: slide(f"{l['title']}: seguridad", warns, "Insiste en la seguridad antes de pasar a la práctica.")
 slide("Antes de comercializar", ["Revisión técnica por un profesional con experiencia", "Contraste con documentación del fabricante y manuales de cada herramienta", "Contraste con la normativa de prevención vigente"], dark=True)
-P.save(os.path.join(ROOT, "presentaciones/M2_Presentacion_Herramientas_y_materiales.pptx"))
+P.save(os.path.join(ROOT, f"presentaciones/M{N}_Presentacion_{SL}.pptx"))
 print("OK")

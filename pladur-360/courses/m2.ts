@@ -6,19 +6,19 @@ import { single, tf } from "./types";
  * Contenido didáctico GENERAL. No contiene valores técnicos (longitudes de tornillo, separaciones, pares de apriete, consumos...):
  * esos datos salen siempre de la documentación del sistema y de las instrucciones del fabricante de cada herramienta.
  */
-const REV: Block = { t: "verify", text: "Borrador pendiente de revisión técnica: contenido didáctico general. Debe ser revisado por un profesional con experiencia y contrastado con la documentación del fabricante, el manual de cada herramienta y la normativa de prevención vigente antes de comercializarse." };
-const SEG = (text: string): Block => ({ t: "warn", text });
+export const REV: Block = { t: "verify", text: "Borrador pendiente de revisión técnica: contenido didáctico general. Debe ser revisado por un profesional con experiencia y contrastado con la documentación del fabricante, el manual de cada herramienta y la normativa de prevención vigente antes de comercializarse." };
+export const SEG = (text: string): Block => ({ t: "warn", text });
 
-const match = (prompt: string, pairs: Array<[string, string]>, topic: string, explanation: string): Q => ({
+export const match = (prompt: string, pairs: Array<[string, string]>, topic: string, explanation: string): Q => ({
   type: "match", prompt,
   payload: { left: pairs.map(([l], i) => ({ id: `l${i + 1}`, text: l })), right: pairs.map(([, r], i) => ({ id: `r${i + 1}`, text: r })) },
   answer: { pairs: Object.fromEntries(pairs.map((_, i) => [`l${i + 1}`, `r${i + 1}`])) }, explanation, topic,
 });
-const order = (prompt: string, steps: string[], topic: string, explanation: string): Q => ({
+export const order = (prompt: string, steps: string[], topic: string, explanation: string): Q => ({
   type: "order", prompt, payload: { items: steps.map((text, i) => ({ id: `f${i + 1}`, text })).reverse() },
   answer: { order: steps.map((_, i) => `f${i + 1}`) }, explanation, topic,
 });
-const act = (title: string, instructions: string, q: Q) => ({ title, instructions, questions: [{ id: "a1", ...q }] });
+export const act = (title: string, instructions: string, q: Q) => ({ title, instructions, questions: [{ id: "a1", ...q }] });
 
 export const m2l1: LessonDef = {
   slug: "herramientas-manuales", title: "Herramientas manuales", durationMin: 12,
