@@ -14,3 +14,8 @@ Para completarlas: generar `s06.mp3` y `s12.mp3` con el texto de `tabique.ts` y 
 `python3 scripts/make_video.py <frames> <audios> <salida.mp4>` (los fotogramas se capturan con la animación en `/campus/leccion/1`).
 Limitaciones: 12 fps, cámara fija por escena (en las escenas 8 y 10 el plano es de cerca y se ve poco), voz de IA, sin música.
 El contenido sigue pendiente de revisión técnica por un profesional.
+
+## Reel de venta (90 s, vertical)
+- `PLADUR360_Reel_90s.mp4`: con narración de IA (voz «Alvaro», ElevenLabs). `PLADUR360_Reel_90s_sin_voz.mp4`: sin audio.
+- Pasos: `node scripts/record_reel.js <clips>` (graba pantalla real) → `python3 scripts/make_reel.py <clips> <salida>` → `python3 scripts/mix_reel_audio.py <reel> <voces> <salida>`.
+- El vídeo de la lección 1 ya tiene voz en las 12 escenas.
