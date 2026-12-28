@@ -40,7 +40,7 @@ export default async function Home() {
       </section>
       <section id="programa" className="mx-auto max-w-6xl px-4 py-14">
         <h2 className="text-3xl font-extrabold">Programa: 8 módulos</h2>
-        <p className="mt-2 max-w-3xl text-slate-600">Publicamos los módulos a medida que se terminan y revisan técnicamente. Ahora mismo está disponible el Módulo 1; los demás muestran su estructura pero no están abiertos.</p>
+        <p className="mt-2 max-w-3xl text-slate-600">Publicamos los módulos a medida que se terminan. Ahora mismo están disponibles los módulos 1 a 4; el contenido está pendiente de revisión técnica profesional. Los demás muestran su estructura pero no están abiertos.</p>
         <div className="mt-8 grid gap-4 md:grid-cols-2">
           {MODULES.map((m, i) => (
             <div key={m.slug} className="card flex gap-4">
