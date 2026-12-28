@@ -1,6 +1,6 @@
 # Módulo 4 — Trasdosados
 
-**Estado:** solo estructura; contenido pendiente de desarrollo
+**Estado:** contenido desarrollado (pendiente de revisión técnica)
 
 Trasdosado directo y autoportante, paredes irregulares, aislamiento térmico y acústico, encuentros.
 

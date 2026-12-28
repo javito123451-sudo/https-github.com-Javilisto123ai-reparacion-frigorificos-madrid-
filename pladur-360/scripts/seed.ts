@@ -79,8 +79,8 @@ export async function seed(opts: { users?: boolean } = { users: true }) {
         );
     }
 
-    // Materiales de los módulos 2 y 3 (manual y presentación del módulo, colgados de su primera lección)
-    const MOD_ASSETS: Record<number, { slug: string }> = { 2: { slug: "Herramientas_y_materiales" }, 3: { slug: "Construccion_de_tabiques" } };
+    // Materiales de los módulos 2 a 4 (manual y presentación del módulo, colgados de su primera lección)
+    const MOD_ASSETS: Record<number, { slug: string }> = { 2: { slug: "Herramientas_y_materiales" }, 3: { slug: "Construccion_de_tabiques" }, 4: { slug: "Trasdosados" } };
     for (const [pos, { slug }] of Object.entries(MOD_ASSETS)) {
       const first = (await c.query(
         "SELECT l.id FROM lessons l JOIN modules m ON m.id=l.module_id WHERE m.position=$1 AND l.position=1 AND l.published", [Number(pos)])).rows[0];

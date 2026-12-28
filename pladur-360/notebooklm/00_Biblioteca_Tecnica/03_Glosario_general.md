@@ -209,3 +209,47 @@
 **Sellado.** Cierre de una junta con un material flexible.
 
 **Banda perimetral.** Banda que se coloca en el perímetro para absorber movimientos.
+
+**Pasta de agarre.** Producto a base de yeso que adhiere la placa al soporte.
+
+**Eflorescencia.** Depósito de sales en la superficie, indicio de humedad.
+
+**Autoportante.** Trasdosado con estructura propia que no depende del muro para mantenerse en pie.
+
+**Arriostramiento.** Elemento que da estabilidad lateral a la estructura.
+
+**Instalaciones.** Tuberías y cables alojados en la cámara.
+
+**Verticalidad.** Grado en que una pared está a plomo.
+
+**Rehundido.** Zona hundida respecto al plano del muro.
+
+**Rehabilitación.** Obra sobre un edificio existente.
+
+**Tolerancia.** Desviación admisible respecto a lo ideal.
+
+**Puente térmico.** Zona del cerramiento por la que se pierde calor con más facilidad.
+
+**Condensación.** Paso del vapor de agua a líquido al enfriarse.
+
+**Barrera de vapor.** Lámina que limita el paso del vapor de agua hacia la cámara.
+
+**Continuidad.** Ausencia de huecos o interrupciones en el aislamiento.
+
+**Cerramiento.** Elemento que separa el interior del exterior.
+
+**Aislamiento acústico.** Reducción del ruido que pasa de un recinto a otro.
+
+**Acondicionamiento acústico.** Mejora de cómo suena un recinto por dentro.
+
+**Desolidarizar.** Evitar el contacto rígido entre elementos para que no transmitan vibración.
+
+**Reverberación.** Persistencia del sonido en un recinto tras cesar la fuente.
+
+**Rendija.** Abertura estrecha por la que se transmite el sonido.
+
+**Jambeado.** Remate de los laterales de un hueco de ventana o puerta.
+
+**Holgura.** Espacio previsto entre la placa y el suelo o techo.
+
+**Esquina saliente.** Arista que sobresale hacia el interior del local.

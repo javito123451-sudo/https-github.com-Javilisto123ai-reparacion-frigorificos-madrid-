@@ -1,0 +1,2107 @@
+{
+ "title": "Trasdosados",
+ "summary": "Trasdosado directo y autoportante, paredes irregulares, aislamiento térmico y acústico, encuentros.",
+ "lessons": [
+  {
+   "slug": "trasdosado-directo",
+   "title": "Trasdosado directo",
+   "durationMin": 12,
+   "objectives": [
+    "Explicar qué es un trasdosado y para qué se usa.",
+    "Describir el trasdosado directo (placa pegada con pasta de agarre).",
+    "Saber cuándo es adecuado y cuándo no.",
+    "Reconocer las condiciones que debe cumplir el soporte."
+   ],
+   "content": [
+    {
+     "t": "h",
+     "text": "Revestir una pared existente"
+    },
+    {
+     "t": "p",
+     "text": "Un trasdosado es un revestimiento de placa de yeso laminado (PYL) que se coloca delante de un muro existente para mejorar su acabado, ocultar instalaciones o aumentar sus prestaciones. Se distingue del tabique en que no es un elemento independiente: se apoya en la pared que reviste."
+    },
+    {
+     "t": "h",
+     "text": "Cómo funciona el trasdosado directo"
+    },
+    {
+     "t": "p",
+     "text": "En el trasdosado directo la placa se pega al muro mediante pasta de agarre aplicada en puntos o tiras. No lleva perfilería metálica. Es la solución más sencilla y ocupa poco espacio."
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Se aplica la pasta de agarre sobre la cara posterior de la placa o sobre el soporte, según indique el fabricante.",
+      "La placa se presenta, se presiona y se nivela con una regla hasta alinearla con las referencias.",
+      "Se deja el espacio que el sistema indique al suelo y al techo.",
+      "Hay que respetar el tiempo de trabajo y de fraguado de la pasta."
+     ]
+    },
+    {
+     "t": "h",
+     "text": "Cuándo no es adecuado"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Muros muy irregulares, descolgados o con grandes desplomes.",
+      "Soportes húmedos, con eflorescencias o con problemas de humedad no resueltos.",
+      "Soportes pulverulentos, pintados con productos que impidan la adherencia o con restos que no agarren.",
+      "Cuando el proyecto exige cámara para instalaciones o aislamiento."
+     ]
+    },
+    {
+     "t": "warn",
+     "text": "Un soporte con humedad activa no se trasdosa: primero se encuentra y se resuelve el origen. La placa por sí sola no arregla una humedad."
+    },
+    {
+     "t": "note",
+     "text": "Las cifras concretas se toman siempre de la documentación del sistema elegido, del proyecto y de la normativa aplicable; este curso no fija valores."
+    },
+    {
+     "t": "verify",
+     "text": "Borrador pendiente de revisión técnica: contenido didáctico general. Debe ser revisado por un profesional con experiencia y contrastado con la documentación del fabricante, el manual de cada herramienta y la normativa de prevención vigente antes de comercializarse."
+    }
+   ],
+   "glossary": [
+    {
+     "term": "Trasdosado",
+     "def": "Revestimiento de PYL colocado delante de un muro existente."
+    },
+    {
+     "term": "Pasta de agarre",
+     "def": "Producto a base de yeso que adhiere la placa al soporte."
+    },
+    {
+     "term": "Soporte",
+     "def": "Muro o paramento sobre el que se trabaja."
+    },
+    {
+     "term": "Desplome",
+     "def": "Desviación de la vertical de un paramento."
+    },
+    {
+     "term": "Eflorescencia",
+     "def": "Depósito de sales en la superficie, indicio de humedad."
+    }
+   ],
+   "activity": {
+    "title": "Actividad: ¿directo o no?",
+    "instructions": "Relaciona cada situación con la decisión adecuada.",
+    "questions": [
+     {
+      "id": "a1",
+      "type": "match",
+      "prompt": "Relaciona cada situación con la decisión adecuada.",
+      "payload": {
+       "left": [
+        {
+         "id": "l1",
+         "text": "Muro plano y seco"
+        },
+        {
+         "id": "l2",
+         "text": "Muro muy irregular"
+        },
+        {
+         "id": "l3",
+         "text": "Humedad activa"
+        },
+        {
+         "id": "l4",
+         "text": "Soporte pulverulento"
+        }
+       ],
+       "right": [
+        {
+         "id": "r1",
+         "text": "El trasdosado directo es adecuado"
+        },
+        {
+         "id": "r2",
+         "text": "Mejor otra solución (autoportante)"
+        },
+        {
+         "id": "r3",
+         "text": "Resolver primero su origen"
+        },
+        {
+         "id": "r4",
+         "text": "Preparar el soporte antes"
+        }
+       ]
+      },
+      "answer": {
+       "pairs": {
+        "l1": "r1",
+        "l2": "r2",
+        "l3": "r3",
+        "l4": "r4"
+       }
+      },
+      "explanation": "El directo exige un soporte sano y poco irregular.",
+      "topic": "trasdosado-directo"
+     }
+    ]
+   },
+   "quiz": [
+    {
+     "type": "single",
+     "prompt": "Un trasdosado directo se fija al muro con:",
+     "payload": {
+      "options": [
+       {
+        "id": "a",
+        "text": "Pasta de agarre"
+       },
+       {
+        "id": "b",
+        "text": "Montantes"
+       },
+       {
+        "id": "c",
+        "text": "Clavos"
+       },
+       {
+        "id": "d",
+        "text": "Tacos largos"
+       }
+      ]
+     },
+     "answer": {
+      "id": "a"
+     },
+     "explanation": "No lleva perfilería.",
+     "topic": "trasdosado-directo"
+    },
+    {
+     "type": "tf",
+     "prompt": "El trasdosado directo sirve para corregir cualquier humedad.",
+     "payload": {
+      "options": [
+       {
+        "id": "v",
+        "text": "Verdadero"
+       },
+       {
+        "id": "f",
+        "text": "Falso"
+       }
+      ]
+     },
+     "answer": {
+      "id": "f"
+     },
+     "explanation": "La humedad se resuelve en su origen antes de trasdosar.",
+     "topic": "trasdosado-directo"
+    },
+    {
+     "type": "single",
+     "prompt": "¿Cuándo no es adecuado el directo?",
+     "payload": {
+      "options": [
+       {
+        "id": "a",
+        "text": "Muro muy irregular"
+       },
+       {
+        "id": "b",
+        "text": "Muro plano y seco"
+       },
+       {
+        "id": "c",
+        "text": "Muro limpio"
+       },
+       {
+        "id": "d",
+        "text": "Muro firme"
+       }
+      ]
+     },
+     "answer": {
+      "id": "a"
+     },
+     "explanation": "Hace falta otra solución.",
+     "topic": "trasdosado-directo"
+    },
+    {
+     "type": "single",
+     "prompt": "La pasta de agarre debe aplicarse respetando:",
+     "payload": {
+      "options": [
+       {
+        "id": "a",
+        "text": "Su tiempo de trabajo"
+       },
+       {
+        "id": "b",
+        "text": "El color"
+       },
+       {
+        "id": "c",
+        "text": "La moda"
+       },
+       {
+        "id": "d",
+        "text": "Nada"
+       }
+      ]
+     },
+     "answer": {
+      "id": "a"
+     },
+     "explanation": "Tiene un tiempo de uso limitado.",
+     "topic": "trasdosado-directo"
+    },
+    {
+     "type": "single",
+     "prompt": "Las cifras de aplicación se toman de:",
+     "payload": {
+      "options": [
+       {
+        "id": "a",
+        "text": "La documentación del sistema"
+       },
+       {
+        "id": "b",
+        "text": "Este curso"
+       },
+       {
+        "id": "c",
+        "text": "La costumbre"
+       },
+       {
+        "id": "d",
+        "text": "El vecino"
+       }
+      ]
+     },
+     "answer": {
+      "id": "a"
+     },
+     "explanation": "Este curso no fija valores.",
+     "topic": "trasdosado-directo"
+    }
+   ]
+  },
+  {
+   "slug": "trasdosado-autoportante",
+   "title": "Trasdosado autoportante",
+   "durationMin": 12,
+   "objectives": [
+    "Describir el trasdosado autoportante y su estructura.",
+    "Distinguir los elementos que lo componen.",
+    "Entender las ventajas frente al directo.",
+    "Conocer los puntos de fijación a la obra."
+   ],
+   "content": [
+    {
+     "t": "h",
+     "text": "Una estructura propia delante del muro"
+    },
+    {
+     "t": "p",
+     "text": "El trasdosado autoportante lleva una estructura metálica propia (canales y montantes) separada del muro, sobre la que se atornillan las placas. La cámara resultante permite alojar instalaciones y aislamiento."
+    },
+    {
+     "t": "h",
+     "text": "Componentes"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Canales superior e inferior, fijados a techo y suelo.",
+      "Montantes verticales, con la modulación que indique el sistema.",
+      "Elementos de arriostramiento o fijación al muro (según el sistema) para dar estabilidad.",
+      "Aislamiento en la cámara cuando proceda.",
+      "Placas atornilladas a la estructura, con juntas trabadas."
+     ]
+    },
+    {
+     "t": "h",
+     "text": "Ventajas"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Corrige muros irregulares, porque la estructura se alinea con sus propias referencias.",
+      "Permite pasar instalaciones por la cámara.",
+      "Admite aislamiento térmico y acústico.",
+      "Evita problemas de adherencia al soporte."
+     ]
+    },
+    {
+     "t": "h",
+     "text": "Puntos de atención"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Se pierde algo más de espacio útil que con el directo.",
+      "La unión al muro, si el sistema la prevé, debe ser compatible con el soporte.",
+      "Los montantes se aploman y se revisan antes de cerrar."
+     ]
+    },
+    {
+     "t": "note",
+     "text": "Las cifras concretas se toman siempre de la documentación del sistema elegido, del proyecto y de la normativa aplicable; este curso no fija valores."
+    },
+    {
+     "t": "verify",
+     "text": "Borrador pendiente de revisión técnica: contenido didáctico general. Debe ser revisado por un profesional con experiencia y contrastado con la documentación del fabricante, el manual de cada herramienta y la normativa de prevención vigente antes de comercializarse."
+    }
+   ],
+   "glossary": [
+    {
+     "term": "Autoportante",
+     "def": "Trasdosado con estructura propia que no depende del muro para mantenerse en pie."
+    },
+    {
+     "term": "Cámara",
+     "def": "Espacio entre el muro y la placa."
+    },
+    {
+     "term": "Arriostramiento",
+     "def": "Elemento que da estabilidad lateral a la estructura."
+    },
+    {
+     "term": "Modulación",
+     "def": "Separación entre montantes definida por el sistema."
+    },
+    {
+     "term": "Instalaciones",
+     "def": "Tuberías y cables alojados en la cámara."
+    }
+   ],
+   "activity": {
+    "title": "Actividad: ordena el montaje",
+    "instructions": "Ordena los pasos de un trasdosado autoportante.",
+    "questions": [
+     {
+      "id": "a1",
+      "type": "order",
+      "prompt": "Ordena el montaje de un trasdosado autoportante.",
+      "payload": {
+       "items": [
+        {
+         "id": "f5",
+         "text": "Cerrar con placas y tratar juntas"
+        },
+        {
+         "id": "f4",
+         "text": "Alojar instalaciones y aislamiento"
+        },
+        {
+         "id": "f3",
+         "text": "Colocar y aplomar los montantes"
+        },
+        {
+         "id": "f2",
+         "text": "Fijar canales a suelo y techo"
+        },
+        {
+         "id": "f1",
+         "text": "Replantear la línea del trasdosado"
+        }
+       ]
+      },
+      "answer": {
+       "order": [
+        "f1",
+        "f2",
+        "f3",
+        "f4",
+        "f5"
+       ]
+      },
+      "explanation": "Replanteo, canales, montantes, cámara y cierre.",
+      "topic": "trasdosado-autoportante"
+     }
+    ]
+   },
+   "quiz": [
+    {
+     "type": "single",
+     "prompt": "El trasdosado autoportante lleva:",
+     "payload": {
+      "options": [
+       {
+        "id": "a",
+        "text": "Estructura metálica propia"
+       },
+       {
+        "id": "b",
+        "text": "Solo pasta"
+       },
+       {
+        "id": "c",
+        "text": "Solo tornillos al muro"
+       },
+       {
+        "id": "d",
+        "text": "Ladrillo"
+       }
+      ]
+     },
+     "answer": {
+      "id": "a"
+     },
+     "explanation": "Canales y montantes.",
+     "topic": "trasdosado-autoportante"
+    },
+    {
+     "type": "single",
+     "prompt": "Una ventaja frente al directo es:",
+     "payload": {
+      "options": [
+       {
+        "id": "a",
+        "text": "Corrige muros irregulares"
+       },
+       {
+        "id": "b",
+        "text": "Ocupa menos"
+       },
+       {
+        "id": "c",
+        "text": "No necesita placas"
+       },
+       {
+        "id": "d",
+        "text": "No lleva tornillos"
+       }
+      ]
+     },
+     "answer": {
+      "id": "a"
+     },
+     "explanation": "La estructura propia se alinea sola.",
+     "topic": "trasdosado-autoportante"
+    },
+    {
+     "type": "tf",
+     "prompt": "En la cámara no se puede alojar aislamiento.",
+     "payload": {
+      "options": [
+       {
+        "id": "v",
+        "text": "Verdadero"
+       },
+       {
+        "id": "f",
+        "text": "Falso"
+       }
+      ]
+     },
+     "answer": {
+      "id": "f"
+     },
+     "explanation": "Es uno de sus usos.",
+     "topic": "trasdosado-autoportante"
+    },
+    {
+     "type": "single",
+     "prompt": "Antes de cerrar con placas se revisa:",
+     "payload": {
+      "options": [
+       {
+        "id": "a",
+        "text": "La estructura aplomada"
+       },
+       {
+        "id": "b",
+        "text": "El color"
+       },
+       {
+        "id": "c",
+        "text": "La cinta"
+       },
+       {
+        "id": "d",
+        "text": "Nada"
+       }
+      ]
+     },
+     "answer": {
+      "id": "a"
+     },
+     "explanation": "Para corregir a tiempo.",
+     "topic": "trasdosado-autoportante"
+    },
+    {
+     "type": "single",
+     "prompt": "La modulación entre montantes la define:",
+     "payload": {
+      "options": [
+       {
+        "id": "a",
+        "text": "El sistema"
+       },
+       {
+        "id": "b",
+        "text": "El azar"
+       },
+       {
+        "id": "c",
+        "text": "Una regla universal"
+       },
+       {
+        "id": "d",
+        "text": "El color"
+       }
+      ]
+     },
+     "answer": {
+      "id": "a"
+     },
+     "explanation": "Depende del sistema.",
+     "topic": "trasdosado-autoportante"
+    }
+   ]
+  },
+  {
+   "slug": "paredes-irregulares",
+   "title": "Paredes irregulares",
+   "durationMin": 11,
+   "objectives": [
+    "Identificar los defectos habituales de un muro existente.",
+    "Medir y comprobar el estado del soporte antes de elegir solución.",
+    "Elegir entre directo y autoportante según las irregularidades.",
+    "Tratar desplomes, huecos y zonas deterioradas."
+   ],
+   "content": [
+    {
+     "t": "h",
+     "text": "Mirar antes de decidir"
+    },
+    {
+     "t": "p",
+     "text": "En obra de rehabilitación los muros rara vez están planos y a plomo. Conocer su estado determina qué trasdosado conviene y cuánto espacio hay que reservar."
+    },
+    {
+     "t": "h",
+     "text": "Qué se comprueba"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Planeidad: con regla larga o láser, en varias posiciones y alturas.",
+      "Verticalidad: con plomada, nivel o láser.",
+      "Estado del soporte: firmeza, humedad, desconchados, restos de revestimientos.",
+      "Presencia de instalaciones empotradas, pilares, resaltes o rehundidos."
+     ]
+    },
+    {
+     "t": "h",
+     "text": "Elegir la solución"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Irregularidades pequeñas y soporte sano: el directo puede servir si el sistema lo admite.",
+      "Irregularidades notables, desplomes o necesidad de cámara: autoportante.",
+      "Soporte dañado o con humedad: primero reparar o tratar según el origen del problema."
+     ]
+    },
+    {
+     "t": "p",
+     "text": "Las tolerancias admisibles y los límites de cada solución los fija la documentación del sistema; el instalador comprueba que el soporte entra dentro de ellos antes de empezar."
+    },
+    {
+     "t": "warn",
+     "text": "Un soporte con humedad, moho o sales se trata antes de trasdosar. No se tapa un problema para ocultarlo."
+    },
+    {
+     "t": "note",
+     "text": "Las cifras concretas se toman siempre de la documentación del sistema elegido, del proyecto y de la normativa aplicable; este curso no fija valores."
+    },
+    {
+     "t": "verify",
+     "text": "Borrador pendiente de revisión técnica: contenido didáctico general. Debe ser revisado por un profesional con experiencia y contrastado con la documentación del fabricante, el manual de cada herramienta y la normativa de prevención vigente antes de comercializarse."
+    }
+   ],
+   "glossary": [
+    {
+     "term": "Planeidad",
+     "def": "Grado en que una superficie es plana."
+    },
+    {
+     "term": "Verticalidad",
+     "def": "Grado en que una pared está a plomo."
+    },
+    {
+     "term": "Rehundido",
+     "def": "Zona hundida respecto al plano del muro."
+    },
+    {
+     "term": "Rehabilitación",
+     "def": "Obra sobre un edificio existente."
+    },
+    {
+     "term": "Tolerancia",
+     "def": "Desviación admisible respecto a lo ideal."
+    }
+   ],
+   "activity": {
+    "title": "Actividad: ordena la inspección",
+    "instructions": "Ordena los pasos antes de elegir trasdosado.",
+    "questions": [
+     {
+      "id": "a1",
+      "type": "order",
+      "prompt": "Ordena la inspección del muro.",
+      "payload": {
+       "items": [
+        {
+         "id": "f4",
+         "text": "Elegir la solución de trasdosado"
+        },
+        {
+         "id": "f3",
+         "text": "Localizar instalaciones y resaltes"
+        },
+        {
+         "id": "f2",
+         "text": "Medir planeidad y verticalidad"
+        },
+        {
+         "id": "f1",
+         "text": "Comprobar el estado y la humedad del soporte"
+        }
+       ]
+      },
+      "answer": {
+       "order": [
+        "f1",
+        "f2",
+        "f3",
+        "f4"
+       ]
+      },
+      "explanation": "Se inspecciona antes de decidir.",
+      "topic": "paredes-irregulares"
+     }
+    ]
+   },
+   "quiz": [
+    {
+     "type": "single",
+     "prompt": "Para elegir el tipo de trasdosado primero hay que:",
+     "payload": {
+      "options": [
+       {
+        "id": "a",
+        "text": "Inspeccionar el muro"
+       },
+       {
+        "id": "b",
+        "text": "Comprar placas"
+       },
+       {
+        "id": "c",
+        "text": "Pintar"
+       },
+       {
+        "id": "d",
+        "text": "Atornillar"
+       }
+      ]
+     },
+     "answer": {
+      "id": "a"
+     },
+     "explanation": "El estado del soporte condiciona la solución.",
+     "topic": "paredes-irregulares"
+    },
+    {
+     "type": "single",
+     "prompt": "Con desplomes notables suele convenir:",
+     "payload": {
+      "options": [
+       {
+        "id": "a",
+        "text": "Autoportante"
+       },
+       {
+        "id": "b",
+        "text": "Directo siempre"
+       },
+       {
+        "id": "c",
+        "text": "No hacer nada"
+       },
+       {
+        "id": "d",
+        "text": "Solo pasta"
+       }
+      ]
+     },
+     "answer": {
+      "id": "a"
+     },
+     "explanation": "La estructura propia corrige.",
+     "topic": "paredes-irregulares"
+    },
+    {
+     "type": "tf",
+     "prompt": "Se puede trasdosar sobre una pared con moho sin tratar el origen.",
+     "payload": {
+      "options": [
+       {
+        "id": "v",
+        "text": "Verdadero"
+       },
+       {
+        "id": "f",
+        "text": "Falso"
+       }
+      ]
+     },
+     "answer": {
+      "id": "f"
+     },
+     "explanation": "Primero se resuelve la causa.",
+     "topic": "paredes-irregulares"
+    },
+    {
+     "type": "single",
+     "prompt": "La planeidad se comprueba con:",
+     "payload": {
+      "options": [
+       {
+        "id": "a",
+        "text": "Regla larga o láser"
+       },
+       {
+        "id": "b",
+        "text": "Cinta de juntas"
+       },
+       {
+        "id": "c",
+        "text": "Escofina"
+       },
+       {
+        "id": "d",
+        "text": "Granete"
+       }
+      ]
+     },
+     "answer": {
+      "id": "a"
+     },
+     "explanation": "En varias posiciones.",
+     "topic": "paredes-irregulares"
+    },
+    {
+     "type": "single",
+     "prompt": "Las tolerancias admisibles se toman de:",
+     "payload": {
+      "options": [
+       {
+        "id": "a",
+        "text": "La documentación del sistema"
+       },
+       {
+        "id": "b",
+        "text": "Este curso"
+       },
+       {
+        "id": "c",
+        "text": "La costumbre"
+       },
+       {
+        "id": "d",
+        "text": "Una regla única"
+       }
+      ]
+     },
+     "answer": {
+      "id": "a"
+     },
+     "explanation": "No hay valores universales.",
+     "topic": "paredes-irregulares"
+    }
+   ]
+  },
+  {
+   "slug": "aislamiento-termico",
+   "title": "Aislamiento térmico",
+   "durationMin": 11,
+   "objectives": [
+    "Explicar para qué sirve el aislamiento térmico en un trasdosado.",
+    "Entender la continuidad del aislamiento y los puentes térmicos.",
+    "Colocar el material sin huecos ni compresiones.",
+    "Conocer el papel de la barrera de vapor, cuando proceda."
+   ],
+   "content": [
+    {
+     "t": "h",
+     "text": "Reducir pérdidas de calor"
+    },
+    {
+     "t": "p",
+     "text": "Un trasdosado con aislamiento en la cámara mejora el comportamiento térmico de un muro, sobre todo en fachadas y medianerías. La mejora depende del material, de su espesor y de que sea continuo."
+    },
+    {
+     "t": "h",
+     "text": "Buenas prácticas"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Colocar el aislamiento ajustado a la cámara, sin huecos ni zonas sin cubrir.",
+      "No comprimirlo: pierde prestaciones.",
+      "Cuidar la continuidad en encuentros con forjados, pilares y huecos.",
+      "Mantenerlo seco y protegido hasta cerrar.",
+      "Respetar las instrucciones del fabricante."
+     ]
+    },
+    {
+     "t": "h",
+     "text": "Puentes térmicos y humedad"
+    },
+    {
+     "t": "p",
+     "text": "Un puente térmico es una zona por donde el calor escapa con más facilidad, por ejemplo donde el aislamiento es discontinuo. En climas húmedos o en locales con mucho vapor puede formarse condensación en el interior del muro. Si el proyecto prevé barrera de vapor, se coloca según el sistema y sin roturas."
+    },
+    {
+     "t": "warn",
+     "text": "Muchos aislantes irritan piel, ojos y vías respiratorias. Usa guantes, gafas y la protección respiratoria que indique la ficha de seguridad."
+    },
+    {
+     "t": "note",
+     "text": "Las cifras concretas se toman siempre de la documentación del sistema elegido, del proyecto y de la normativa aplicable; este curso no fija valores."
+    },
+    {
+     "t": "verify",
+     "text": "Borrador pendiente de revisión técnica: contenido didáctico general. Debe ser revisado por un profesional con experiencia y contrastado con la documentación del fabricante, el manual de cada herramienta y la normativa de prevención vigente antes de comercializarse."
+    }
+   ],
+   "glossary": [
+    {
+     "term": "Puente térmico",
+     "def": "Zona del cerramiento por la que se pierde calor con más facilidad."
+    },
+    {
+     "term": "Condensación",
+     "def": "Paso del vapor de agua a líquido al enfriarse."
+    },
+    {
+     "term": "Barrera de vapor",
+     "def": "Lámina que limita el paso del vapor de agua hacia la cámara."
+    },
+    {
+     "term": "Continuidad",
+     "def": "Ausencia de huecos o interrupciones en el aislamiento."
+    },
+    {
+     "term": "Cerramiento",
+     "def": "Elemento que separa el interior del exterior."
+    }
+   ],
+   "activity": {
+    "title": "Actividad: aislamiento bien colocado",
+    "instructions": "Relaciona cada defecto con su efecto.",
+    "questions": [
+     {
+      "id": "a1",
+      "type": "match",
+      "prompt": "Relaciona cada defecto con su efecto.",
+      "payload": {
+       "left": [
+        {
+         "id": "l1",
+         "text": "Huecos sin cubrir"
+        },
+        {
+         "id": "l2",
+         "text": "Aislante comprimido"
+        },
+        {
+         "id": "l3",
+         "text": "Aislante mojado"
+        },
+        {
+         "id": "l4",
+         "text": "Barrera de vapor rota"
+        }
+       ],
+       "right": [
+        {
+         "id": "r1",
+         "text": "Puntos de pérdida de calor"
+        },
+        {
+         "id": "r2",
+         "text": "Pierde prestaciones"
+        },
+        {
+         "id": "r3",
+         "text": "Debe protegerse y mantenerse seco"
+        },
+        {
+         "id": "r4",
+         "text": "Riesgo de condensación"
+        }
+       ]
+      },
+      "answer": {
+       "pairs": {
+        "l1": "r1",
+        "l2": "r2",
+        "l3": "r3",
+        "l4": "r4"
+       }
+      },
+      "explanation": "La continuidad es la clave.",
+      "topic": "aislamiento-termico"
+     }
+    ]
+   },
+   "quiz": [
+    {
+     "type": "single",
+     "prompt": "Un puente térmico es:",
+     "payload": {
+      "options": [
+       {
+        "id": "a",
+        "text": "Zona por la que escapa más calor"
+       },
+       {
+        "id": "b",
+        "text": "Un tipo de placa"
+       },
+       {
+        "id": "c",
+        "text": "Una herramienta"
+       },
+       {
+        "id": "d",
+        "text": "Una cinta"
+       }
+      ]
+     },
+     "answer": {
+      "id": "a"
+     },
+     "explanation": "Suele aparecer donde hay discontinuidad.",
+     "topic": "aislamiento-termico"
+    },
+    {
+     "type": "tf",
+     "prompt": "Comprimir el aislamiento no afecta a sus prestaciones.",
+     "payload": {
+      "options": [
+       {
+        "id": "v",
+        "text": "Verdadero"
+       },
+       {
+        "id": "f",
+        "text": "Falso"
+       }
+      ]
+     },
+     "answer": {
+      "id": "f"
+     },
+     "explanation": "Las reduce.",
+     "topic": "aislamiento-termico"
+    },
+    {
+     "type": "single",
+     "prompt": "La continuidad del aislamiento significa:",
+     "payload": {
+      "options": [
+       {
+        "id": "a",
+        "text": "Sin huecos ni interrupciones"
+       },
+       {
+        "id": "b",
+        "text": "Con huecos"
+       },
+       {
+        "id": "c",
+        "text": "Solo en el centro"
+       },
+       {
+        "id": "d",
+        "text": "Sin material"
+       }
+      ]
+     },
+     "answer": {
+      "id": "a"
+     },
+     "explanation": "Se cuida especialmente en los encuentros.",
+     "topic": "aislamiento-termico"
+    },
+    {
+     "type": "single",
+     "prompt": "La barrera de vapor, si existe, se coloca:",
+     "payload": {
+      "options": [
+       {
+        "id": "a",
+        "text": "Según el sistema y sin roturas"
+       },
+       {
+        "id": "b",
+        "text": "Con agujeros"
+       },
+       {
+        "id": "c",
+        "text": "Al azar"
+       },
+       {
+        "id": "d",
+        "text": "Fuera"
+       }
+      ]
+     },
+     "answer": {
+      "id": "a"
+     },
+     "explanation": "Se sigue la documentación.",
+     "topic": "aislamiento-termico"
+    },
+    {
+     "type": "single",
+     "prompt": "El espesor y el material los define:",
+     "payload": {
+      "options": [
+       {
+        "id": "a",
+        "text": "El proyecto y la normativa"
+       },
+       {
+        "id": "b",
+        "text": "El instalador a ojo"
+       },
+       {
+        "id": "c",
+        "text": "Este curso"
+       },
+       {
+        "id": "d",
+        "text": "El color"
+       }
+      ]
+     },
+     "answer": {
+      "id": "a"
+     },
+     "explanation": "No se improvisan.",
+     "topic": "aislamiento-termico"
+    }
+   ]
+  },
+  {
+   "slug": "aislamiento-acustico",
+   "title": "Aislamiento acústico",
+   "durationMin": 11,
+   "objectives": [
+    "Distinguir aislamiento acústico y acondicionamiento acústico.",
+    "Entender el principio masa-muelle-masa.",
+    "Reconocer los fallos que arruinan las prestaciones acústicas.",
+    "Saber que el resultado depende del sistema completo."
+   ],
+   "content": [
+    {
+     "t": "h",
+     "text": "Reducir el ruido que pasa"
+    },
+    {
+     "t": "p",
+     "text": "El aislamiento acústico reduce el ruido que se transmite de un espacio a otro. No debe confundirse con el acondicionamiento, que trata cómo suena un local por dentro (reverberación)."
+    },
+    {
+     "t": "h",
+     "text": "Masa, cámara y absorbente"
+    },
+    {
+     "t": "p",
+     "text": "Un trasdosado acústico funciona como un conjunto de masa (muro y placas), cámara y material absorbente que trabaja de forma coordinada. Cada elemento es necesario: sustituir uno por otro parecido puede cambiar el resultado."
+    },
+    {
+     "t": "h",
+     "text": "Los fallos más habituales"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Huecos o rendijas sin sellar: por ellas pasa el sonido aunque el resto esté perfecto.",
+      "Contactos rígidos entre la estructura y el muro o el forjado cuando el sistema pide desolidarizar.",
+      "Cajas de mecanismos enfrentadas a ambos lados sin tratamiento.",
+      "Aislamiento mal colocado, comprimido o discontinuo.",
+      "Cambiar materiales sin comprobar que el conjunto sigue ensayado."
+     ]
+    },
+    {
+     "t": "p",
+     "text": "Las prestaciones acústicas de un sistema se obtienen en ensayo con una configuración determinada. En obra, la ejecución cuidadosa es lo que permite acercarse a ellas."
+    },
+    {
+     "t": "note",
+     "text": "Las cifras concretas se toman siempre de la documentación del sistema elegido, del proyecto y de la normativa aplicable; este curso no fija valores."
+    },
+    {
+     "t": "verify",
+     "text": "Borrador pendiente de revisión técnica: contenido didáctico general. Debe ser revisado por un profesional con experiencia y contrastado con la documentación del fabricante, el manual de cada herramienta y la normativa de prevención vigente antes de comercializarse."
+    }
+   ],
+   "glossary": [
+    {
+     "term": "Aislamiento acústico",
+     "def": "Reducción del ruido que pasa de un recinto a otro."
+    },
+    {
+     "term": "Acondicionamiento acústico",
+     "def": "Mejora de cómo suena un recinto por dentro."
+    },
+    {
+     "term": "Desolidarizar",
+     "def": "Evitar el contacto rígido entre elementos para que no transmitan vibración."
+    },
+    {
+     "term": "Reverberación",
+     "def": "Persistencia del sonido en un recinto tras cesar la fuente."
+    },
+    {
+     "term": "Rendija",
+     "def": "Abertura estrecha por la que se transmite el sonido."
+    }
+   ],
+   "activity": {
+    "title": "Actividad: fallos acústicos",
+    "instructions": "Relaciona cada fallo con su consecuencia.",
+    "questions": [
+     {
+      "id": "a1",
+      "type": "match",
+      "prompt": "Relaciona cada fallo con su consecuencia.",
+      "payload": {
+       "left": [
+        {
+         "id": "l1",
+         "text": "Rendijas sin sellar"
+        },
+        {
+         "id": "l2",
+         "text": "Contacto rígido sin desolidarizar"
+        },
+        {
+         "id": "l3",
+         "text": "Aislante comprimido"
+        },
+        {
+         "id": "l4",
+         "text": "Sustituir un material por otro parecido"
+        }
+       ],
+       "right": [
+        {
+         "id": "r1",
+         "text": "El sonido pasa por ellas"
+        },
+        {
+         "id": "r2",
+         "text": "Se transmite vibración"
+        },
+        {
+         "id": "r3",
+         "text": "Pierde eficacia"
+        },
+        {
+         "id": "r4",
+         "text": "El conjunto deja de estar ensayado"
+        }
+       ]
+      },
+      "answer": {
+       "pairs": {
+        "l1": "r1",
+        "l2": "r2",
+        "l3": "r3",
+        "l4": "r4"
+       }
+      },
+      "explanation": "En acústica, el detalle ejecutado decide.",
+      "topic": "aislamiento-acustico"
+     }
+    ]
+   },
+   "quiz": [
+    {
+     "type": "single",
+     "prompt": "El aislamiento acústico:",
+     "payload": {
+      "options": [
+       {
+        "id": "a",
+        "text": "Reduce el ruido que pasa entre recintos"
+       },
+       {
+        "id": "b",
+        "text": "Cambia el color"
+       },
+       {
+        "id": "c",
+        "text": "Calienta"
+       },
+       {
+        "id": "d",
+        "text": "Pinta"
+       }
+      ]
+     },
+     "answer": {
+      "id": "a"
+     },
+     "explanation": "No es lo mismo que acondicionar.",
+     "topic": "aislamiento-acustico"
+    },
+    {
+     "type": "tf",
+     "prompt": "Una rendija sin sellar no afecta al resultado acústico.",
+     "payload": {
+      "options": [
+       {
+        "id": "v",
+        "text": "Verdadero"
+       },
+       {
+        "id": "f",
+        "text": "Falso"
+       }
+      ]
+     },
+     "answer": {
+      "id": "f"
+     },
+     "explanation": "Por ella pasa el sonido.",
+     "topic": "aislamiento-acustico"
+    },
+    {
+     "type": "single",
+     "prompt": "Las prestaciones acústicas de un sistema:",
+     "payload": {
+      "options": [
+       {
+        "id": "a",
+        "text": "Se obtienen del conjunto ensayado"
+       },
+       {
+        "id": "b",
+        "text": "Dependen solo de la placa"
+       },
+       {
+        "id": "c",
+        "text": "No existen"
+       },
+       {
+        "id": "d",
+        "text": "Dependen del color"
+       }
+      ]
+     },
+     "answer": {
+      "id": "a"
+     },
+     "explanation": "Son del conjunto.",
+     "topic": "aislamiento-acustico"
+    },
+    {
+     "type": "single",
+     "prompt": "Desolidarizar significa:",
+     "payload": {
+      "options": [
+       {
+        "id": "a",
+        "text": "Evitar contactos rígidos que transmitan vibración"
+       },
+       {
+        "id": "b",
+        "text": "Pegar más"
+       },
+       {
+        "id": "c",
+        "text": "Pintar"
+       },
+       {
+        "id": "d",
+        "text": "Cortar"
+       }
+      ]
+     },
+     "answer": {
+      "id": "a"
+     },
+     "explanation": "Se usan bandas y soluciones del sistema.",
+     "topic": "aislamiento-acustico"
+    },
+    {
+     "type": "single",
+     "prompt": "Los valores de aislamiento exigibles los marca:",
+     "payload": {
+      "options": [
+       {
+        "id": "a",
+        "text": "El proyecto y la normativa"
+       },
+       {
+        "id": "b",
+        "text": "Este curso"
+       },
+       {
+        "id": "c",
+        "text": "El instalador"
+       },
+       {
+        "id": "d",
+        "text": "La moda"
+       }
+      ]
+     },
+     "answer": {
+      "id": "a"
+     },
+     "explanation": "No se inventan cifras.",
+     "topic": "aislamiento-acustico"
+    }
+   ]
+  },
+  {
+   "slug": "encuentros-trasdosado",
+   "title": "Encuentros y remates",
+   "durationMin": 11,
+   "objectives": [
+    "Resolver los encuentros del trasdosado con suelo, techo, esquinas y huecos.",
+    "Tratar la zona de ventanas y puertas.",
+    "Prever el paso de instalaciones.",
+    "Dejar la superficie lista para el tratamiento de juntas."
+   ],
+   "content": [
+    {
+     "t": "h",
+     "text": "Los puntos delicados"
+    },
+    {
+     "t": "p",
+     "text": "Un trasdosado se juzga por sus encuentros: donde llega al suelo, al techo, a otros tabiques, a las ventanas o a las puertas. Ahí se concentran los movimientos y los errores de ejecución."
+    },
+    {
+     "t": "h",
+     "text": "Encuentros habituales"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Suelo y techo: holgura y sellado según el sistema, sin dejar la placa apoyada si no corresponde.",
+      "Esquinas entrantes y salientes: remates y guardavivos indicados.",
+      "Ventanas: se cuida el jambeado o remate del hueco, evitando puentes térmicos y fisuras.",
+      "Puertas: refuerzos y marcos según el sistema.",
+      "Encuentros con otros tabiques o trasdosados: continuidad o juntas según el proyecto."
+     ]
+    },
+    {
+     "t": "h",
+     "text": "Instalaciones"
+    },
+    {
+     "t": "p",
+     "text": "La cámara aloja cables y tuberías. Hay que prever su paso antes de cerrar, proteger los tubos, no debilitar la estructura y mantener la continuidad del aislamiento alrededor de cajas y conductos."
+    },
+    {
+     "t": "h",
+     "text": "Antes de las juntas"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Tornillos a ras y sin cartón roto.",
+      "Superficie plana, sin golpes.",
+      "Remates alineados y limpios."
+     ]
+    },
+    {
+     "t": "note",
+     "text": "Las cifras concretas se toman siempre de la documentación del sistema elegido, del proyecto y de la normativa aplicable; este curso no fija valores."
+    },
+    {
+     "t": "verify",
+     "text": "Borrador pendiente de revisión técnica: contenido didáctico general. Debe ser revisado por un profesional con experiencia y contrastado con la documentación del fabricante, el manual de cada herramienta y la normativa de prevención vigente antes de comercializarse."
+    }
+   ],
+   "glossary": [
+    {
+     "term": "Jambeado",
+     "def": "Remate de los laterales de un hueco de ventana o puerta."
+    },
+    {
+     "term": "Holgura",
+     "def": "Espacio previsto entre la placa y el suelo o techo."
+    },
+    {
+     "term": "Esquina saliente",
+     "def": "Arista que sobresale hacia el interior del local."
+    },
+    {
+     "term": "Cámara",
+     "def": "Espacio entre el muro y la placa."
+    },
+    {
+     "term": "Sellado",
+     "def": "Cierre de una junta con material flexible."
+    }
+   ],
+   "activity": {
+    "title": "Actividad: relaciona encuentro y tratamiento",
+    "instructions": "Une cada encuentro con su cuidado principal.",
+    "questions": [
+     {
+      "id": "a1",
+      "type": "match",
+      "prompt": "Relaciona cada encuentro con su cuidado.",
+      "payload": {
+       "left": [
+        {
+         "id": "l1",
+         "text": "Suelo y techo"
+        },
+        {
+         "id": "l2",
+         "text": "Esquina saliente"
+        },
+        {
+         "id": "l3",
+         "text": "Ventana"
+        },
+        {
+         "id": "l4",
+         "text": "Cámara con instalaciones"
+        }
+       ],
+       "right": [
+        {
+         "id": "r1",
+         "text": "Holgura y sellado según el sistema"
+        },
+        {
+         "id": "r2",
+         "text": "Guardavivos o perfil de remate"
+        },
+        {
+         "id": "r3",
+         "text": "Remate del hueco sin puentes térmicos"
+        },
+        {
+         "id": "r4",
+         "text": "Prever el paso y mantener el aislamiento"
+        }
+       ]
+      },
+      "answer": {
+       "pairs": {
+        "l1": "r1",
+        "l2": "r2",
+        "l3": "r3",
+        "l4": "r4"
+       }
+      },
+      "explanation": "Cada encuentro tiene su detalle.",
+      "topic": "encuentros-trasdosado"
+     }
+    ]
+   },
+   "quiz": [
+    {
+     "type": "single",
+     "prompt": "Los encuentros del trasdosado son delicados porque:",
+     "payload": {
+      "options": [
+       {
+        "id": "a",
+        "text": "Concentran movimientos y errores"
+       },
+       {
+        "id": "b",
+        "text": "Son decorativos"
+       },
+       {
+        "id": "c",
+        "text": "No importan"
+       },
+       {
+        "id": "d",
+        "text": "Son iguales siempre"
+       }
+      ]
+     },
+     "answer": {
+      "id": "a"
+     },
+     "explanation": "Ahí aparecen fisuras y fallos.",
+     "topic": "encuentros-trasdosado"
+    },
+    {
+     "type": "tf",
+     "prompt": "Las instalaciones de la cámara se improvisan después de cerrar.",
+     "payload": {
+      "options": [
+       {
+        "id": "v",
+        "text": "Verdadero"
+       },
+       {
+        "id": "f",
+        "text": "Falso"
+       }
+      ]
+     },
+     "answer": {
+      "id": "f"
+     },
+     "explanation": "Se prevén antes de cerrar.",
+     "topic": "encuentros-trasdosado"
+    },
+    {
+     "type": "single",
+     "prompt": "La esquina saliente se protege con:",
+     "payload": {
+      "options": [
+       {
+        "id": "a",
+        "text": "Guardavivos"
+       },
+       {
+        "id": "b",
+        "text": "Cinta de papel solo"
+       },
+       {
+        "id": "c",
+        "text": "Nada"
+       },
+       {
+        "id": "d",
+        "text": "Escofina"
+       }
+      ]
+     },
+     "answer": {
+      "id": "a"
+     },
+     "explanation": "Protege y alinea.",
+     "topic": "encuentros-trasdosado"
+    },
+    {
+     "type": "single",
+     "prompt": "Antes del tratamiento de juntas se revisa:",
+     "payload": {
+      "options": [
+       {
+        "id": "a",
+        "text": "Tornillos, planeidad y remates"
+       },
+       {
+        "id": "b",
+        "text": "Solo el color"
+       },
+       {
+        "id": "c",
+        "text": "Nada"
+       },
+       {
+        "id": "d",
+        "text": "El techo del vecino"
+       }
+      ]
+     },
+     "answer": {
+      "id": "a"
+     },
+     "explanation": "La superficie debe estar lista.",
+     "topic": "encuentros-trasdosado"
+    },
+    {
+     "type": "single",
+     "prompt": "La holgura al suelo y al techo la indica:",
+     "payload": {
+      "options": [
+       {
+        "id": "a",
+        "text": "El sistema"
+       },
+       {
+        "id": "b",
+        "text": "El azar"
+       },
+       {
+        "id": "c",
+        "text": "Una regla universal"
+       },
+       {
+        "id": "d",
+        "text": "El color"
+       }
+      ]
+     },
+     "answer": {
+      "id": "a"
+     },
+     "explanation": "Se sigue la documentación.",
+     "topic": "encuentros-trasdosado"
+    }
+   ]
+  }
+ ],
+ "finalExam": [
+  {
+   "type": "single",
+   "prompt": "Un trasdosado es:",
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "Un revestimiento de PYL delante de un muro existente"
+     },
+     {
+      "id": "b",
+      "text": "Un tabique independiente"
+     },
+     {
+      "id": "c",
+      "text": "Una herramienta"
+     },
+     {
+      "id": "d",
+      "text": "Una pasta"
+     }
+    ]
+   },
+   "answer": {
+    "id": "a"
+   },
+   "explanation": "Se apoya en el muro que reviste.",
+   "topic": "trasdosado-directo"
+  },
+  {
+   "type": "single",
+   "prompt": "El trasdosado directo se fija con:",
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "Pasta de agarre"
+     },
+     {
+      "id": "b",
+      "text": "Montantes"
+     },
+     {
+      "id": "c",
+      "text": "Clavos"
+     },
+     {
+      "id": "d",
+      "text": "Tacos largos"
+     }
+    ]
+   },
+   "answer": {
+    "id": "a"
+   },
+   "explanation": "No lleva perfilería.",
+   "topic": "trasdosado-directo"
+  },
+  {
+   "type": "tf",
+   "prompt": "El trasdosado directo corrige cualquier irregularidad.",
+   "payload": {
+    "options": [
+     {
+      "id": "v",
+      "text": "Verdadero"
+     },
+     {
+      "id": "f",
+      "text": "Falso"
+     }
+    ]
+   },
+   "answer": {
+    "id": "f"
+   },
+   "explanation": "Exige un soporte poco irregular.",
+   "topic": "trasdosado-directo"
+  },
+  {
+   "type": "single",
+   "prompt": "El autoportante lleva:",
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "Estructura metálica propia"
+     },
+     {
+      "id": "b",
+      "text": "Solo pasta"
+     },
+     {
+      "id": "c",
+      "text": "Ladrillo"
+     },
+     {
+      "id": "d",
+      "text": "Nada"
+     }
+    ]
+   },
+   "answer": {
+    "id": "a"
+   },
+   "explanation": "Canales y montantes.",
+   "topic": "trasdosado-autoportante"
+  },
+  {
+   "type": "order",
+   "prompt": "Ordena el montaje de un autoportante.",
+   "payload": {
+    "items": [
+     {
+      "id": "f5",
+      "text": "Cerrar con placas"
+     },
+     {
+      "id": "f4",
+      "text": "Alojar instalaciones y aislamiento"
+     },
+     {
+      "id": "f3",
+      "text": "Colocar y aplomar montantes"
+     },
+     {
+      "id": "f2",
+      "text": "Fijar canales"
+     },
+     {
+      "id": "f1",
+      "text": "Replantear"
+     }
+    ]
+   },
+   "answer": {
+    "order": [
+     "f1",
+     "f2",
+     "f3",
+     "f4",
+     "f5"
+    ]
+   },
+   "explanation": "Replanteo, canales, montantes, cámara y cierre.",
+   "topic": "trasdosado-autoportante"
+  },
+  {
+   "type": "single",
+   "prompt": "Con un muro muy irregular suele convenir:",
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "Autoportante"
+     },
+     {
+      "id": "b",
+      "text": "Directo"
+     },
+     {
+      "id": "c",
+      "text": "Nada"
+     },
+     {
+      "id": "d",
+      "text": "Solo pintura"
+     }
+    ]
+   },
+   "answer": {
+    "id": "a"
+   },
+   "explanation": "La estructura propia se alinea.",
+   "topic": "paredes-irregulares"
+  },
+  {
+   "type": "tf",
+   "prompt": "Se puede trasdosar sobre moho sin tratar su origen.",
+   "payload": {
+    "options": [
+     {
+      "id": "v",
+      "text": "Verdadero"
+     },
+     {
+      "id": "f",
+      "text": "Falso"
+     }
+    ]
+   },
+   "answer": {
+    "id": "f"
+   },
+   "explanation": "Antes se resuelve la causa.",
+   "topic": "paredes-irregulares"
+  },
+  {
+   "type": "single",
+   "prompt": "Un puente térmico es:",
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "Zona donde escapa más calor"
+     },
+     {
+      "id": "b",
+      "text": "Una placa"
+     },
+     {
+      "id": "c",
+      "text": "Una cinta"
+     },
+     {
+      "id": "d",
+      "text": "Una herramienta"
+     }
+    ]
+   },
+   "answer": {
+    "id": "a"
+   },
+   "explanation": "Suele deberse a discontinuidades.",
+   "topic": "aislamiento-termico"
+  },
+  {
+   "type": "single",
+   "prompt": "La continuidad del aislamiento significa:",
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "Sin huecos ni interrupciones"
+     },
+     {
+      "id": "b",
+      "text": "Con huecos"
+     },
+     {
+      "id": "c",
+      "text": "Solo en el centro"
+     },
+     {
+      "id": "d",
+      "text": "Sin material"
+     }
+    ]
+   },
+   "answer": {
+    "id": "a"
+   },
+   "explanation": "Se cuida en los encuentros.",
+   "topic": "aislamiento-termico"
+  },
+  {
+   "type": "tf",
+   "prompt": "Las rendijas sin sellar no afectan al aislamiento acústico.",
+   "payload": {
+    "options": [
+     {
+      "id": "v",
+      "text": "Verdadero"
+     },
+     {
+      "id": "f",
+      "text": "Falso"
+     }
+    ]
+   },
+   "answer": {
+    "id": "f"
+   },
+   "explanation": "Por ellas pasa el sonido.",
+   "topic": "aislamiento-acustico"
+  },
+  {
+   "type": "match",
+   "prompt": "Relaciona cada fallo acústico con su consecuencia.",
+   "payload": {
+    "left": [
+     {
+      "id": "l1",
+      "text": "Rendijas sin sellar"
+     },
+     {
+      "id": "l2",
+      "text": "Contacto rígido"
+     },
+     {
+      "id": "l3",
+      "text": "Aislante comprimido"
+     },
+     {
+      "id": "l4",
+      "text": "Sustituir materiales"
+     }
+    ],
+    "right": [
+     {
+      "id": "r1",
+      "text": "Pasa el sonido"
+     },
+     {
+      "id": "r2",
+      "text": "Transmite vibración"
+     },
+     {
+      "id": "r3",
+      "text": "Pierde eficacia"
+     },
+     {
+      "id": "r4",
+      "text": "El conjunto deja de estar ensayado"
+     }
+    ]
+   },
+   "answer": {
+    "pairs": {
+     "l1": "r1",
+     "l2": "r2",
+     "l3": "r3",
+     "l4": "r4"
+    }
+   },
+   "explanation": "El detalle ejecutado decide.",
+   "topic": "aislamiento-acustico"
+  },
+  {
+   "type": "single",
+   "prompt": "Las prestaciones acústicas dependen de:",
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "El sistema completo ensayado"
+     },
+     {
+      "id": "b",
+      "text": "Solo la placa"
+     },
+     {
+      "id": "c",
+      "text": "El color"
+     },
+     {
+      "id": "d",
+      "text": "Nada"
+     }
+    ]
+   },
+   "answer": {
+    "id": "a"
+   },
+   "explanation": "Son del conjunto.",
+   "topic": "aislamiento-acustico"
+  },
+  {
+   "type": "single",
+   "prompt": "La esquina saliente se protege con:",
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "Guardavivos"
+     },
+     {
+      "id": "b",
+      "text": "Nada"
+     },
+     {
+      "id": "c",
+      "text": "Escofina"
+     },
+     {
+      "id": "d",
+      "text": "Cinta métrica"
+     }
+    ]
+   },
+   "answer": {
+    "id": "a"
+   },
+   "explanation": "Protege y alinea.",
+   "topic": "encuentros-trasdosado"
+  },
+  {
+   "type": "single",
+   "prompt": "Las instalaciones de la cámara se prevén:",
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "Antes de cerrar"
+     },
+     {
+      "id": "b",
+      "text": "Después de pintar"
+     },
+     {
+      "id": "c",
+      "text": "Nunca"
+     },
+     {
+      "id": "d",
+      "text": "Con la obra entregada"
+     }
+    ]
+   },
+   "answer": {
+    "id": "a"
+   },
+   "explanation": "Después no se puede.",
+   "topic": "encuentros-trasdosado"
+  },
+  {
+   "type": "single",
+   "prompt": "Espesores, resistencias térmicas e índices acústicos se toman de:",
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "text": "La documentación del sistema, el proyecto y la normativa"
+     },
+     {
+      "id": "b",
+      "text": "Este curso"
+     },
+     {
+      "id": "c",
+      "text": "La costumbre"
+     },
+     {
+      "id": "d",
+      "text": "Una regla única"
+     }
+    ]
+   },
+   "answer": {
+    "id": "a"
+   },
+   "explanation": "No hay valores universales.",
+   "topic": "aislamiento-termico"
+  }
+ ]
+}

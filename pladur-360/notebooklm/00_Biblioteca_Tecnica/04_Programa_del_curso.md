@@ -36,7 +36,7 @@ Replanteo, mediciones, estructura, huecos, refuerzos, aislamiento, placas y rema
 8. Colocación de placas
 9. Remates
 
-## Módulo 4 — Trasdosados (proximamente)
+## Módulo 4 — Trasdosados (disponible)
 Trasdosado directo y autoportante, paredes irregulares, aislamiento térmico y acústico, encuentros.
 
 1. Trasdosado directo

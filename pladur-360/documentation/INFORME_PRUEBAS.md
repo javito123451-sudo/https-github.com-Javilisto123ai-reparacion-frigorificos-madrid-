@@ -7,7 +7,7 @@ Fecha de la última ejecución: ver `documentation/RESULTADOS_E2E.md`.
 | Suite | Comando | Resultado |
 |---|---|---|
 | Unitarias (calculadora, corrección) | `npm test` | **13 / 13** |
-| API + servidor real + BD de pruebas | `npm run test:e2e` | **116 / 116** (incluye los módulos 2 y 3: lecciones, examen final y certificado) |
+| API + servidor real + BD de pruebas | `npm run test:e2e` | **119 / 119** (incluye los módulos 2 a 4: lecciones, examen final y certificado) |
 | Interfaz en navegador (registro, laboratorio de montaje, lección) | `npx tsx tests/e2e/ui.ts` | **10 / 10**, sin errores JS |
 | Compilación | `npx tsc --noEmit`, `npx next build` | sin errores |
 | Revisión visual | capturas en `documentation/capturas/` (21), contactos del PDF/PPTX/animación | correcta tras correcciones |
