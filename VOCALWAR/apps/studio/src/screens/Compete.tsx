@@ -46,7 +46,7 @@ function Detail({ comp, onBack }: { comp: any; onBack: () => void }) {
   };
   return (
     <section className="card" data-testid="comp-detail">
-      <header><h2>{MODES[comp.mode]} · {comp.title}</h2><button className="ghost" onClick={onBack} data-testid="comp-back">← Volver</button></header>
+      <header><h2>{comp.mode === 'daily' ? comp.title : `${MODES[comp.mode]} · ${comp.title}`}</h2><button className="ghost" onClick={onBack} data-testid="comp-back">← Volver</button></header>
       <p className="muted">Se puntúa tu afinación respecto a <b>{refLabel(comp.song_ref)}</b>. Sube la toma <b>sin AutoTune</b> (botón «Guardar original» del Studio).</p>
       {mine ? <div className="ok" data-testid="my-score">Tu puntuación: <b>{mine.pitch_score}</b> · puesto #{mine.rank}</div> : (
         <div className="row">

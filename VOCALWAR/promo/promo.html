@@ -1,0 +1,124 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><style>
+*{box-sizing:border-box;margin:0}
+html,body{width:720px;height:1280px;overflow:hidden;background:#07050f;font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:#f1ecff}
+#bg{position:absolute;inset:0}
+.scene{position:absolute;inset:0;opacity:0;will-change:transform,opacity}
+.h1{position:absolute;left:0;right:0;text-align:center;font-weight:900;letter-spacing:2px;line-height:1.05}
+.grad{background:linear-gradient(90deg,#ff3df2,#00f0ff);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 0 18px #ff3df288)}
+.sub{position:absolute;left:0;right:0;text-align:center;color:#b9aee6;font-size:34px;font-weight:500}
+.phone{position:absolute;left:80px;width:560px;height:870px;border-radius:54px;border:6px solid #2a1f55;background:#0a0618;overflow:hidden;box-shadow:0 0 80px #8b5cf666,0 30px 80px #000c}
+.phone img{width:100%;display:block}
+.tag{position:absolute;left:50%;transform:translateX(-50%);padding:14px 34px;border-radius:999px;font-size:40px;font-weight:900;letter-spacing:3px;border:3px solid}
+.caption{position:absolute;left:0;right:0;bottom:30px;text-align:center;font-size:22px;color:#8f84b8}
+.pills{position:absolute;left:0;right:0;display:flex;flex-wrap:wrap;gap:14px;justify-content:center;padding:0 40px}
+.pills span{padding:12px 24px;border-radius:999px;border:2px solid #3b2d7a;background:#150d2e;font-size:28px;font-weight:700}
+canvas#roll{position:absolute;left:40px;width:640px;height:520px;border-radius:26px;background:#0a0618;border:2px solid #2a1f55}
+</style></head><body>
+<canvas id="bg" width="720" height="1280"></canvas>
+
+<div class="scene" id="s0">
+  <div class="h1" style="top:330px;font-size:94px"><span style="color:#f1ecff">VOCAL</span><span class="grad">WAR</span></div>
+  <div class="sub" style="top:520px;font-size:46px;color:#f1ecff;font-weight:800">¿Cantas desafinado?</div>
+  <div class="sub" style="top:600px">Ya no importa.</div>
+</div>
+
+<div class="scene" id="s1">
+  <div class="h1" style="top:70px;font-size:64px">Graba tu voz.<br><span class="grad">Ajusta todo.</span></div>
+  <div class="phone" id="p1" style="top:260px"><img src="assets/shot-studio.png"></div>
+</div>
+
+<div class="scene" id="s2">
+  <div class="tag" id="tagA" style="top:80px;color:#ff3df2;border-color:#ff3df2;box-shadow:0 0 30px #ff3df2aa">ANTES</div>
+  <div class="tag" id="tagB" style="top:80px;color:#00f0ff;border-color:#00f0ff;box-shadow:0 0 30px #00f0ffaa">DESPUÉS</div>
+  <canvas id="roll" style="top:230px"></canvas>
+  <div class="h1" id="statA" style="top:800px;font-size:92px;color:#ff3df2"></div>
+  <div class="sub" id="statS" style="top:930px;font-size:36px"></div>
+  <div class="caption">Voz sintética de demostración · mismo audio, antes y después</div>
+</div>
+
+<div class="scene" id="s3">
+  <div class="h1" style="top:70px;font-size:64px">Compite y<br><span class="grad">puntúa de verdad</span></div>
+  <div class="phone" id="p3" style="top:250px"><img src="assets/shot-compete.png"></div>
+  <div class="sub" style="top:1165px;font-size:30px">Puntuación de afinación calculada en el servidor</div>
+</div>
+
+<div class="scene" id="s4">
+  <div class="h1" style="top:70px;font-size:64px">Comparte en un<br><span class="grad">feed vertical</span></div>
+  <div class="phone" id="p4" style="top:250px"><img src="assets/shot-feed.png"></div>
+  <div class="sub" style="top:1165px;font-size:30px">Vídeo 9:16 listo para TikTok, Reels y Shorts</div>
+</div>
+
+<div class="scene" id="s5">
+  <div class="h1" style="top:70px;font-size:64px">Sube de nivel.<br><span class="grad">Gana logros.</span></div>
+  <div class="phone" id="p5" style="top:250px"><img src="assets/shot-profile.png"></div>
+</div>
+
+<div class="scene" id="s6">
+  <div class="h1" style="top:260px;font-size:94px"><span style="color:#f1ecff">VOCAL</span><span class="grad">WAR</span></div>
+  <div class="sub" style="top:470px;font-size:44px;color:#f1ecff;font-weight:800">Canta. Compite. Sube.</div>
+  <div class="pills" style="top:600px"><span>AutoTune real</span><span>Retos diarios</span><span>Versus 1v1</span><span>Ranking</span><span>Equipos</span></div>
+  <div class="sub" style="top:900px;font-size:40px;color:#00f0ff;font-weight:800;letter-spacing:4px">PRÓXIMAMENTE</div>
+</div>
+
+<script>
+const P = __PITCH__;
+const clamp=(x,a=0,b=1)=>Math.min(b,Math.max(a,x)), ease=x=>1-Math.pow(1-clamp(x),3), inout=x=>{x=clamp(x);return x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2};
+const SC=[[0,2.4],[2.4,4.8],[4.8,14.4],[14.4,19.2],[19.2,24],[24,28],[24,26.4]]; // s0..s6 (s4/s5 se ajustan abajo)
+// Escenas: hook 0-2.4 | studio 2.4-4.8 | antes/después 4.8-14.4 | compite 14.4-18 | feed 18-21.6 | perfil 21.6-24 | cierre 24-26.4
+const T=[[0,2.4],[2.4,4.8],[4.8,14.4],[14.4,18],[18,21.6],[21.6,24],[24,26.4]];
+const S=[...Array(7)].map((_,i)=>document.getElementById('s'+i));
+const bg=document.getElementById('bg').getContext('2d'), roll=document.getElementById('roll'), rg=roll.getContext('2d');
+roll.width=1280; roll.height=1040; // HiDPI interno
+const BEAT=0.6;
+function background(t){
+  const pulse = t>=2.4? Math.exp(-((t%BEAT))*5):0;
+  bg.clearRect(0,0,720,1280);
+  const g=bg.createLinearGradient(0,0,0,1280); g.addColorStop(0,'#14062e'); g.addColorStop(.55,'#07050f'); g.addColorStop(1,'#1d0736'); bg.fillStyle=g; bg.fillRect(0,0,720,1280);
+  const r=bg.createRadialGradient(360,560,30,360,560,520+pulse*120); r.addColorStop(0,`rgba(255,61,242,${.16+pulse*.16})`); r.addColorStop(1,'rgba(255,61,242,0)'); bg.fillStyle=r; bg.fillRect(0,0,720,1280);
+  // cuadrícula de perspectiva neón
+  bg.strokeStyle=`rgba(0,240,255,${.13+pulse*.12})`; bg.lineWidth=2;
+  const hz=900, off=(t*0.55)%1;
+  for(let i=0;i<14;i++){const y=hz+ (Math.pow((i+off)/14,2.2))*(1280-hz); bg.beginPath(); bg.moveTo(0,y); bg.lineTo(720,y); bg.stroke();}
+  for(let i=-10;i<=10;i++){bg.beginPath(); bg.moveTo(360+i*20,hz); bg.lineTo(360+i*150,1280); bg.stroke();}
+}
+function lo_hi(){let mn=99,mx=0;for(const a of [P.input,P.output])for(const v of a)if(v!==null){mn=Math.min(mn,v);mx=Math.max(mx,v)}return[Math.floor(mn)-2,Math.ceil(mx)+2]}
+const [LO,HI]=lo_hi();
+const MASK=[9,11,0,2,4,5,7]; // La menor natural
+function drawRoll(t){
+  const W=1280,H=1040, local=t-P.tDry; const wet=t>=P.tWet; const tt = wet? t-P.tWet : local;
+  rg.clearRect(0,0,W,H);
+  const y=m=>H-((m-LO)/(HI-LO))*H, lane=H/(HI-LO);
+  rg.font='600 26px system-ui'; rg.textBaseline='middle';
+  const names=['C','C#','D','D#','E','F','F#','G','G#','A','A#','B'];
+  for(let m=LO;m<=HI;m++){const on=MASK.includes(((m%12)+12)%12); rg.fillStyle=on?'rgba(139,92,246,.20)':'rgba(255,255,255,.02)'; rg.fillRect(0,y(m+.5),W,lane); if(on){rg.fillStyle='rgba(200,180,255,.6)'; rg.fillText(names[((m%12)+12)%12]+(Math.floor(m/12)-1),14,y(m));}}
+  const dur=4.6, x=s=>70+(s/dur)*(W-100);
+  const n=Math.min(P.input.length, Math.floor(clamp(tt,0,dur)/P.hopSec));
+  // notas objetivo (solo después)
+  if(wet){rg.fillStyle='rgba(0,255,200,.22)'; for(let i=0;i<n;i++){const v=P.target[i]; if(v!==null) rg.fillRect(x(i*P.hopSec),y(v+.5)+2,Math.max(2,x(P.hopSec)-x(0)+1),lane-4);}}
+  const line=(arr,col,w)=>{rg.strokeStyle=col;rg.lineWidth=w;rg.lineCap='round';rg.shadowColor=col;rg.shadowBlur=22;rg.beginPath();let pen=false;for(let i=0;i<n;i++){const v=arr[i]; if(v===null){pen=false;continue}; if(!pen){rg.moveTo(x(i*P.hopSec),y(v));pen=true}else rg.lineTo(x(i*P.hopSec),y(v));}rg.stroke();rg.shadowBlur=0};
+  if(wet){line(P.input,'rgba(255,61,242,.45)',5); line(P.output,'#00f0ff',10);} else line(P.input,'#ff3df2',8);
+  if(tt>=0&&tt<=dur){rg.fillStyle='rgba(255,255,255,.9)';rg.fillRect(x(tt)-2,0,4,H)}
+}
+function setScene(i,t){
+  const [a,b]=T[i], el=S[i]; const fin=ease((t-a)/.45), fout=1-ease((t-(b-.3))/.3);
+  const o = t<a||t>b?0:Math.min(fin,fout); el.style.opacity=o;
+  const k=(t-a);
+  el.style.transform=`translateY(${(1-fin)*40}px) scale(${.97+.03*fin})`;
+  const ph=el.querySelector('.phone'); if(ph){ph.style.transform=`translateY(${Math.sin(t*1.6)*8}px) rotate(${Math.sin(t*.9)*.6}deg)`}
+}
+window.setT=function(t){
+  background(t);
+  for(let i=0;i<7;i++) setScene(i,t);
+  // logo con latido
+  const pulse=t>=2.4?Math.exp(-((t%BEAT))*6):0;
+  S[0].style.filter=`drop-shadow(0 0 ${20+pulse*40}px #ff3df2)`; S[6].style.filter=`drop-shadow(0 0 ${20+pulse*40}px #00f0ff)`;
+  if(t>=4.8&&t<=14.4){
+    drawRoll(t);
+    const wet=t>=P.tWet; document.getElementById('tagA').style.opacity=wet?0:1; document.getElementById('tagB').style.opacity=wet?1:0;
+    const st=document.getElementById('statA'), ss=document.getElementById('statS');
+    const k=clamp((t-(wet?P.tWet:P.tDry))/3.6);
+    const val = wet? 32.5-(32.5-.2)*Math.min(1,k*2.2) : 32.5*Math.min(1,k*2);
+    st.style.color=wet?'#00f0ff':'#ff3df2'; st.textContent=(wet?val:val).toFixed(1)+' ¢'; ss.textContent=wet?'desafinación media · tras AutoTune':'desafinación media · voz original';
+  }
+};
+</script></body></html>

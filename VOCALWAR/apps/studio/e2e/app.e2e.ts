@@ -57,6 +57,7 @@ try {
   await tid(a, 'toast').waitFor();
   ok(/Logro: Primera toma/.test(await tid(a, 'toast').innerText()), `Guardar original en la cuenta desbloquea logro (${(await tid(a, 'toast').innerText()).replace(/\n/g, ' ')})`);
   await tid(a, 'save-wet').click(); await a.waitForTimeout(800);
+  await a.locator('.tune').screenshot({ path: `${OUT}/shot-studio.png` });
 
   // Competir: reto diario
   await tid(a, 'tab-compete').click();
@@ -65,6 +66,7 @@ try {
   await tid(a, 'my-score').waitFor({ timeout: 30000 });
   const sc = await tid(a, 'my-score').innerText();
   console.log('   ', sc.replace(/\n/g, ' '));
+  await a.waitForTimeout(900); await a.screenshot({ path: `${OUT}/shot-compete.png` });
   ok(/puesto #1/.test(sc), 'Reto diario: toma puntuada en el servidor y puesto #1');
   await tid(a, 'comp-back').click();
   // Crear versus y sala en vivo
@@ -122,10 +124,10 @@ try {
   const after = +(await tid(a, 'coins').innerText().then((t) => t.replace(/\D/g, '')));
   ok(after === coins - 100, `Saldo descontado (${coins} → ${after})`);
   ok(await tid(a, 'buy-fx_diamond').isDisabled(), 'Artículo Premium bloqueado en plan gratuito');
-  await tid(a, 'tab-me').click();
+  await tid(a, 'tab-me').click(); await a.waitForTimeout(1200); await a.screenshot({ path: `${OUT}/shot-profile.png` });
   ok(/Nivel \d/.test(await tid(a, 'level').innerText()) && (await tid(a, 'achievements').locator('.ach').count()) >= 3, 'Perfil: nivel y logros desbloqueados');
   await a.screenshot({ path: `${OUT}/profile.png`, fullPage: true });
-  await tid(b, 'tab-feed').click(); await b.screenshot({ path: `${OUT}/feed.png` });
+  await tid(b, 'tab-feed').click(); await b.waitForTimeout(900); await b.screenshot({ path: `${OUT}/shot-feed.png` });
   await tid(a, 'tab-compete').click(); await a.screenshot({ path: `${OUT}/compete.png`, fullPage: true });
   await tid(a, 'logout').count();
   await tid(a, 'tab-me').click(); await tid(a, 'logout').click();

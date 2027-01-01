@@ -15,7 +15,7 @@ const uname = 'u' + Date.now().toString(36);
 beforeAll(async () => {
   await pool.query('DROP SCHEMA public CASCADE; CREATE SCHEMA public;');
   const applied = await migrate(pool);
-  expect(applied.length).toBe(5);
+  expect(applied.length).toBe(6);
   app = await buildApp({ pool, storage: new LocalStorage(mkdtempSync(join(tmpdir(), 'vw-'))), jwtSecret: 'test', rateLimitMax: 1000 });
 });
 afterAll(async () => { await app.close(); await pool.end(); });

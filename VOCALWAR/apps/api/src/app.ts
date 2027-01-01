@@ -12,6 +12,7 @@ import { competitionRoutes } from './routes/competition';
 import { gameRoutes } from './routes/game';
 import { realtimeRoutes } from './routes/realtime';
 import { videoRoutes } from './routes/video';
+import { tournamentRoutes } from './routes/tournaments';
 import { awardXp, unlock } from './gamification';
 
 const ALLOWED_MIME = new Set(['audio/wav', 'audio/x-wav', 'audio/mpeg', 'audio/mp4', 'audio/webm', 'audio/ogg']);
@@ -105,5 +106,6 @@ export async function buildApp(opts: { pool: Pool; storage: Storage; jwtSecret: 
   await app.register(gameRoutes, { pool });
   await app.register(realtimeRoutes);
   await app.register(videoRoutes);
+  await app.register(tournamentRoutes, { pool, storage });
   return app;
 }
