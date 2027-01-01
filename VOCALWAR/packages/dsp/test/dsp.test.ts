@@ -171,3 +171,15 @@ describe('Cadena completa y exportación WAV', () => {
     expect(Math.abs(back.channels[0][20000] - r.left[20000])).toBeLessThan(1e-3);
   });
 });
+
+import { mixTracks } from '../src';
+describe('Mezcla con pista de fondo', () => {
+  it('suma con ganancia, alarga a la pista más larga y no satura', () => {
+    const v = { left: new Float32Array(100).fill(0.5), right: new Float32Array(100).fill(0.5) };
+    const m = mixTracks(v, [new Float32Array(200).fill(0.2)], 0.5);
+    expect(m.left.length).toBe(200);
+    expect(m.left[10]).toBeCloseTo(0.6); expect(m.left[150]).toBeCloseTo(0.1);
+    const loud = mixTracks(v, [new Float32Array(100).fill(1)], 1);
+    expect(Math.max(...loud.left)).toBeLessThanOrEqual(0.98 + 1e-6);
+  });
+});

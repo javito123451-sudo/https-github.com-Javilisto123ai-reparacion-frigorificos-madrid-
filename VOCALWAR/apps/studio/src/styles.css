@@ -58,3 +58,5 @@ input[type=range]::-moz-range-thumb{width:22px;height:22px;border:0;border-radiu
 .muted{display:block;margin-top:10px;color:var(--mut)}
 @media(min-width:760px){.app{grid-template-columns:1fr 1fr}.top,.capture,.tune{grid-column:1/-1}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+
+.backing{margin-top:12px}.backing .slider{margin-top:10px}.check{display:flex;gap:8px;align-items:center;margin-top:12px;font-size:13px;color:var(--mut)}.share{width:100%;margin-top:10px}

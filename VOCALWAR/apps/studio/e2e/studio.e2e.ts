@@ -82,6 +82,16 @@ try {
   ok(/Procesada/.test(await page.getByTestId('play-wet').innerText()) && (await page.getByTestId('play-wet').innerText()).includes('■'), 'Reproduce el resultado (botón en modo stop)');
   await page.getByTestId('play-wet').click();
 
+  // Pista de fondo: 14 s de acorde; se mezcla al exportar solo si la casilla está marcada
+  const bk = Float32Array.from({ length: 14 * SR }, (_, i) => 0.2 * (Math.sin((2 * Math.PI * 130.8 * i) / SR) + Math.sin((2 * Math.PI * 196 * i) / SR)));
+  writeFileSync(`${OUT}/backing.wav`, encodeWav([bk], SR, 16));
+  await page.getByTestId('backing-file').setInputFiles(`${OUT}/backing.wav`);
+  await page.getByTestId('with-backing').waitFor();
+  const withB = decodeWav(new Uint8Array(readFileSync(await exp('export16'))));
+  await page.getByTestId('with-backing').uncheck();
+  const noB = decodeWav(new Uint8Array(readFileSync(await exp('export16'))));
+  ok(withB.channels[0].length >= 14 * withB.sampleRate - 5 && noB.channels[0].length < 12 * noB.sampleRate, `Pista de fondo se mezcla solo si está marcada (${(withB.channels[0].length / withB.sampleRate).toFixed(1)} s vs ${(noB.channels[0].length / noB.sampleRate).toFixed(1)} s)`);
+
   // Detección de tonalidad (botón real)
   const det = page.getByTestId('detect-key');
   ok(await det.isEnabled(), `Botón de detección de tonalidad activo: "${await det.innerText()}"`);

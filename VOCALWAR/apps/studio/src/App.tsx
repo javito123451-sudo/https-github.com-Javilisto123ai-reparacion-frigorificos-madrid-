@@ -1,6 +1,6 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import {
-  DEFAULT_SETTINGS, NOTE_NAMES, SCALES, ScaleName, VocalSettings, encodeWav, detectPitch, hzToMidi, midiName,
+  DEFAULT_SETTINGS, mixTracks, NOTE_NAMES, SCALES, ScaleName, VocalSettings, encodeWav, detectPitch, hzToMidi, midiName,
 } from '@vocalwar/dsp';
 import { MicRecorder, Take, decodeFile } from './audio/recorder';
 import { Player } from './audio/player';
@@ -34,6 +34,11 @@ export function App() {
   const [playing, setPlaying] = useState<View | null>(null);
   const [voicedRatio, setVoicedRatio] = useState<number | null>(null);
   const [preset, setPreset] = useState('');
+  const [backing, setBacking] = useState<{ ch: Float32Array[]; name: string } | null>(null);
+  const [backVol, setBackVol] = useState(0.7);
+  const [syncMs, setSyncMs] = useState(0);
+  const [withBacking, setWithBacking] = useState(true);
+  const backPlayer = useRef<Player | null>(null);
 
   const at = settings.autotune;
   const patchAT = (p: Partial<typeof at>) => { setPreset(''); setSettings((s) => ({ ...s, autotune: { ...s.autotune, ...p } })); };
@@ -81,9 +86,12 @@ export function App() {
   const toggleRec = async () => {
     setError('');
     if (recording) {
+      backPlayer.current?.stop();
       const t = recRef.current!.stop(); recRef.current = null; setRecording(false); setLevel(0); setLiveNote('—');
       if (t.pcm.length < t.sampleRate * 0.3) { setError('Grabación demasiado corta.'); return; }
-      loadTake(t); return;
+      // Compensa la latencia de ida y vuelta: la voz llega tarde respecto a la pista
+      const skip = Math.round((syncMs / 1000) * t.sampleRate);
+      loadTake(backing && skip > 0 && skip < t.pcm.length ? { pcm: t.pcm.slice(skip), sampleRate: t.sampleRate } : t); return;
     }
     try {
       const ctx = getCtx(); await ctx.resume();
@@ -101,6 +109,7 @@ export function App() {
           setLiveNote(`${midiName(m)} ${c >= 0 ? '+' : ''}${c}¢`);
         } else setLiveNote('—');
       });
+      if (backing) backPlayer.current!.play(backing.ch.map((c) => c.map((v) => v * backVol)), ctx.sampleRate, 0);
       recRef.current = rec; setRecording(true); setRecSecs(0); setStatus('Grabando… pulsa de nuevo para parar.');
     } catch (e) {
       const err = e as Error;
@@ -115,23 +124,42 @@ export function App() {
   };
 
   // Reproducción
-  useEffect(() => { playerRef.current = new Player(getCtx()); return () => playerRef.current?.stop(); }, []);
+  useEffect(() => {
+    const c = getCtx(); playerRef.current = new Player(c); backPlayer.current = new Player(c);
+    setSyncMs(Math.round(((c.baseLatency || 0) + ((c as any).outputLatency || 0)) * 1000));
+    return () => { playerRef.current?.stop(); backPlayer.current?.stop(); };
+  }, []);
+  const onBacking = async (f: File | undefined) => {
+    if (!f) return;
+    try {
+      const buf = await getCtx().decodeAudioData(await f.arrayBuffer());
+      setBacking({ ch: Array.from({ length: Math.min(2, buf.numberOfChannels) }, (_, i) => buf.getChannelData(i).slice()), name: f.name });
+    } catch { setError('No se pudo leer la pista de fondo.'); }
+  };
+  const mixed = useCallback((l: Float32Array, r: Float32Array, on: boolean) => on && backing ? mixTracks({ left: l, right: r }, backing.ch, backVol) : { left: l, right: r }, [backing, backVol]);
   const duration = take ? take.pcm.length / take.sampleRate : 0;
   const play = (v: View, from = 0) => {
     const p = playerRef.current!;
-    if (v === 'dry' && take) p.play([take.pcm], take.sampleRate, from);
-    else if (v === 'wet' && rendered) p.play([rendered.left, rendered.right], rendered.sampleRate, from);
+    if (v === 'dry' && take) { const m = mixed(take.pcm, take.pcm, true); p.play([m.left, m.right], take.sampleRate, from); }
+    else if (v === 'wet' && rendered) { const m = mixed(rendered.left, rendered.right, true); p.play([m.left, m.right], rendered.sampleRate, from); }
     else return;
     p.onEnded = () => setPlaying(null);
     setPlaying(v);
   };
   const stop = () => { playerRef.current?.stop(); setPlaying(null); };
+  const wavBytes = (bits: 16 | 24) => { const m = mixed(rendered!.left, rendered!.right, withBacking); return encodeWav([m.left, m.right], rendered!.sampleRate, bits); };
+  const canShare = typeof navigator !== 'undefined' && !!navigator.canShare && navigator.canShare({ files: [new File([new Uint8Array(4)], 'x.wav', { type: 'audio/wav' })] });
+  const share = async () => {
+    if (!rendered) return;
+    try { await navigator.share({ files: [new File([wavBytes(16) as BlobPart], 'vocalwar.wav', { type: 'audio/wav' })], title: 'Mi VOCALWAR', text: 'Mi interpretación en VOCALWAR' }); }
+    catch (e) { if ((e as Error).name !== 'AbortError') setError('No se pudo abrir el menú de compartir.'); }
+  };
   const getPos = useCallback(() => playerRef.current?.position ?? 0, []);
 
   // Exportar
   const exportWav = (bits: 16 | 24) => {
     if (!rendered) return;
-    const bytes = encodeWav([rendered.left, rendered.right], rendered.sampleRate, bits);
+    const bytes = wavBytes(bits);
     const url = URL.createObjectURL(new Blob([bytes as BlobPart], { type: 'audio/wav' }));
     const a = document.createElement('a');
     a.href = url; a.download = `vocalwar-${new Date().toISOString().slice(0, 19).replace(/[:T]/g, '-')}-${bits}bit.wav`;
@@ -164,6 +192,18 @@ export function App() {
           Importar audio
           <input type="file" accept="audio/*" data-testid="file" onChange={(e) => onFile(e.target.files?.[0])} hidden />
         </label>
+        <div className="backing">
+          <label className="ghost file" title="Reproduce una pista mientras cantas. Usa auriculares.">
+            {backing ? `Pista: ${backing.name}` : 'Pista de fondo (usa auriculares)'}
+            <input type="file" accept="audio/*" data-testid="backing-file" onChange={(e) => onBacking(e.target.files?.[0])} hidden />
+          </label>
+          {backing && <>
+            <Slider id="back-vol" label="Volumen de la pista" value={backVol} min={0} max={1} step={0.01} fmt={(v) => `${Math.round(v * 100)}%`} onChange={setBackVol} />
+            <Slider id="sync" label="Sincronía voz/pista" value={syncMs} min={0} max={400} step={5} fmt={(v) => `${v} ms`} onChange={setSyncMs}
+              hint="Compensa la latencia del dispositivo. Si la voz suena tarde, súbelo antes de grabar." />
+            <button className="ghost" data-testid="backing-remove" onClick={() => setBacking(null)}>Quitar pista</button>
+          </>}
+        </div>
         {error && <div className="error" role="alert" data-testid="error">{error}</div>}
       </Card>
 
@@ -250,6 +290,8 @@ export function App() {
           <button data-testid="export16" className="primary" disabled={!rendered || busy} onClick={() => exportWav(16)}>WAV 16 bit</button>
           <button data-testid="export24" disabled={!rendered || busy} onClick={() => exportWav(24)}>WAV 24 bit</button>
         </div>
+        {backing && <label className="check"><input type="checkbox" data-testid="with-backing" checked={withBacking} onChange={(e) => setWithBacking(e.target.checked)} /> Incluir la pista de fondo en el archivo</label>}
+        {canShare && <button data-testid="share" className="share" disabled={!rendered || busy} onClick={share}>Compartir…</button>}
         {voicedRatio !== null && <small className="muted">Voz detectada en el {(voicedRatio * 100).toFixed(0)}% de la toma.</small>}
       </Card>
     </div>

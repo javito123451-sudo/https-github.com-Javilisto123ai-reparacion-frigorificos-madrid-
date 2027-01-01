@@ -39,3 +39,15 @@ export function renderVocal(input: Float32Array, sampleRate: number, s: VocalSet
   const peak = limit([wet.left, wet.right], Math.pow(10, s.gainDb / 20));
   return { left: wet.left, right: wet.right, sampleRate, analysis, peak };
 }
+
+/** Mezcla voz procesada (estéreo) con una pista de fondo. `offsetSamples` retrasa la pista respecto a la voz (≥0). */
+export function mixTracks(vocal: { left: Float32Array; right: Float32Array }, backing: Float32Array[], backingGain: number): { left: Float32Array; right: Float32Array } {
+  const len = Math.max(vocal.left.length, backing[0]?.length ?? 0);
+  const L = new Float32Array(len), R = new Float32Array(len);
+  L.set(vocal.left); R.set(vocal.right);
+  const bl = backing[0], br = backing[1] ?? backing[0];
+  if (bl) for (let i = 0; i < bl.length; i++) { L[i] += bl[i] * backingGain; R[i] += br[i] * backingGain; }
+  let peak = 0; for (let i = 0; i < len; i++) peak = Math.max(peak, Math.abs(L[i]), Math.abs(R[i]));
+  if (peak > 0.98) { const g = 0.98 / peak; for (let i = 0; i < len; i++) { L[i] *= g; R[i] *= g; } }
+  return { left: L, right: R };
+}
