@@ -3,7 +3,7 @@ import { mkdtempSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import WebSocket from 'ws';
-import { encodeWav, synthVoice, levelFor } from '@vocalwar/dsp';
+import { encodeWav, synthVoice } from '@vocalwar/dsp';
 import { buildApp } from '../src/app';
 import { createPool } from '../src/db';
 import { migrate } from '../src/migrate';
@@ -33,7 +33,7 @@ beforeAll(async () => {
 afterAll(async () => { await app.close(); await pool.end(); });
 
 describe('gamificación', () => {
-  it('niveles crecientes', () => { expect(lf(0)).toBe(1); expect(lf(100)).toBe(2); expect(lf(400)).toBe(3); expect(lf(1600)).toBe(5); expect(levelFor).toBeUndefined; });
+  it('niveles crecientes', () => { expect(lf(0)).toBe(1); expect(lf(100)).toBe(2); expect(lf(400)).toBe(3); expect(lf(1600)).toBe(5); });
 });
 
 describe('competición + puntuación + gamificación + tienda', () => {

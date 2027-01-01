@@ -8,6 +8,7 @@ import { Card, Slider, Switch } from '../components/Controls';
 import { PitchData, PitchView } from '../components/PitchView';
 import { PRESETS } from '../presets';
 import { api } from '../api';
+import { pickVideoMime, renderVideo, VideoResult } from '../video/render';
 import { announce, useSession } from '../session';
 
 type Rendered = { left: Float32Array; right: Float32Array; sampleRate: number; peak: number; analysis: PitchData | null };
@@ -42,6 +43,9 @@ export function Studio({ effect, onEffectApplied }: { effect: any | null; onEffe
   const [syncMs, setSyncMs] = useState(0);
   const [withBacking, setWithBacking] = useState(true);
   const backPlayer = useRef<Player | null>(null);
+  const [video, setVideo] = useState<(VideoResult & { url: string }) | null>(null);
+  const [videoProg, setVideoProg] = useState<number | null>(null);
+  const abortRef = useRef<AbortController | null>(null);
 
   const at = settings.autotune;
   const patchAT = (p: Partial<typeof at>) => { setPreset(''); setSettings((s) => ({ ...s, autotune: { ...s.autotune, ...p } })); };
@@ -191,6 +195,47 @@ export function Studio({ effect, onEffectApplied }: { effect: any | null; onEffe
       setStatus(kind === 'dry' ? 'Original guardada: ya puedes usarla en competiciones.' : 'Toma guardada: publícala desde tu perfil.');
     } catch (e) { setError((e as Error).message); }
   };
+  const makeVideo = async () => {
+    if (!rendered) return;
+    setError(''); setVideoProg(0); if (video) URL.revokeObjectURL(video.url); setVideo(null);
+    playerRef.current?.stop(); setPlaying(null);
+    abortRef.current = new AbortController();
+    try {
+      const m = mixed(rendered.left, rendered.right, withBacking);
+      const r = await renderVideo({ ctx: getCtx(), channels: [m.left, m.right], sampleRate: rendered.sampleRate, analysis: settings.autotuneEnabled ? rendered.analysis : null,
+        title: 'Mi interpretación', username: user?.username ?? 'invitado', onProgress: setVideoProg, signal: abortRef.current.signal });
+      setVideo({ ...r, url: URL.createObjectURL(r.blob) });
+      setStatus(`Vídeo listo (${r.ext.toUpperCase()}, ${(r.blob.size / 1048576).toFixed(1)} MB).`);
+    } catch (e) { if ((e as Error).message !== 'Cancelado') setError((e as Error).message); }
+    finally { setVideoProg(null); abortRef.current = null; }
+  };
+  /** Los vídeos WebM se convierten en el servidor a MP4 (requerido por TikTok/Instagram/Shorts). */
+  const toMp4 = async (): Promise<Blob> => {
+    if (!video || video.ext === 'mp4') return video!.blob;
+    if (!user) throw new Error('Inicia sesión para convertir a MP4 (tu navegador solo genera WebM).');
+    const f = new FormData(); f.append('file', new File([video.blob], 'v.webm', { type: 'video/webm' }));
+    const { getToken } = await import('../api');
+    const res = await fetch(`${(import.meta.env.VITE_API_URL as string | undefined) ?? ''}/api/tools/to-mp4`, { method: 'POST', headers: { authorization: `Bearer ${getToken()}` }, body: f });
+    if (!res.ok) throw new Error((await res.json().catch(() => ({}))).error ?? 'No se pudo convertir a MP4');
+    return res.blob();
+  };
+  const downloadVideo = async (mp4: boolean) => {
+    try {
+      setStatus('Preparando archivo…');
+      const blob = mp4 ? await toMp4() : video!.blob;
+      const ext = mp4 ? 'mp4' : video!.ext, url = URL.createObjectURL(blob);
+      const a = document.createElement('a'); a.href = url; a.download = `vocalwar-video.${ext}`; document.body.appendChild(a); a.click(); a.remove();
+      setTimeout(() => URL.revokeObjectURL(url), 5000); setStatus(`Vídeo ${ext.toUpperCase()} descargado.`);
+    } catch (e) { setError((e as Error).message); }
+  };
+  const shareVideo = async () => {
+    try {
+      const blob = await toMp4();
+      const file = new File([blob], `vocalwar.${blob.type.includes('mp4') ? 'mp4' : 'webm'}`, { type: blob.type });
+      if (!navigator.canShare?.({ files: [file] })) { setError('Tu dispositivo no permite compartir este archivo: descárgalo y súbelo a la app.'); return; }
+      await navigator.share({ files: [file], title: 'Mi VOCALWAR' });
+    } catch (e) { if ((e as Error).name !== 'AbortError') setError((e as Error).message); }
+  };
   const pitchData = useMemo(() => (settings.autotuneEnabled ? rendered?.analysis ?? null : null), [rendered, settings.autotuneEnabled]);
   const busyLabel = busy ? 'Procesando…' : rendered ? 'Listo' : '';
 
@@ -316,6 +361,23 @@ export function Studio({ effect, onEffectApplied }: { effect: any | null; onEffe
           <button data-testid="save-wet" disabled={!rendered || busy} onClick={() => saveToAccount('wet')}>☁ Guardar procesada</button>
         </div>
         {!user && <small className="muted">Inicia sesión en «Perfil» para guardar en tu cuenta.</small>}
+        <div className="videobox" data-testid="videobox">
+          {videoProg === null
+            ? <button data-testid="make-video" disabled={!rendered || busy || !pickVideoMime()} onClick={makeVideo}>🎬 Crear vídeo vertical (9:16)</button>
+            : <div className="vprog"><div className="xpbar"><i style={{ width: `${videoProg * 100}%` }} /></div>
+                <small className="muted" data-testid="video-progress">Grabando vídeo en tiempo real… {Math.round(videoProg * 100)}%</small>
+                <button className="ghost" onClick={() => abortRef.current?.abort()}>Cancelar</button></div>}
+          {!pickVideoMime() && <small className="muted">Este navegador no puede generar vídeo.</small>}
+          {video && (<div className="vresult">
+            <video data-testid="video-preview" src={video.url} controls playsInline />
+            <div className="export-row">
+              <button className="primary" data-testid="video-dl-mp4" onClick={() => downloadVideo(true)}>Descargar MP4</button>
+              {video.ext === 'webm' && <button data-testid="video-dl-webm" onClick={() => downloadVideo(false)}>Descargar WebM</button>}
+            </div>
+            <button className="full" data-testid="video-share" onClick={shareVideo}>Compartir vídeo…</button>
+            <small className="muted">Para TikTok, Instagram Reels, YouTube Shorts o Facebook: descarga el MP4 y súbelo, o usa «Compartir» y elige la app.{video.ext === 'webm' ? ' El MP4 se convierte en el servidor.' : ''}</small>
+          </div>)}
+        </div>
         {canShare && <button data-testid="share" className="share" disabled={!rendered || busy} onClick={share}>Compartir…</button>}
         {voicedRatio !== null && <small className="muted">Voz detectada en el {(voicedRatio * 100).toFixed(0)}% de la toma.</small>}
       </Card>

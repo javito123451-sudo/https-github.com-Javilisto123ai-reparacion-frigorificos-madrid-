@@ -1,6 +1,6 @@
 /** E2E real: Chromium headless con micrófono falso (WAV desafinado) -> grabar -> AutoTune -> exportar -> medir. */
 import { chromium } from 'playwright';
-import { spawn } from 'node:child_process';
+import { spawn, execFileSync } from 'node:child_process';
 import { writeFileSync, readFileSync, mkdirSync } from 'node:fs';
 import { synthVoice, encodeWav, decodeWav, detectPitch, hzToMidi } from '@vocalwar/dsp';
 
@@ -92,6 +92,26 @@ try {
   await page.getByTestId('with-backing').uncheck();
   const noB = decodeWav(new Uint8Array(readFileSync(await exp('export16'))));
   ok(withB.channels[0].length >= 14 * withB.sampleRate - 5 && noB.channels[0].length < 12 * noB.sampleRate, `Pista de fondo se mezcla solo si está marcada (${(withB.channels[0].length / withB.sampleRate).toFixed(1)} s vs ${(noB.channels[0].length / noB.sampleRate).toFixed(1)} s)`);
+
+  // Vídeo vertical 9:16 generado en el navegador
+  await page.getByTestId('with-backing').check();
+  await page.getByTestId('backing-remove').click();
+  await page.waitForFunction(() => document.querySelector('[data-testid=busy]')!.textContent === 'Listo', null, { timeout: 30000 });
+  await page.getByTestId('make-video').click();
+  await page.getByTestId('video-progress').waitFor();
+  await page.getByTestId('video-preview').waitFor({ timeout: 60000 });
+  const [vdl] = await Promise.all([page.waitForEvent('download'), page.getByTestId('video-dl-webm').or(page.getByTestId('video-dl-mp4')).first().click()]);
+  const vpath = `${OUT}/${vdl.suggestedFilename()}`; await vdl.saveAs(vpath);
+  const probe = JSON.parse(execFileSync('ffprobe', ['-v', 'error', '-show_streams', '-show_format', '-of', 'json', vpath]).toString());
+  const vs = probe.streams.find((x: any) => x.codec_type === 'video'), as = probe.streams.find((x: any) => x.codec_type === 'audio');
+  const secs = +probe.format.duration;
+  console.log(`   vídeo: ${vs.codec_name} ${vs.width}x${vs.height}, audio ${as?.codec_name}, ${secs.toFixed(1)} s, ${(+probe.format.size / 1024).toFixed(0)} KB`);
+  ok(vs.width === 720 && vs.height === 1280 && !!as, 'Vídeo 9:16 (720x1280) con pista de audio');
+  ok(secs > 8 && secs < 12, 'Duración del vídeo = duración del audio con efectos');
+  // El fotograma no es negro: extraemos uno a mitad del vídeo y medimos su brillo
+  execFileSync('ffmpeg', ['-y', '-v', 'error', '-ss', '3', '-i', vpath, '-frames:v', '1', `${OUT}/frame.png`]);
+  const lum = +execFileSync('ffmpeg', ['-v', 'error', '-i', `${OUT}/frame.png`, '-vf', 'scale=1:1,format=gray', '-f', 'rawvideo', '-'], { encoding: 'buffer' })[0];
+  ok(lum > 8, `El fotograma tiene contenido visual (luminancia ${lum})`);
 
   // Detección de tonalidad (botón real)
   const det = page.getByTestId('detect-key');
