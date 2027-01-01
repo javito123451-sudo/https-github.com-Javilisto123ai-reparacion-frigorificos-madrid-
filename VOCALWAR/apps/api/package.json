@@ -1,0 +1,6 @@
+{
+  "name": "@vocalwar/api", "version": "0.1.0", "private": true, "type": "module",
+  "scripts": { "dev": "tsx watch src/server.ts", "start": "tsx src/server.ts", "migrate": "tsx src/migrate.ts", "test": "vitest run" },
+  "dependencies": { "fastify": "^5.0.0", "@fastify/jwt": "^9.0.0", "@fastify/multipart": "^9.0.0", "@fastify/cors": "^10.0.0", "@fastify/rate-limit": "^10.0.0", "pg": "^8.13.0", "bcryptjs": "^2.4.3", "zod": "^3.23.0", "@fastify/websocket": "^11.0.0", "ws": "^8.18.0", "@vocalwar/dsp": "*" },
+  "devDependencies": { "@types/ws": "^8.5.0", "@types/pg": "^8.11.0", "@types/bcryptjs": "^2.4.6", "typescript": "^5.6.0", "vitest": "^2.1.0", "tsx": "^4.19.0" }
+}

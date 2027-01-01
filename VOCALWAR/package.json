@@ -1,0 +1,13 @@
+{
+  "name": "vocalwar",
+  "private": true,
+  "version": "0.1.0",
+  "workspaces": ["packages/*", "apps/*"],
+  "scripts": {
+    "test": "npm run test -w @vocalwar/dsp && npm run test -w @vocalwar/api",
+    "test:dsp": "npm run test -w @vocalwar/dsp",
+    "dev:studio": "npm run dev -w @vocalwar/studio",
+    "build:studio": "npm run build -w @vocalwar/studio",
+    "dev:api": "npm run dev -w @vocalwar/api"
+  }
+}
