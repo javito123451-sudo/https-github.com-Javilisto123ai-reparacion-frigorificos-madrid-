@@ -7,6 +7,11 @@ import bcrypt from 'bcryptjs';
 import { z } from 'zod';
 import type { Pool } from './db';
 import type { Storage } from './storage';
+import { socialRoutes } from './routes/social';
+import { competitionRoutes } from './routes/competition';
+import { gameRoutes } from './routes/game';
+import { realtimeRoutes } from './routes/realtime';
+import { awardXp, unlock } from './gamification';
 
 const ALLOWED_MIME = new Set(['audio/wav', 'audio/x-wav', 'audio/mpeg', 'audio/mp4', 'audio/webm', 'audio/ogg']);
 const MAX_BYTES = 50 * 1024 * 1024;
@@ -22,6 +27,7 @@ export async function buildApp(opts: { pool: Pool; storage: Storage; jwtSecret: 
 
   const auth = async (req: any, reply: any) => { try { await req.jwtVerify(); } catch { reply.code(401).send({ error: 'No autenticado' }); } };
 
+  app.decorate('authenticate', auth);
   app.get('/api/health', async () => ({ ok: true, db: (await pool.query('SELECT 1 AS x')).rows[0].x === 1 }));
 
   const credentials = z.object({
@@ -36,7 +42,7 @@ export async function buildApp(opts: { pool: Pool; storage: Storage; jwtSecret: 
         'INSERT INTO users(email,username,password_hash,display_name) VALUES($1,$2,$3,$4) RETURNING id,email,username,display_name,plan',
         [p.data.email, p.data.username, hash, p.data.username]);
       await pool.query('INSERT INTO player_stats(user_id) VALUES($1)', [r.rows[0].id]);
-      return reply.code(201).send({ token: app.jwt.sign({ id: r.rows[0].id }), user: r.rows[0] });
+      return reply.code(201).send({ token: app.jwt.sign({ id: r.rows[0].id, username: r.rows[0].username }), user: r.rows[0] });
     } catch (e: any) {
       if (e.code === '23505') return reply.code(409).send({ error: 'Email o usuario ya existe' });
       throw e;
@@ -51,7 +57,7 @@ export async function buildApp(opts: { pool: Pool; storage: Storage; jwtSecret: 
     const ok = await bcrypt.compare(p.data.password, u?.password_hash ?? '$2a$11$invalidinvalidinvalidinvalidinvalidinvalidinvalidinvali');
     if (!u || !ok) return reply.code(401).send({ error: 'Credenciales incorrectas' });
     delete u.password_hash;
-    return { token: app.jwt.sign({ id: u.id }), user: u };
+    return { token: app.jwt.sign({ id: u.id, username: u.username }), user: u };
   });
   app.get('/api/me', { preHandler: auth }, async (req: any) =>
     (await pool.query('SELECT id,email,username,display_name,bio,plan,created_at FROM users WHERE id=$1', [req.user.id])).rows[0]);
@@ -71,7 +77,9 @@ export async function buildApp(opts: { pool: Pool; storage: Storage; jwtSecret: 
       `INSERT INTO takes(user_id,title,storage_key,mime,bytes,duration_ms,settings,is_public)
        VALUES($1,$2,$3,$4,$5,$6,$7,$8) RETURNING id,title,mime,bytes,duration_ms,is_public,created_at`,
       [req.user.id, (fields('title') ?? 'Sin título').slice(0, 80), key, mime, buf.length, parseInt(fields('duration_ms') ?? '') || null, settings, fields('is_public') === 'true']);
-    return reply.code(201).send(r.rows[0]);
+    const unlocked = await unlock(pool, req.user.id, 'first_take');
+    const progress = await awardXp(pool, req.user.id, 'take', 5);
+    return reply.code(201).send({ ...r.rows[0], progress, unlocked });
   });
   app.get('/api/takes', { preHandler: auth }, async (req: any) =>
     (await pool.query('SELECT id,title,mime,bytes,duration_ms,is_public,created_at FROM takes WHERE user_id=$1 ORDER BY created_at DESC LIMIT 100', [req.user.id])).rows);
@@ -91,5 +99,9 @@ export async function buildApp(opts: { pool: Pool; storage: Storage; jwtSecret: 
     await storage.remove(r.rows[0].storage_key);
     return reply.code(204).send();
   });
+  await app.register(socialRoutes, { pool });
+  await app.register(competitionRoutes, { pool, storage });
+  await app.register(gameRoutes, { pool });
+  await app.register(realtimeRoutes);
   return app;
 }
