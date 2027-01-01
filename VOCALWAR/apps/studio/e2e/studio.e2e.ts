@@ -11,6 +11,7 @@ const notes = [{ midi: 60, cents: 35 }, { midi: 64, cents: -30 }, { midi: 67, ce
 const micWav = `${OUT}/mic.wav`;
 writeFileSync(micWav, encodeWav([synthVoice(notes, SR, 0.15)], SR, 16));
 
+const killTree = (c: { pid?: number }) => { try { process.kill(-c.pid!, 'SIGKILL'); } catch { /* ya terminado */ } };
 const ok = (c: boolean, m: string) => { if (!c) { console.error('✗', m); process.exitCode = 1; } else console.log('✓', m); };
 /** Desviación mediana (cents) respecto a la nota cromática más cercana. */
 const offPitch = (x: Float32Array, sr: number) => {
@@ -19,7 +20,7 @@ const offPitch = (x: Float32Array, sr: number) => {
   return { median: d[d.length >> 1] ?? NaN, n: d.length };
 };
 
-const server = spawn('npx', ['vite', 'preview', '--port', '4179', '--strictPort'], { stdio: 'ignore' });
+const server = spawn('npx', ['vite', 'preview', '--port', '4179', '--strictPort'], { stdio: 'ignore', detached: true });
 await new Promise((r) => setTimeout(r, 2500));
 const browser = await chromium.launch({ executablePath: process.env.CHROMIUM_PATH ?? '/opt/pw-browsers/chromium', args: ['--use-fake-ui-for-media-stream', '--use-fake-device-for-media-stream', `--use-file-for-fake-audio-capture=${micWav}`, '--autoplay-policy=no-user-gesture-required'] });
 try {
@@ -97,4 +98,4 @@ try {
   ok(await det.isEnabled(), `Botón de detección de tonalidad activo: "${await det.innerText()}"`);
   await page.screenshot({ path: `${OUT}/studio-fx.png`, fullPage: true });
   ok(errors.length === 0, `Sin errores de consola/página ${errors.length ? JSON.stringify(errors) : ''}`);
-} finally { await browser.close(); server.kill(); }
+} finally { await browser.close(); killTree(server); }

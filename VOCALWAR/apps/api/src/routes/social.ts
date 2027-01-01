@@ -19,7 +19,7 @@ export async function socialRoutes(app: FastifyInstance, { pool }: { pool: Pool 
   });
 
   app.get('/api/feed', { preHandler: auth }, async (req: any) => {
-    const q = z.object({ before: z.coerce.number().int().optional(), limit: z.coerce.number().int().min(1).max(50).default(20), following: z.coerce.boolean().default(false) }).parse(req.query);
+    const q = z.object({ before: z.coerce.number().int().optional(), limit: z.coerce.number().int().min(1).max(50).default(20), following: z.enum(['true', 'false']).default('false').transform((v) => v === 'true') }).parse(req.query);
     const r = await pool.query(
       `SELECT p.id,p.caption,p.take_id,p.created_at,u.username,u.display_name,
          (SELECT count(*)::int FROM likes l WHERE l.post_id=p.id) AS likes,

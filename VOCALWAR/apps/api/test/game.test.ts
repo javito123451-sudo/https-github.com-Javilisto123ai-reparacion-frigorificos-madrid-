@@ -108,6 +108,8 @@ describe('red social', () => {
     expect((await api('POST', '/api/users/bob/follow', b)).statusCode).toBe(400);
     expect((await api('GET', '/api/users/alice', b)).json()).toMatchObject({ followers: 1, posts: 1, followed_by_me: true });
     expect((await api('GET', '/api/feed?following=true', b)).json().items).toHaveLength(1);
+    // regresión: following=false NO debe filtrar por seguidos (z.coerce.boolean('false') === true)
+    expect((await api('GET', '/api/feed?following=false', a)).json().items).toHaveLength(1);
     expect((await api('DELETE', `/api/posts/${post}/like`, b)).json().likes).toBe(0);
   });
 });
