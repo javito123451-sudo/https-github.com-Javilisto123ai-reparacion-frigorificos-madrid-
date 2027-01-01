@@ -1,5 +1,7 @@
 /** Captura de micrófono en PCM float32 crudo mediante AudioWorklet. Sin AGC, eco ni supresión de ruido
  *  (destruyen el canto y confunden al detector de pitch). */
+import workletSource from './recorder-worklet.js?raw';
+
 export interface Take { pcm: Float32Array; sampleRate: number }
 
 export class MicRecorder {
@@ -19,7 +21,12 @@ export class MicRecorder {
     const stream = await navigator.mediaDevices.getUserMedia({
       audio: { echoCancellation: false, noiseSuppression: false, autoGainControl: false, channelCount: 1 },
     });
-    await ctx.audioWorklet.addModule(`${import.meta.env.BASE_URL}recorder-worklet.js`);
+    // El worklet va embebido. Con http(s) sirve una URL blob:; al abrir el HTML desde el disco (origen "null")
+    // el navegador rechaza blob:, así que se usa una URL data:.
+    const blobUrl = URL.createObjectURL(new Blob([workletSource], { type: 'text/javascript' }));
+    try { await ctx.audioWorklet.addModule(blobUrl); }
+    catch { await ctx.audioWorklet.addModule('data:text/javascript;base64,' + btoa(unescape(encodeURIComponent(workletSource)))); }
+    finally { URL.revokeObjectURL(blobUrl); }
     const src = ctx.createMediaStreamSource(stream);
     const node = new AudioWorkletNode(ctx, 'recorder-processor', { numberOfOutputs: 0 });
     const rec = new MicRecorder(ctx, stream, node, src);

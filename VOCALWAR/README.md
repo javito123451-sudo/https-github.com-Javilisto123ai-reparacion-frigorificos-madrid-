@@ -9,6 +9,9 @@ Plataforma social musical: canta, aplica AutoTune real con IA/DSP, compite y com
 - Torneos de eliminación directa (4/8/16 jugadores, byes, plazos, premios) con cuadro visual.
 - Pendiente: pagos (requieren tu autorización), proyectos nativos iOS/Android. Ver `docs/`.
 
+## Probar sin instalar nada
+Abre **`vocalwar-studio.html`** con doble clic en Chrome/Edge (un único archivo, funciona sin internet ni servidor). Incluye el Vocal Studio completo; competición/feed/tienda/torneos requieren el servidor (ver abajo). Se regenera con `npm -w @vocalwar/studio run build:standalone`.
+
 ## Ejecutar
 ```bash
 npm install

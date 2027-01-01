@@ -6,3 +6,4 @@ storage
 coverage
 .vite
 test-results
+dist-standalone

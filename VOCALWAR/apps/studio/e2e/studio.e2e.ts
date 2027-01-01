@@ -20,8 +20,9 @@ const offPitch = (x: Float32Array, sr: number) => {
   return { median: d[d.length >> 1] ?? NaN, n: d.length };
 };
 
-const server = spawn('npx', ['vite', 'preview', '--port', '4179', '--strictPort'], { stdio: 'ignore', detached: true });
-await new Promise((r) => setTimeout(r, 2500));
+const STUDIO_URL = process.env.STUDIO_URL; // p. ej. file:///…/index.standalone.html (versión de un solo archivo)
+const server = STUDIO_URL ? { pid: undefined } : spawn('npx', ['vite', 'preview', '--port', '4179', '--strictPort'], { stdio: 'ignore', detached: true });
+await new Promise((r) => setTimeout(r, STUDIO_URL ? 0 : 2500));
 const browser = await chromium.launch({ executablePath: process.env.CHROMIUM_PATH ?? '/opt/pw-browsers/chromium', args: ['--use-fake-ui-for-media-stream', '--use-fake-device-for-media-stream', `--use-file-for-fake-audio-capture=${micWav}`, '--autoplay-policy=no-user-gesture-required'] });
 try {
   const ctx = await browser.newContext({ viewport: { width: 390, height: 844 }, deviceScaleFactor: 2, permissions: ['microphone'], acceptDownloads: true });
@@ -29,7 +30,7 @@ try {
   const errors: string[] = [];
   page.on('pageerror', (e) => errors.push(e.message));
   page.on('console', (m) => { if (m.type() === 'error') errors.push(m.text() + ' @ ' + m.location().url); });
-  await page.goto('http://localhost:4179/');
+  await page.goto(STUDIO_URL ?? 'http://localhost:4179/');
 
   ok(await page.getByTestId('export16').isDisabled(), 'Exportar está desactivado sin toma');
   await page.getByTestId('rec').click();
@@ -118,4 +119,4 @@ try {
   ok(await det.isEnabled(), `Botón de detección de tonalidad activo: "${await det.innerText()}"`);
   await page.screenshot({ path: `${OUT}/studio-fx.png`, fullPage: true });
   ok(errors.length === 0, `Sin errores de consola/página ${errors.length ? JSON.stringify(errors) : ''}`);
-} finally { await browser.close(); killTree(server); }
+} finally { await browser.close(); if (!STUDIO_URL) killTree(server as any); }

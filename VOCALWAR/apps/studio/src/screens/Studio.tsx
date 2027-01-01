@@ -7,6 +7,7 @@ import { Player } from '../audio/player';
 import { Card, Slider, Switch } from '../components/Controls';
 import { PitchData, PitchView } from '../components/PitchView';
 import { PRESETS } from '../presets';
+import DspWorker from '../dsp.worker?worker&inline';
 import { api } from '../api';
 import { pickVideoMime, renderVideo, VideoResult } from '../video/render';
 import { announce, useSession } from '../session';
@@ -16,7 +17,7 @@ type View = 'wet' | 'dry';
 
 const fmtSec = (s: number) => `${Math.floor(s / 60)}:${(s % 60).toFixed(1).padStart(4, '0')}`;
 
-export function Studio({ effect, onEffectApplied }: { effect: any | null; onEffectApplied: () => void }) {
+export function Studio({ effect, onEffectApplied, standalone = false }: { effect: any | null; onEffectApplied: () => void; standalone?: boolean }) {
   const { user, toast, refreshProgress } = useSession();
   const ctxRef = useRef<AudioContext | null>(null);
   const getCtx = () => (ctxRef.current ??= new AudioContext({ latencyHint: 'interactive' }));
@@ -65,7 +66,7 @@ export function Studio({ effect, onEffectApplied }: { effect: any | null; onEffe
 
   // Worker DSP
   useEffect(() => {
-    const w = new Worker(new URL('../dsp.worker.ts', import.meta.url), { type: 'module' });
+    const w = new DspWorker();
     workerRef.current = w;
     w.onmessage = (e: MessageEvent) => {
       const m = e.data;
@@ -230,7 +231,7 @@ export function Studio({ effect, onEffectApplied }: { effect: any | null; onEffe
   };
   const shareVideo = async () => {
     try {
-      const blob = await toMp4();
+      const blob = standalone ? video!.blob : await toMp4();
       const file = new File([blob], `vocalwar.${blob.type.includes('mp4') ? 'mp4' : 'webm'}`, { type: blob.type });
       if (!navigator.canShare?.({ files: [file] })) { setError('Tu dispositivo no permite compartir este archivo: descárgalo y súbelo a la app.'); return; }
       await navigator.share({ files: [file], title: 'Mi VOCALWAR' });
@@ -356,11 +357,11 @@ export function Studio({ effect, onEffectApplied }: { effect: any | null; onEffe
           <button data-testid="export24" disabled={!rendered || busy} onClick={() => exportWav(24)}>WAV 24 bit</button>
         </div>
         {backing && <label className="check"><input type="checkbox" data-testid="with-backing" checked={withBacking} onChange={(e) => setWithBacking(e.target.checked)} /> Incluir la pista de fondo en el archivo</label>}
-        <div className="export-row save">
+        {!standalone && <div className="export-row save">
           <button data-testid="save-dry" disabled={!take || busy} onClick={() => saveToAccount('dry')} title="Sin AutoTune: es la que puntúa en competiciones">☁ Guardar original</button>
           <button data-testid="save-wet" disabled={!rendered || busy} onClick={() => saveToAccount('wet')}>☁ Guardar procesada</button>
-        </div>
-        {!user && <small className="muted">Inicia sesión en «Perfil» para guardar en tu cuenta.</small>}
+        </div>}
+        {!standalone && !user && <small className="muted">Inicia sesión en «Perfil» para guardar en tu cuenta.</small>}
         <div className="videobox" data-testid="videobox">
           {videoProg === null
             ? <button data-testid="make-video" disabled={!rendered || busy || !pickVideoMime()} onClick={makeVideo}>🎬 Crear vídeo vertical (9:16)</button>
@@ -371,11 +372,11 @@ export function Studio({ effect, onEffectApplied }: { effect: any | null; onEffe
           {video && (<div className="vresult">
             <video data-testid="video-preview" src={video.url} controls playsInline />
             <div className="export-row">
-              <button className="primary" data-testid="video-dl-mp4" onClick={() => downloadVideo(true)}>Descargar MP4</button>
-              {video.ext === 'webm' && <button data-testid="video-dl-webm" onClick={() => downloadVideo(false)}>Descargar WebM</button>}
+              {(!standalone || video.ext === 'mp4') && <button className="primary" data-testid="video-dl-mp4" onClick={() => downloadVideo(true)}>Descargar MP4</button>}
+              {video.ext === 'webm' && <button className={standalone ? 'primary' : ''} data-testid="video-dl-webm" onClick={() => downloadVideo(false)}>Descargar WebM</button>}
             </div>
             <button className="full" data-testid="video-share" onClick={shareVideo}>Compartir vídeo…</button>
-            <small className="muted">Para TikTok, Instagram Reels, YouTube Shorts o Facebook: descarga el MP4 y súbelo, o usa «Compartir» y elige la app.{video.ext === 'webm' ? ' El MP4 se convierte en el servidor.' : ''}</small>
+            <small className="muted">Para TikTok, Instagram Reels, YouTube Shorts o Facebook: descarga el MP4 y súbelo, o usa «Compartir» y elige la app.{video.ext === 'webm' && !standalone ? ' El MP4 se convierte en el servidor.' : ''}{video.ext === 'webm' && standalone ? ' Tu navegador genera WebM; para MP4 usa la versión con servidor o un conversor.' : ''}</small>
           </div>)}
         </div>
         {canShare && <button data-testid="share" className="share" disabled={!rendered || busy} onClick={share}>Compartir…</button>}
