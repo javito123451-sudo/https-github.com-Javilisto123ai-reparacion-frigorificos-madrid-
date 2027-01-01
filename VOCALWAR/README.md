@@ -6,12 +6,13 @@ Plataforma social musical: canta, aplica AutoTune real con IA/DSP, compite y com
 - API: auth, tomas, competiciones (solo/versus/battle/duo/equipos/diario/torneo) con puntuación de afinación en servidor, rankings, gamificación (XP, niveles, monedas, logros), tienda con monedas virtuales, red social (feed, likes, comentarios, seguidores, perfiles), WebSocket de salas.
 - App: 6 pantallas conectadas a la API (Studio, Feed vertical, Competir + sala en vivo, Ranking/equipos, Tienda, Perfil/logros) con login.
 - Vídeo vertical 9:16 generado en el navegador (+ conversión a MP4 en servidor con ffmpeg).
-- Pendiente: torneos con emparejamientos, pagos (requieren tu autorización), proyectos nativos iOS/Android. Ver `docs/`.
+- Torneos de eliminación directa (4/8/16 jugadores, byes, plazos, premios) con cuadro visual.
+- Pendiente: pagos (requieren tu autorización), proyectos nativos iOS/Android. Ver `docs/`.
 
 ## Ejecutar
 ```bash
 npm install
-npm test                      # 23 tests DSP + 16 tests API (necesita PostgreSQL, ver abajo)
+npm test                      # 23 tests DSP + 26 tests API (necesita PostgreSQL, ver abajo)
 npm run dev:studio            # http://localhost:5173  (el micrófono requiere localhost o HTTPS)
 npm run build:studio && npm -w @vocalwar/studio run e2e   # 2 suites E2E en Chromium (micrófono simulado + API + PostgreSQL). Requiere PostgreSQL en marcha
 

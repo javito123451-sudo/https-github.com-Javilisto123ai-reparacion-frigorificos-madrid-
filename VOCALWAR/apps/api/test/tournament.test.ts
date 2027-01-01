@@ -62,6 +62,9 @@ describe('torneo de 3 jugadores (con bye)', () => {
     const winners: string[] = [];
     for (const m of m1) {
       expect((await submit(tid, m.id, m.b, 40)).statusCode).toBe(200);
+      // juego limpio: el rival NO puede ver la puntuación enviada mientras el partido siga abierto
+      const mid = (await detail(tid, m.a)).matches.find((x: any) => x.id === m.id);
+      expect(mid).toMatchObject({ status: 'open', score_a: null, score_b: null, sent_b: true });
       const r = await submit(tid, m.id, m.a, 2); expect(r.json()).toMatchObject({ matchDone: true, youWon: true });
       winners.push(m.a);
     }

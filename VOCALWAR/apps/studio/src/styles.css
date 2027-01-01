@@ -106,3 +106,14 @@ input:not([type=range]):not([type=checkbox]):not([type=file]),select{background:
 @media(min-width:760px){.shell .app,.app.shell{grid-template-columns:1fr}.tabbar{max-width:760px;margin:0 auto;border-radius:18px 18px 0 0}}
 
 .videobox{margin-top:12px;display:grid;gap:10px}.videobox>button{width:100%}.vresult{display:grid;gap:10px}.vresult video{width:100%;max-height:60vh;border-radius:14px;background:#000;border:1px solid var(--line)}.vprog{display:grid;gap:8px}
+
+/* ---- Torneos ---- */
+.bracket{display:flex;gap:14px;overflow-x:auto;padding:10px 2px 14px;margin:12px 0;scroll-snap-type:x proximity}
+.round{min-width:220px;display:grid;gap:12px;align-content:space-around;scroll-snap-align:start}.round h3{margin:0 0 4px;font-size:12px;letter-spacing:2px;color:var(--cyan);text-transform:uppercase}
+.match{border:1px solid var(--line);border-radius:14px;background:#0a0618;padding:8px;display:grid;gap:4px}
+.match.open{border-color:var(--vio);box-shadow:0 0 16px #8b5cf644}.match.done{opacity:.95}.match small{color:var(--mut);font-size:11px;padding:2px 4px}
+.mrow{display:flex;justify-content:space-between;gap:8px;padding:8px 10px;border-radius:9px;background:#ffffff08;font-size:14px}
+.mrow.win{background:#b6ff3d22;border:1px solid #b6ff3d77}.mrow.me b{color:var(--cyan)}.mrow em{font-style:normal;color:var(--cyan);font-size:12px}
+.champion{font-size:22px;font-weight:900;text-align:center;padding:16px;margin:10px 0;border-radius:16px;background:linear-gradient(135deg,#ff3df233,#00f0ff33);border:1px solid var(--cyan);text-shadow:0 0 14px var(--cyan)}
+.players{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:10px 0}.pill{padding:6px 12px;border-radius:999px;border:1px solid var(--line);background:#150d2e;font-size:13px}
+.mymatch{margin-top:10px;padding:14px;border:1px dashed var(--cyan);border-radius:16px}.mymatch h3{margin:0 0 6px}

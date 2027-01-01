@@ -2,6 +2,7 @@ import { useEffect, useRef, useState } from 'react';
 import { api } from '../api';
 import { NOTE_NAMES } from '@vocalwar/dsp';
 import { announce, useSession } from '../session';
+import { Tournaments } from './Tournaments';
 
 const MODES: Record<string, string> = { solo: 'Solo', versus: 'Versus 1v1', battle: 'Battle', duet: 'Dueto', team: 'Equipos', daily: 'Reto diario', tournament: 'Torneo' };
 const refLabel = (r: string) => { const [k, s] = (r ?? 'C:major').split(':'); return `${k} ${s === 'minor' ? 'menor' : s === 'major' ? 'mayor' : s}`; };
@@ -71,6 +72,7 @@ export function Compete({ active }: { active: boolean }) {
   const [list, setList] = useState<any[]>([]);
   const [daily, setDaily] = useState<any>(null);
   const [sel, setSel] = useState<any>(null);
+  const [section, setSection] = useState<'comp' | 'tour'>('comp');
   const [form, setForm] = useState({ mode: 'versus', title: '', key: 'C', scale: 'major' });
   const load = async () => { try { setDaily(await api.get('/api/challenges/daily')); setList(await api.get('/api/competitions')); } catch (e) { toast((e as Error).message); } };
   useEffect(() => { if (active && !sel) load(); }, [active, sel]);
@@ -79,8 +81,12 @@ export function Compete({ active }: { active: boolean }) {
     catch (e) { toast((e as Error).message); }
   };
   if (sel) return <Detail comp={sel} onBack={() => setSel(null)} />;
+  const tabs = (
+    <div className="seg"><button data-testid="sec-comp" className={section === 'comp' ? 'on' : ''} onClick={() => setSection('comp')}>Competiciones</button>
+      <button data-testid="sec-tour" className={section === 'tour' ? 'on' : ''} onClick={() => setSection('tour')}>Torneos</button></div>);
+  if (section === 'tour') return <div>{tabs}<Tournaments active={active} /></div>;
   return (
-    <div className="stack">
+    <div className="stack">{tabs}
       {daily && (
         <section className="card daily">
           <header><h2>Reto diario</h2><span className="badge">{refLabel(daily.song_ref)}</span></header>

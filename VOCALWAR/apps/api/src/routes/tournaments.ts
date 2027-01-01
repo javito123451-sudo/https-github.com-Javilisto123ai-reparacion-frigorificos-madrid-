@@ -119,7 +119,7 @@ export async function tournamentRoutes(app: FastifyInstance, { pool, storage }: 
     if (!t) return reply.code(404).send({ error: 'Torneo no encontrado' });
     const players = (await pool.query('SELECT u.username, p.seed FROM tournament_players p JOIN users u ON u.id=p.user_id WHERE p.tournament_id=$1 ORDER BY p.seed NULLS LAST, u.username', [t.id])).rows;
     const matches = (await pool.query(
-      `SELECT m.id,m.round,m.slot,m.status,m.ends_at,m.score_a,m.score_b,ua.username AS a,ub.username AS b,uw.username AS winner,
+      `SELECT m.id,m.round,m.slot,m.status,m.ends_at,CASE WHEN m.status='done' THEN m.score_a END AS score_a,CASE WHEN m.status='done' THEN m.score_b END AS score_b,ua.username AS a,ub.username AS b,uw.username AS winner,
          (m.take_a IS NOT NULL) AS sent_a, (m.take_b IS NOT NULL) AS sent_b,
          (m.player_a IS NOT NULL AND m.player_b IS NULL AND m.status='done') AS bye
        FROM tournament_matches m LEFT JOIN users ua ON ua.id=m.player_a LEFT JOIN users ub ON ub.id=m.player_b LEFT JOIN users uw ON uw.id=m.winner_id
